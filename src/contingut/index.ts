@@ -6,6 +6,8 @@ export type EntradaIndex = {
 }
 
 export const BASE: string = import.meta.env.BASE_URL
+/** On són els estàtics (imatges, icones): normalment BASE; al servidor, una carpeta pública a part (vite.config.ts). */
+export const ESTATICS: string = (import.meta.env.VITE_ESTATICS as string | undefined) || BASE
 
 export class ErrorCarrega extends Error {
   constructor(public recurs: string) {

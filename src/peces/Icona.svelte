@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BASE } from '../contingut/index'
+  import { BASE, ESTATICS } from '../contingut/index'
 
   // Icones de Phosphor en SVG, copiades de @phosphor-icons/core: a src/icones/, les del vocabulari (pes duotone);
   // a src/icones/ui/, les de la interfície (pes regular, i fill per als controls de so), amb el prefix «ui/».
@@ -8,7 +8,7 @@
 
   /** `nom`: icona de Phosphor (`house`, `ui/play`) o dibuix propi (`propia:<fitxer>.svg`). */
   let { nom, mida = '1em' }: { nom: string; mida?: string } = $props()
-  const propia = $derived(nom.startsWith('propia:') ? `${BASE}imatges/${nom.slice('propia:'.length)}` : null)
+  const propia = $derived(nom.startsWith('propia:') ? `${ESTATICS}imatges/${nom.slice('propia:'.length)}` : null)
   const svg = $derived(fitxers[`../icones/${nom}.svg`] ?? '')
 </script>
 

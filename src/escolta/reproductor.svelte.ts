@@ -1,4 +1,4 @@
-import { BASE } from '../contingut/index'
+import { BASE, ESTATICS } from '../contingut/index'
 import { aturaSo, reprodueix } from '../peces/so'
 import { liniaA, pista, type Episodi, type Pista } from './episodi'
 import { capitolA, pistaDePodcast, saltDePausa } from './podcast'
@@ -192,7 +192,7 @@ export function creaReproductor(deps: DepsEscolta = depsReals()) {
         ms.metadata = new MediaMetadata({
           title: c !== undefined ? ep.capitols[c]?.titol ?? ep.titol : ep.titol,
           artist: 'Bereixit', album: `Unitat ${ep.num} · ${ep.titol}`,
-          artwork: [{ src: `${BASE}icona-512.png`, sizes: '512x512', type: 'image/png' }],
+          artwork: [{ src: `${ESTATICS}icona-512.png`, sizes: '512x512', type: 'image/png' }],
         })
       }
       ms.playbackState = sonant ? 'playing' : 'paused'

@@ -4,22 +4,50 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { svelteTesting } from '@testing-library/svelte/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+// Al servidor de La màquina de pensar, nginx serveix els estàtics (.js, .css, imatges, lletres) sense passar pel
+// WordPress: van a una carpeta pública a part (ESTATICS, camí absolut acabat en «/»). La pàgina, el contingut i l'àudio
+// passen per la porta del WordPress (BASE). Sense ESTATICS, tot va a BASE, com sempre.
+const BASE = process.env.BASE ?? '/'
+const ESTATICS = process.env.ESTATICS ?? ''
+const ES_ESTATIC = /\.(js|css|png|svg|ttf|otf|woff2?|ico)$/
+const est = (f: string) => (ESTATICS ? ESTATICS + f : f)
+
 export default defineConfig({
-  base: process.env.BASE ?? '/',
+  base: BASE,
+  define: { 'import.meta.env.VITE_ESTATICS': JSON.stringify(ESTATICS) },
+  experimental: ESTATICS
+    ? { renderBuiltUrl: (nom: string) => (ES_ESTATIC.test(nom) ? ESTATICS + nom : { relative: false }) }
+    : undefined,
   // Que funcioni també en mòbils amb un navegador de fa uns anys (iPhone amb iOS 14).
   build: { target: ['es2019', 'safari14', 'chrome87'] },
   plugins: [
     svelte(),
     // Proves: Svelte en mode navegador i neteja automàtica del DOM entre proves
     process.env.VITEST ? svelteTesting() : null,
+    // Els enllaços estàtics d'index.html (icones, lletres, pantalles d'arrencada), a la carpeta dels estàtics.
+    ESTATICS
+      ? {
+          name: 'estatics-a-part',
+          transformIndexHtml: {
+            order: 'post' as const,
+            handler: (html: string) =>
+              html.replace(new RegExp(`(href|src)="${BASE}((?:icona|apple-touch-icon|fonts/|arrencada/)[^"]*)"`, 'g'), (_m, a, f) => `${a}="${ESTATICS}${f}"`),
+          },
+        }
+      : null,
     VitePWA({
       registerType: 'autoUpdate',
+      // Amb ESTATICS, el registre del service worker va dins la pàgina (un registerSW.js no passaria per la porta).
+      injectRegister: ESTATICS ? 'inline' : 'auto',
       // L'àudio (milers de fitxers petits) no es precarrega: es desa a mesura que es fa servir.
       includeAssets: ['contingut/*.json', 'fonts/*', 'imatges/*', 'icona.svg', 'apple-touch-icon.png'],
       workbox: {
         // El JSON del pòdcast (capítols i transcripció, uns 30 kB) va precarregat: sense connexió també cal.
         globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*', 'podcasts/*.json'],
         globIgnores: ['audio/**', 'podcasts/*.m4a'],
+        // Amb ESTATICS, el runtime de Workbox va dins el service worker (un .js a part no passaria per la porta).
+        inlineWorkboxRuntime: !!ESTATICS,
+        modifyURLPrefix: ESTATICS ? { 'assets/': `${ESTATICS}assets/`, 'fonts/': `${ESTATICS}fonts/`, 'imatges/': `${ESTATICS}imatges/` } : {},
         runtimeCaching: [
           {
             // L'àudio per línies: es desa a mesura que sona. El pòdcast té la seva regla, a sota.
@@ -55,9 +83,9 @@ export default defineConfig({
         theme_color: '#f2f2f7',
         background_color: '#f2f2f7',
         icons: [
-          { src: 'icona-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: 'icona-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          { src: 'icona-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: est('icona-192.png'), sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: est('icona-512.png'), sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: est('icona-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
     }),
