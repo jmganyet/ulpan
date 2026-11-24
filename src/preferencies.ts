@@ -39,6 +39,12 @@ let actual = llegeix()
 export const preferenciesActuals = (): Preferencies => actual
 const oients = new Set<() => void>()
 
+/** Avisa `f` cada cop que canvien les preferències; torna la funció per deixar d'escoltar. */
+export function escoltaPreferencies(f: () => void): () => void {
+  oients.add(f)
+  return () => { oients.delete(f) }
+}
+
 /** Fixa les preferències (i les desa, si es pot). */
 export function desaPreferencies(p: Preferencies): void {
   actual = p

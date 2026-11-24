@@ -38,3 +38,13 @@ export function useRuta(): Ruta {
   }, [])
   return parseRuta(hash)
 }
+
+/** Camí d'una subpantalla d'unitat (p. ex. «text/pag-28»), o null si no n'és cap. */
+export function pasDe(r: Ruta): string | null {
+  switch (r.pantalla) {
+    case 'vocabulari': case 'exercicis': return r.pantalla
+    case 'gramatica': return `gramatica/${r.n}`
+    case 'text': return `text/${r.pag}`
+    default: return null
+  }
+}
