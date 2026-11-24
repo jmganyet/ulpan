@@ -5,6 +5,7 @@ import type { Exercici, Hebreu, Linia, Unitat } from '../src/contingut/tipus'
 import { textParaula } from '../src/contingut/formes'
 import { PAUSA_BASE, type CapitolPla, type Clip, type PlaEpisodi, type SegmentPla } from '../src/escolta/podcast'
 import { pronunciaFrase } from './pronuncia'
+import { pronunciaCa } from './pronuncia-ca'
 import { VEU_BASE, veusDialeg } from './veus'
 
 export const JOANA = 'ca-ES-JoanaNeural'
@@ -13,7 +14,8 @@ export const ENRIC = 'ca-ES-EnricNeural'
 export const PARAULES_REPAS = 15
 
 const he = (fitxer: string): Clip => ({ tipus: 'he', fitxer })
-const ca = (text: string, veu = JOANA): Clip => ({ tipus: 'tts', text, veu })
+/** Català dit per la veu: el text del clip passa per pronunciaCa (el que es mostra, no). */
+const ca = (text: string, veu = JOANA): Clip => ({ tipus: 'tts', text: pronunciaCa(text), veu })
 /** Hebreu del contingut sense fitxer propi (un tros d'una frase): el genera la veu base. */
 const heTts = (text: string): Clip => ({ tipus: 'tts', text: pronunciaFrase(text), veu: VEU_BASE })
 const silenci = (s: number): Clip => ({ tipus: 'silenci', s })
