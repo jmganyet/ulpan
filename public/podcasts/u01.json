@@ -1,0 +1,1423 @@
+{
+ "id": "u01",
+ "num": 1,
+ "titol": "Presentacions",
+ "fitxer": "u01.m4a",
+ "durada": 1478.56,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 176.448
+  },
+  {
+   "titol": "Pregunta i resposta",
+   "desc": "Respon en veu alta abans de la solució",
+   "inici": 782.804
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 1328.284
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 22.032,
+   "he": "",
+   "ca": "Bereixit · Unitat 1 · Presentacions",
+   "capitol": 0
+  },
+  {
+   "inici": 22.032,
+   "fi": 29.896,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 29.896,
+   "fi": 33.912,
+   "he": "הֶכֵּרוּת",
+   "ca": "Diàleg: Coneixença",
+   "capitol": 0
+  },
+  {
+   "inici": 33.912,
+   "fi": 37.292,
+   "he": "שָׁלוֹם, אֲנִי רוֹבֶּרְטוֹ.",
+   "ca": "Hola, sóc en Roberto.",
+   "capitol": 0
+  },
+  {
+   "inici": 37.292,
+   "fi": 39.76,
+   "he": "אֲנִי דּוֹרִיס.",
+   "ca": "Jo sóc la Doris.",
+   "capitol": 0
+  },
+  {
+   "inici": 39.76,
+   "fi": 42.204,
+   "he": "נָעִים מְאוֹד.",
+   "ca": "Molt de gust.",
+   "capitol": 0
+  },
+  {
+   "inici": 42.204,
+   "fi": 46.28,
+   "he": "נָעִים מְאוֹד. אַתָּה תַּלְמִיד?",
+   "ca": "Molt de gust. Ets alumne?",
+   "capitol": 0
+  },
+  {
+   "inici": 46.28,
+   "fi": 51.388,
+   "he": "כֵּן, אֲנִי תַּלְמִיד. אַתְּ תַּלְמִידָה?",
+   "ca": "Sí, sóc alumne. I tu, ets alumna?",
+   "capitol": 0
+  },
+  {
+   "inici": 51.388,
+   "fi": 54.504,
+   "he": "כֵּן, אֲנִי תַּלְמִידָה.",
+   "ca": "Sí, sóc alumna.",
+   "capitol": 0
+  },
+  {
+   "inici": 54.504,
+   "fi": 57.212,
+   "he": "אַתְּ עוֹלָה חֲדָשָׁה?",
+   "ca": "Ets una immigrant nova?",
+   "capitol": 0
+  },
+  {
+   "inici": 57.212,
+   "fi": 60.592,
+   "he": "לֹא, אֲנִי לֹא עוֹלָה חֲדָשָׁה.",
+   "ca": "No, no sóc una immigrant nova.",
+   "capitol": 0
+  },
+  {
+   "inici": 60.592,
+   "fi": 65.292,
+   "he": "אני תיירת. אני תיירת מֵאַנְגְלִיָּה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 65.292,
+   "fi": 67.664,
+   "he": "אַתָּה תַּייָּר?",
+   "ca": "Tu ets turista?",
+   "capitol": 0
+  },
+  {
+   "inici": 67.664,
+   "fi": 72.82,
+   "he": "לֹא, אֲנִי לֹא תַּייָּר. סְטִיב תַּייָּר.",
+   "ca": "No, no sóc turista. L'Steve és turista.",
+   "capitol": 0
+  },
+  {
+   "inici": 72.82,
+   "fi": 75.192,
+   "he": "וְאַתָּה?",
+   "ca": "I tu?",
+   "capitol": 0
+  },
+  {
+   "inici": 75.192,
+   "fi": 78.38,
+   "he": "אני עולה חדש מִבְּרָזִיל.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 78.38,
+   "fi": 84.86,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 84.86,
+   "fi": 91.872,
+   "he": "שָׁלוֹם, אֲנִי רוֹבֶּרְטוֹ.",
+   "ca": "Hola, sóc en Roberto.",
+   "capitol": 0
+  },
+  {
+   "inici": 91.872,
+   "fi": 97.804,
+   "he": "אֲנִי דּוֹרִיס.",
+   "ca": "Jo sóc la Doris.",
+   "capitol": 0
+  },
+  {
+   "inici": 97.804,
+   "fi": 103.208,
+   "he": "נָעִים מְאוֹד.",
+   "ca": "Molt de gust.",
+   "capitol": 0
+  },
+  {
+   "inici": 103.208,
+   "fi": 112.476,
+   "he": "נָעִים מְאוֹד. אַתָּה תַּלְמִיד?",
+   "ca": "Molt de gust. Ets alumne?",
+   "capitol": 0
+  },
+  {
+   "inici": 112.476,
+   "fi": 123.808,
+   "he": "כֵּן, אֲנִי תַּלְמִיד. אַתְּ תַּלְמִידָה?",
+   "ca": "Sí, sóc alumne. I tu, ets alumna?",
+   "capitol": 0
+  },
+  {
+   "inici": 123.808,
+   "fi": 130.46,
+   "he": "כֵּן, אֲנִי תַּלְמִידָה.",
+   "ca": "Sí, sóc alumna.",
+   "capitol": 0
+  },
+  {
+   "inici": 130.46,
+   "fi": 136.776,
+   "he": "אַתְּ עוֹלָה חֲדָשָׁה?",
+   "ca": "Ets una immigrant nova?",
+   "capitol": 0
+  },
+  {
+   "inici": 136.776,
+   "fi": 144.748,
+   "he": "לֹא, אֲנִי לֹא עוֹלָה חֲדָשָׁה.",
+   "ca": "No, no sóc una immigrant nova.",
+   "capitol": 0
+  },
+  {
+   "inici": 144.748,
+   "fi": 150.248,
+   "he": "אני תיירת. אני תיירת מֵאַנְגְלִיָּה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 150.248,
+   "fi": 155.988,
+   "he": "אַתָּה תַּייָּר?",
+   "ca": "Tu ets turista?",
+   "capitol": 0
+  },
+  {
+   "inici": 155.988,
+   "fi": 167.416,
+   "he": "לֹא, אֲנִי לֹא תַּייָּר. סְטִיב תַּייָּר.",
+   "ca": "No, no sóc turista. L'Steve és turista.",
+   "capitol": 0
+  },
+  {
+   "inici": 167.416,
+   "fi": 172.46,
+   "he": "וְאַתָּה?",
+   "ca": "I tu?",
+   "capitol": 0
+  },
+  {
+   "inici": 172.46,
+   "fi": 176.448,
+   "he": "אני עולה חדש מִבְּרָזִיל.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 176.448,
+   "fi": 187.312,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 187.312,
+   "fi": 199.542,
+   "he": "שָׁלוֹם",
+   "ca": "hola, adéu; pau",
+   "capitol": 1
+  },
+  {
+   "inici": 199.542,
+   "fi": 210.091,
+   "he": "אֲנִי",
+   "ca": "jo",
+   "capitol": 1
+  },
+  {
+   "inici": 210.091,
+   "fi": 224.217,
+   "he": "נָעִים מְאוֹד",
+   "ca": "molt de gust (no canvia: el diu un home o una dona)",
+   "capitol": 1
+  },
+  {
+   "inici": 224.217,
+   "fi": 235.51,
+   "he": "אַתָּה",
+   "ca": "tu, masc.",
+   "capitol": 1
+  },
+  {
+   "inici": 235.51,
+   "fi": 246.756,
+   "he": "אַתְּ",
+   "ca": "tu, fem.",
+   "capitol": 1
+  },
+  {
+   "inici": 246.756,
+   "fi": 257.306,
+   "he": "תַּלְמִיד",
+   "ca": "alumne",
+   "capitol": 1
+  },
+  {
+   "inici": 257.306,
+   "fi": 267.855,
+   "he": "תַּלְמִידָה",
+   "ca": "alumna",
+   "capitol": 1
+  },
+  {
+   "inici": 267.855,
+   "fi": 278.405,
+   "he": "כֵּן",
+   "ca": "sí",
+   "capitol": 1
+  },
+  {
+   "inici": 278.405,
+   "fi": 291.114,
+   "he": "עוֹלֶה",
+   "ca": "immigrant (home), el que fa l'aliyà",
+   "capitol": 1
+  },
+  {
+   "inici": 291.114,
+   "fi": 304.016,
+   "he": "עוֹלָה",
+   "ca": "immigrant (dona), la que fa l'aliyà",
+   "capitol": 1
+  },
+  {
+   "inici": 304.016,
+   "fi": 314.565,
+   "he": "חָדָשׁ",
+   "ca": "nou",
+   "capitol": 1
+  },
+  {
+   "inici": 314.565,
+   "fi": 325.115,
+   "he": "חֲדָשָׁה",
+   "ca": "nova",
+   "capitol": 1
+  },
+  {
+   "inici": 325.115,
+   "fi": 335.665,
+   "he": "לֹא",
+   "ca": "no",
+   "capitol": 1
+  },
+  {
+   "inici": 335.665,
+   "fi": 347.174,
+   "he": "תַּיָּר",
+   "ca": "turista (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 347.174,
+   "fi": 358.54,
+   "he": "תַּיֶּרֶת",
+   "ca": "turista (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 358.54,
+   "fi": 369.089,
+   "he": "הוּא",
+   "ca": "ell",
+   "capitol": 1
+  },
+  {
+   "inici": 369.089,
+   "fi": 379.639,
+   "he": "הִיא",
+   "ca": "ella",
+   "capitol": 1
+  },
+  {
+   "inici": 379.639,
+   "fi": 391.965,
+   "he": "מִ־",
+   "ca": "de, des de (procedència)",
+   "capitol": 1
+  },
+  {
+   "inici": 391.965,
+   "fi": 403.066,
+   "he": "מֵ־",
+   "ca": "de, des de (davant de gutural o ר)",
+   "capitol": 1
+  },
+  {
+   "inici": 403.066,
+   "fi": 413.616,
+   "he": "וְ־",
+   "ca": "i",
+   "capitol": 1
+  },
+  {
+   "inici": 413.616,
+   "fi": 424.165,
+   "he": "וּ־",
+   "ca": "i (davant de ב, מ, פ o de xevà)",
+   "capitol": 1
+  },
+  {
+   "inici": 424.165,
+   "fi": 434.715,
+   "he": "מִי?",
+   "ca": "qui?",
+   "capitol": 1
+  },
+  {
+   "inici": 434.715,
+   "fi": 445.264,
+   "he": "אָדוֹן",
+   "ca": "senyor",
+   "capitol": 1
+  },
+  {
+   "inici": 445.264,
+   "fi": 455.838,
+   "he": "גְּבֶרֶת",
+   "ca": "senyora",
+   "capitol": 1
+  },
+  {
+   "inici": 455.838,
+   "fi": 466.388,
+   "he": "מוֹרֶה",
+   "ca": "mestre",
+   "capitol": 1
+  },
+  {
+   "inici": 466.388,
+   "fi": 476.937,
+   "he": "מוֹרָה",
+   "ca": "mestra",
+   "capitol": 1
+  },
+  {
+   "inici": 476.937,
+   "fi": 487.487,
+   "he": "טוֹב",
+   "ca": "bo",
+   "capitol": 1
+  },
+  {
+   "inici": 487.487,
+   "fi": 498.036,
+   "he": "טוֹבָה",
+   "ca": "bona",
+   "capitol": 1
+  },
+  {
+   "inici": 498.036,
+   "fi": 509.642,
+   "he": "חָבֵר",
+   "ca": "amic; company",
+   "capitol": 1
+  },
+  {
+   "inici": 509.642,
+   "fi": 521.368,
+   "he": "חֲבֵרָה",
+   "ca": "amiga; companya",
+   "capitol": 1
+  },
+  {
+   "inici": 521.368,
+   "fi": 532.613,
+   "he": "שֶׁל",
+   "ca": "de (possessió)",
+   "capitol": 1
+  },
+  {
+   "inici": 532.613,
+   "fi": 543.163,
+   "he": "מְאוֹד",
+   "ca": "molt",
+   "capitol": 1
+  },
+  {
+   "inici": 543.163,
+   "fi": 553.712,
+   "he": "גַּם",
+   "ca": "també",
+   "capitol": 1
+  },
+  {
+   "inici": 553.712,
+   "fi": 564.598,
+   "he": "אֲנַחְנוּ",
+   "ca": "nosaltres",
+   "capitol": 1
+  },
+  {
+   "inici": 564.598,
+   "fi": 576.347,
+   "he": "אַתֶּם",
+   "ca": "vosaltres (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 576.347,
+   "fi": 587.977,
+   "he": "אַתֶּן",
+   "ca": "vosaltres (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 587.977,
+   "fi": 598.527,
+   "he": "הֵם",
+   "ca": "ells",
+   "capitol": 1
+  },
+  {
+   "inici": 598.527,
+   "fi": 609.076,
+   "he": "הֵן",
+   "ca": "elles",
+   "capitol": 1
+  },
+  {
+   "inici": 609.076,
+   "fi": 621.81,
+   "he": "הַ־",
+   "ca": "el, la, els, les",
+   "capitol": 1
+  },
+  {
+   "inici": 621.81,
+   "fi": 632.455,
+   "he": "זָכָר",
+   "ca": "masculí",
+   "capitol": 1
+  },
+  {
+   "inici": 632.455,
+   "fi": 643.005,
+   "he": "נְקֵבָה",
+   "ca": "femení",
+   "capitol": 1
+  },
+  {
+   "inici": 643.005,
+   "fi": 653.626,
+   "he": "יָחִיד",
+   "ca": "singular",
+   "capitol": 1
+  },
+  {
+   "inici": 653.626,
+   "fi": 664.992,
+   "he": "רַבִּים",
+   "ca": "plural (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 664.992,
+   "fi": 676.262,
+   "he": "רַבּוֹת",
+   "ca": "plural (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 676.262,
+   "fi": 686.811,
+   "he": "מֵאַיִן?",
+   "ca": "d'on?",
+   "capitol": 1
+  },
+  {
+   "inici": 686.811,
+   "fi": 697.361,
+   "he": "דָּרוֹם",
+   "ca": "sud",
+   "capitol": 1
+  },
+  {
+   "inici": 697.361,
+   "fi": 707.91,
+   "he": "אֲבָל",
+   "ca": "però",
+   "capitol": 1
+  },
+  {
+   "inici": 707.91,
+   "fi": 718.748,
+   "he": "תַּרְגִּיל",
+   "ca": "exercici",
+   "capitol": 1
+  },
+  {
+   "inici": 718.748,
+   "fi": 729.912,
+   "he": "תַּרְגִּילִים",
+   "ca": "exercicis",
+   "capitol": 1
+  },
+  {
+   "inici": 729.912,
+   "fi": 740.462,
+   "he": "כְּתֹב!",
+   "ca": "escriu!",
+   "capitol": 1
+  },
+  {
+   "inici": 740.462,
+   "fi": 751.011,
+   "he": "מִלָּה",
+   "ca": "paraula",
+   "capitol": 1
+  },
+  {
+   "inici": 751.011,
+   "fi": 761.657,
+   "he": "מִלִּים",
+   "ca": "paraules",
+   "capitol": 1
+  },
+  {
+   "inici": 761.657,
+   "fi": 772.206,
+   "he": "מִשְׁפָּט",
+   "ca": "frase",
+   "capitol": 1
+  },
+  {
+   "inici": 772.206,
+   "fi": 782.804,
+   "he": "מִשְׁפָּטִים",
+   "ca": "frases",
+   "capitol": 1
+  },
+  {
+   "inici": 782.804,
+   "fi": 794.124,
+   "he": "",
+   "ca": "Pregunta i resposta",
+   "capitol": 2
+  },
+  {
+   "inici": 794.124,
+   "fi": 801.432,
+   "he": "הִיא תַּלְמִידָה טוֹבָה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 801.432,
+   "fi": 814.384,
+   "he": "הִיא תַּלְמִידָה טוֹבָה? — כֵּן, הִיא תַּלְמִידָה טוֹבָה.",
+   "ca": "Ella és una bona alumna? — Sí, és una bona alumna.",
+   "capitol": 2
+  },
+  {
+   "inici": 814.384,
+   "fi": 821.716,
+   "he": "אַתְּ גְּבֶרֶת לֵוִי?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 821.716,
+   "fi": 834.86,
+   "he": "אַתְּ גְּבֶרֶת לֵוִי? — לֹא, אֲנִי לֹא גְּבֶרֶת לֵוִי.",
+   "ca": "Ets la senyora Leví? — No, no sóc la senyora Leví.",
+   "capitol": 2
+  },
+  {
+   "inici": 834.86,
+   "fi": 842,
+   "he": "מִי הֵם?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 842,
+   "fi": 853.104,
+   "he": "מִי הֵם? — הֵם רוֹבֶּרְטוֹ וְעִמָּנוּאֵל.",
+   "ca": "Qui són? — són en Roberto i l'Emanuel.",
+   "capitol": 2
+  },
+  {
+   "inici": 853.104,
+   "fi": 863.484,
+   "he": "כֵּן, הֵן תַּלְמִידוֹת טוֹבוֹת.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 863.484,
+   "fi": 876.22,
+   "he": "הֵן תַּלְמִידוֹת טוֹבוֹת? — כֵּן, הֵן תַּלְמִידוֹת טוֹבוֹת.",
+   "ca": "Són bones alumnes? — Sí, són bones alumnes.",
+   "capitol": 2
+  },
+  {
+   "inici": 876.22,
+   "fi": 883.36,
+   "he": "מֵאַיִן אַתֶּם?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 883.36,
+   "fi": 893.072,
+   "he": "מֵאַיִן אַתֶּם? — אֲנַחְנוּ מִקָּנָדָה.",
+   "ca": "D'on sou? — som del Canadà.",
+   "capitol": 2
+  },
+  {
+   "inici": 893.072,
+   "fi": 903.044,
+   "he": "לֹא, אֲנִי תַּלְמִיד.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 903.044,
+   "fi": 913.62,
+   "he": "אַתָּה מוֹרֶה? — לֹא, אֲנִי תַּלְמִיד.",
+   "ca": "Ets mestre? — No, sóc alumne.",
+   "capitol": 2
+  },
+  {
+   "inici": 913.62,
+   "fi": 923.688,
+   "he": "כֵּן, הוּא מוֹרֶה טוֹב.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 923.688,
+   "fi": 935.512,
+   "he": "הוּא מוֹרֶה טוֹב? — כֵּן, הוּא מוֹרֶה טוֹב.",
+   "ca": "És un bon mestre? — Sí, és un bon mestre.",
+   "capitol": 2
+  },
+  {
+   "inici": 935.512,
+   "fi": 946.108,
+   "he": "כֵּן, אֲנִי חֲבֵרָה שֶׁל יִצְחָק.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 946.108,
+   "fi": 959.372,
+   "he": "אַתְּ חֲבֵרָה שֶׁל יִצְחָק? — כֵּן, אֲנִי חֲבֵרָה שֶׁל יִצְחָק.",
+   "ca": "Ets amiga de l'Itshak? — Sí, sóc amiga de l'Itshak.",
+   "capitol": 2
+  },
+  {
+   "inici": 959.372,
+   "fi": 969.68,
+   "he": "לֹא, אֲנַחְנוּ לֹא תַּייָּרִים.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 969.68,
+   "fi": 981.48,
+   "he": "אַתֶּם תַּייָּרִים? — לֹא, אֲנַחְנוּ לֹא תַּייָּרִים.",
+   "ca": "Sou turistes? — No, no som turistes.",
+   "capitol": 2
+  },
+  {
+   "inici": 981.48,
+   "fi": 996.628,
+   "he": "צִפּוֹרָה מוֹרָה. הִיא לֹא תַּלְמִידָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 996.628,
+   "fi": 1001.428,
+   "he": "יוֹסֵף מוֹרֶה. הוּא לֹא תַּלְמִיד.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1001.428,
+   "fi": 1016.96,
+   "he": "צִפּוֹרָה מוֹרָה. הִיא לֹא תַּלְמִידָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1016.96,
+   "fi": 1022.648,
+   "he": "צִפּוֹרָה וְיוֹסֵף מוֹרִים. הֵם לֹא תַּלְמִידִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1022.648,
+   "fi": 1037.964,
+   "he": "צִפּוֹרָה מוֹרָה. הִיא לֹא תַּלְמִידָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1037.964,
+   "fi": 1043.748,
+   "he": "צִפּוֹרָה וְדִינָה מוֹרוֹת. הֵן לֹא תַּלְמִידוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1043.748,
+   "fi": 1053.36,
+   "he": "",
+   "ca": "La Tsiporà és molt bona alumna.",
+   "capitol": 2
+  },
+  {
+   "inici": 1053.36,
+   "fi": 1057.296,
+   "he": "צִפּוֹרָה תַּלְמִידָה טוֹבָה מְאוֹד",
+   "ca": "La Tsiporà és molt bona alumna.",
+   "capitol": 2
+  },
+  {
+   "inici": 1057.296,
+   "fi": 1066.788,
+   "he": "",
+   "ca": "La Tsiporà és molt bona amiga.",
+   "capitol": 2
+  },
+  {
+   "inici": 1066.788,
+   "fi": 1070.676,
+   "he": "צִפּוֹרָה חֲבֵרָה טוֹבָה מְאוֹד",
+   "ca": "La Tsiporà és molt bona amiga.",
+   "capitol": 2
+  },
+  {
+   "inici": 1070.676,
+   "fi": 1077.816,
+   "he": "מֵאַיִן אַתֶּם?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1077.816,
+   "fi": 1082.88,
+   "he": "מֵאַיִן אַתֶּם? אֲנַחְנוּ מֵרוּסְיָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1082.88,
+   "fi": 1090.068,
+   "he": "מֵאַיִן חַנָּה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1090.068,
+   "fi": 1094.988,
+   "he": "מֵאַיִן חַנָּה? הִיא מֵרוּסְיָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1094.988,
+   "fi": 1108.384,
+   "he": "אַתָּה לֹא תַּייָּר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1108.384,
+   "fi": 1111.552,
+   "he": "אַתְּ לֹא תַּייֶּרֶת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1111.552,
+   "fi": 1124.948,
+   "he": "אַתָּה לֹא תַּייָּר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1124.948,
+   "fi": 1128.26,
+   "he": "אַתֶּן לֹא תַּייָּרוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1128.26,
+   "fi": 1142.28,
+   "he": "אֲנַחְנוּ חֲבֵרִים שֶׁל סְטִיב.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1142.28,
+   "fi": 1145.736,
+   "he": "הֵן חֲבֵרוֹת שֶׁל סְטִיב.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1145.736,
+   "fi": 1155.036,
+   "he": "",
+   "ca": "La Doris és amiga de l'Steve.",
+   "capitol": 2
+  },
+  {
+   "inici": 1155.036,
+   "fi": 1158.708,
+   "he": "דּוֹרִיס חֲבֵרָה שֶׁל סְטִיב",
+   "ca": "La Doris és amiga de l'Steve.",
+   "capitol": 2
+  },
+  {
+   "inici": 1158.708,
+   "fi": 1175.872,
+   "he": "יִצְחָק עוֹלֶה חָדָשׁ. הוּא לֹא מוֹרֶה. הוּא תַּלְמִיד.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1175.872,
+   "fi": 1182.688,
+   "he": "שָׂרָה עוֹלָה חֲדָשָׁה. הִיא לֹא מוֹרָה. הִיא תַּלְמִידָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1182.688,
+   "fi": 1200.02,
+   "he": "יִצְחָק עוֹלֶה חָדָשׁ. הוּא לֹא מוֹרֶה. הוּא תַּלְמִיד.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1200.02,
+   "fi": 1207.796,
+   "he": "תָּמָר וְאֶסְתֵּר עוֹלוֹת חֲדָשׁוֹת. הֵן לֹא מוֹרוֹת. הֵן תַּלְמִידוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1207.796,
+   "fi": 1234.588,
+   "he": "שָׁלוֹם, אֲנִי רוֹבֶּרְטוֹ. — אֲנִי דּוֹרִיס. — נָעִים מְאוֹד. — נָעִים מְאוֹד. אַתָּה תַּלְמִיד? — כֵּן, אֲנִי תַּלְמִיד. אַתְּ תַּלְמִידָה? — כֵּן, אֲנִי תַּלְמִידָה.",
+   "ca": "Què són en Roberto i la Doris?",
+   "capitol": 2
+  },
+  {
+   "inici": 1234.588,
+   "fi": 1237.732,
+   "he": "",
+   "ca": "Què són en Roberto i la Doris? Alumnes.",
+   "capitol": 2
+  },
+  {
+   "inici": 1237.732,
+   "fi": 1255.836,
+   "he": "הֵם תַּייָּרִים? — לֹא, הֵם עוֹלִים חֲדָשִׁים מִבְּרָזִיל. — הֵם חֲבֵרִים? — כֵּן, הֵם חֲבֵרִים טוֹבִים.",
+   "ca": "D'on són?",
+   "capitol": 2
+  },
+  {
+   "inici": 1255.836,
+   "fi": 1259.196,
+   "he": "",
+   "ca": "D'on són? Del Brasil.",
+   "capitol": 2
+  },
+  {
+   "inici": 1259.196,
+   "fi": 1277.876,
+   "he": "אֲנִי שָׂרָה לֵוִי. — גְּבֶרֶת לֵוִי, אַתְּ מוֹרָה? — לֹא, אֲנִי לֹא מוֹרָה. אֲנִי תַּלְמִידָה.",
+   "ca": "Què és la senyora Leví?",
+   "capitol": 2
+  },
+  {
+   "inici": 1277.876,
+   "fi": 1280.948,
+   "he": "",
+   "ca": "Què és la senyora Leví? Alumna.",
+   "capitol": 2
+  },
+  {
+   "inici": 1280.948,
+   "fi": 1299.364,
+   "he": "דּוֹרִיס וּסְטִיב מֵאַנְגְלִיָּה. סָם מִדְּרוֹם-אַפְרִיקָה. בּוֹרִיס וְחַנָּה מֵרוּסְיָה. נָטָלִי מִצָּרְפַת.",
+   "ca": "D'on és la Natalie?",
+   "capitol": 2
+  },
+  {
+   "inici": 1299.364,
+   "fi": 1302.628,
+   "he": "",
+   "ca": "D'on és la Natalie? De França.",
+   "capitol": 2
+  },
+  {
+   "inici": 1302.628,
+   "fi": 1311.184,
+   "he": "",
+   "ca": "Són bons amics.",
+   "capitol": 2
+  },
+  {
+   "inici": 1311.184,
+   "fi": 1314.616,
+   "he": "הֵם חֲבֵרִים טוֹבִים",
+   "ca": "Són bons amics.",
+   "capitol": 2
+  },
+  {
+   "inici": 1314.616,
+   "fi": 1323.22,
+   "he": "מִי אַתָּה? מֵאַיִן אַתָּה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1323.22,
+   "fi": 1328.284,
+   "he": "אֲנִי רוֹבֶּרְטוֹ. אֲנִי מִבְּרָזִיל.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1328.284,
+   "fi": 1339.868,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 3
+  },
+  {
+   "inici": 1339.868,
+   "fi": 1346.42,
+   "he": "",
+   "ca": "hola, adéu; pau",
+   "capitol": 3
+  },
+  {
+   "inici": 1346.42,
+   "fi": 1349.492,
+   "he": "שָׁלוֹם",
+   "ca": "hola, adéu; pau",
+   "capitol": 3
+  },
+  {
+   "inici": 1349.492,
+   "fi": 1355.108,
+   "he": "",
+   "ca": "tu, masc.",
+   "capitol": 3
+  },
+  {
+   "inici": 1355.108,
+   "fi": 1358.18,
+   "he": "אַתָּה",
+   "ca": "tu, masc.",
+   "capitol": 3
+  },
+  {
+   "inici": 1358.18,
+   "fi": 1363.052,
+   "he": "",
+   "ca": "alumna",
+   "capitol": 3
+  },
+  {
+   "inici": 1363.052,
+   "fi": 1366.124,
+   "he": "תַּלְמִידָה",
+   "ca": "alumna",
+   "capitol": 3
+  },
+  {
+   "inici": 1366.124,
+   "fi": 1373.348,
+   "he": "",
+   "ca": "immigrant (dona), la que fa l'aliyà",
+   "capitol": 3
+  },
+  {
+   "inici": 1373.348,
+   "fi": 1376.42,
+   "he": "עוֹלָה",
+   "ca": "immigrant (dona), la que fa l'aliyà",
+   "capitol": 3
+  },
+  {
+   "inici": 1376.42,
+   "fi": 1382.252,
+   "he": "",
+   "ca": "turista (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1382.252,
+   "fi": 1385.324,
+   "he": "תַּיָּר",
+   "ca": "turista (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1385.324,
+   "fi": 1390.196,
+   "he": "",
+   "ca": "ella",
+   "capitol": 3
+  },
+  {
+   "inici": 1390.196,
+   "fi": 1393.268,
+   "he": "הִיא",
+   "ca": "ella",
+   "capitol": 3
+  },
+  {
+   "inici": 1393.268,
+   "fi": 1398.164,
+   "he": "",
+   "ca": "senyora",
+   "capitol": 3
+  },
+  {
+   "inici": 1398.164,
+   "fi": 1401.236,
+   "he": "גְּבֶרֶת",
+   "ca": "senyora",
+   "capitol": 3
+  },
+  {
+   "inici": 1401.236,
+   "fi": 1406.108,
+   "he": "",
+   "ca": "bo",
+   "capitol": 3
+  },
+  {
+   "inici": 1406.108,
+   "fi": 1409.18,
+   "he": "טוֹב",
+   "ca": "bo",
+   "capitol": 3
+  },
+  {
+   "inici": 1409.18,
+   "fi": 1414.748,
+   "he": "",
+   "ca": "de (possessió)",
+   "capitol": 3
+  },
+  {
+   "inici": 1414.748,
+   "fi": 1417.82,
+   "he": "שֶׁל",
+   "ca": "de (possessió)",
+   "capitol": 3
+  },
+  {
+   "inici": 1417.82,
+   "fi": 1423.028,
+   "he": "",
+   "ca": "nosaltres",
+   "capitol": 3
+  },
+  {
+   "inici": 1423.028,
+   "fi": 1426.1,
+   "he": "אֲנַחְנוּ",
+   "ca": "nosaltres",
+   "capitol": 3
+  },
+  {
+   "inici": 1426.1,
+   "fi": 1430.972,
+   "he": "",
+   "ca": "ells",
+   "capitol": 3
+  },
+  {
+   "inici": 1430.972,
+   "fi": 1434.044,
+   "he": "הֵם",
+   "ca": "ells",
+   "capitol": 3
+  },
+  {
+   "inici": 1434.044,
+   "fi": 1438.916,
+   "he": "",
+   "ca": "femení",
+   "capitol": 3
+  },
+  {
+   "inici": 1438.916,
+   "fi": 1441.988,
+   "he": "נְקֵבָה",
+   "ca": "femení",
+   "capitol": 3
+  },
+  {
+   "inici": 1441.988,
+   "fi": 1446.86,
+   "he": "",
+   "ca": "d'on?",
+   "capitol": 3
+  },
+  {
+   "inici": 1446.86,
+   "fi": 1449.932,
+   "he": "מֵאַיִן?",
+   "ca": "d'on?",
+   "capitol": 3
+  },
+  {
+   "inici": 1449.932,
+   "fi": 1455.092,
+   "he": "",
+   "ca": "exercici",
+   "capitol": 3
+  },
+  {
+   "inici": 1455.092,
+   "fi": 1458.164,
+   "he": "תַּרְגִּיל",
+   "ca": "exercici",
+   "capitol": 3
+  },
+  {
+   "inici": 1458.164,
+   "fi": 1463.036,
+   "he": "",
+   "ca": "paraula",
+   "capitol": 3
+  },
+  {
+   "inici": 1463.036,
+   "fi": 1466.108,
+   "he": "מִלָּה",
+   "ca": "paraula",
+   "capitol": 3
+  },
+  {
+   "inici": 1466.108,
+   "fi": 1478.56,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 3
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 798.432,
+   "fi": 801.432
+  },
+  {
+   "inici": 818.716,
+   "fi": 821.716
+  },
+  {
+   "inici": 839,
+   "fi": 842
+  },
+  {
+   "inici": 860.484,
+   "fi": 863.484
+  },
+  {
+   "inici": 880.36,
+   "fi": 883.36
+  },
+  {
+   "inici": 900.044,
+   "fi": 903.044
+  },
+  {
+   "inici": 920.688,
+   "fi": 923.688
+  },
+  {
+   "inici": 943.108,
+   "fi": 946.108
+  },
+  {
+   "inici": 966.68,
+   "fi": 969.68
+  },
+  {
+   "inici": 993.628,
+   "fi": 996.628
+  },
+  {
+   "inici": 1013.96,
+   "fi": 1016.96
+  },
+  {
+   "inici": 1034.964,
+   "fi": 1037.964
+  },
+  {
+   "inici": 1050.36,
+   "fi": 1053.36
+  },
+  {
+   "inici": 1063.788,
+   "fi": 1066.788
+  },
+  {
+   "inici": 1074.816,
+   "fi": 1077.816
+  },
+  {
+   "inici": 1087.068,
+   "fi": 1090.068
+  },
+  {
+   "inici": 1105.384,
+   "fi": 1108.384
+  },
+  {
+   "inici": 1121.948,
+   "fi": 1124.948
+  },
+  {
+   "inici": 1139.28,
+   "fi": 1142.28
+  },
+  {
+   "inici": 1152.036,
+   "fi": 1155.036
+  },
+  {
+   "inici": 1172.872,
+   "fi": 1175.872
+  },
+  {
+   "inici": 1197.02,
+   "fi": 1200.02
+  },
+  {
+   "inici": 1231.588,
+   "fi": 1234.588
+  },
+  {
+   "inici": 1252.836,
+   "fi": 1255.836
+  },
+  {
+   "inici": 1274.876,
+   "fi": 1277.876
+  },
+  {
+   "inici": 1296.364,
+   "fi": 1299.364
+  },
+  {
+   "inici": 1308.184,
+   "fi": 1311.184
+  },
+  {
+   "inici": 1320.22,
+   "fi": 1323.22
+  },
+  {
+   "inici": 1343.42,
+   "fi": 1346.42
+  },
+  {
+   "inici": 1352.108,
+   "fi": 1355.108
+  },
+  {
+   "inici": 1360.052,
+   "fi": 1363.052
+  },
+  {
+   "inici": 1370.348,
+   "fi": 1373.348
+  },
+  {
+   "inici": 1379.252,
+   "fi": 1382.252
+  },
+  {
+   "inici": 1387.196,
+   "fi": 1390.196
+  },
+  {
+   "inici": 1395.164,
+   "fi": 1398.164
+  },
+  {
+   "inici": 1403.108,
+   "fi": 1406.108
+  },
+  {
+   "inici": 1411.748,
+   "fi": 1414.748
+  },
+  {
+   "inici": 1420.028,
+   "fi": 1423.028
+  },
+  {
+   "inici": 1427.972,
+   "fi": 1430.972
+  },
+  {
+   "inici": 1435.916,
+   "fi": 1438.916
+  },
+  {
+   "inici": 1443.86,
+   "fi": 1446.86
+  },
+  {
+   "inici": 1452.092,
+   "fi": 1455.092
+  },
+  {
+   "inici": 1460.036,
+   "fi": 1463.036
+  }
+ ]
+}
