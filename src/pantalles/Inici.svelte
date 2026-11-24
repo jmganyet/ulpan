@@ -20,7 +20,7 @@
 </script>
 
 <div class="inici">
-  <h1 class="amagat-visual">Hebreu del màster</h1>
+  <h1 class="amagat-visual">Bereixit</h1>
   <section class="gran-bloc">
     <div class="petit">Repàs ràpid</div>
     <div class="x">5 minuts</div>

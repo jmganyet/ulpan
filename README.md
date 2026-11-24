@@ -12,4 +12,4 @@ diàlegs, exercicis i repàs, amb àudio generat per endavant i progrés desat a
 
 1. `npm run local` construeix l'app i la serveix a `http://localhost:4173`.
 2. Obre `http://localhost:4173` al Chrome.
-3. Menú → «Instal·la Hebreu del màster…». S'obre en una finestra pròpia i, després de la primera visita, funciona sense connexió; l'àudio es desa a mesura que se sent.
+3. Menú → «Instal·la Bereixit…». S'obre en una finestra pròpia i, després de la primera visita, funciona sense connexió; l'àudio es desa a mesura que se sent.

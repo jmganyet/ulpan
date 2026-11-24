@@ -32,8 +32,8 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: 'Hebreu del màster',
-        short_name: 'Hebreu',
+        name: 'Bereixit',
+        short_name: 'Bereixit',
         lang: 'ca',
         start_url: './',
         scope: './',
