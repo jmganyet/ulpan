@@ -1,6 +1,7 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import preact from '@preact/preset-vite'
+import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
@@ -9,6 +10,7 @@ export default defineConfig({
   build: { target: ['es2019', 'safari14', 'chrome87'] },
   plugins: [
     preact(),
+    svelte(),
     VitePWA({
       registerType: 'autoUpdate',
       // L'àudio (milers de fitxers petits) no es precarrega: es desa a mesura que es fa servir.
