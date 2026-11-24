@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { tancaAmbSortida } from './sortida'
   import type { Snippet } from 'svelte'
   import type { Lletra } from '../preferencies'
   import { pref } from '../preferencies.svelte'
@@ -24,7 +25,11 @@
   let full: HTMLDivElement | undefined = $state()
 
   // L'app deixa de ser inert abans de tornar el focus al botó (un element inert no el pot rebre).
-  const tanca = () => { obert = false; document.querySelector('.app')?.removeAttribute('inert'); boto?.focus() }
+  let tancant = $state(false)
+  const tanca = () => {
+    if (tancant) return
+    tancaAmbSortida((b) => { tancant = b }, () => { obert = false; document.querySelector('.app')?.removeAttribute('inert'); boto?.focus() })
+  }
 
   /** El full va al final del <body>, germà de l'app, perquè l'app es pugui fer inert mentre és obert. */
   function alCos(node: HTMLElement) {
@@ -63,8 +68,8 @@
 {#if obert}
   <div use:alCos>
     <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions (el vel és només per al ratolí: Escape i «Fet» tanquen) -->
-    <div class="vel-full" onclick={tanca} aria-hidden="true"></div>
-    <div bind:this={full} class="full-opcions" role="dialog" aria-modal="true" aria-label="Opcions de lectura">
+    <div class="vel-full" class:surt-vel={tancant} onclick={tanca} aria-hidden="true"></div>
+    <div bind:this={full} class="full-opcions" class:surt-full={tancant} role="dialog" aria-modal="true" aria-label="Opcions de lectura">
       <div class="ansa" aria-hidden="true"></div>
       <div class="full-cap">
         <h2>Lectura</h2>

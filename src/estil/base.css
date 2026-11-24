@@ -139,3 +139,10 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Sortida dels fulls que pugen des de baix: un salt amunt i cap avall, i el vel s'esvaeix */
+.surt-full { animation: surt-full .38s cubic-bezier(.4, 0, .2, 1) both !important; }
+.surt-vel { animation: surt-vel .38s ease both !important; }
+@keyframes surt-full { 0% { transform: translateY(0); } 22% { transform: translateY(-12px); } 100% { transform: translateY(100%); } }
+@keyframes surt-vel { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .surt-full, .surt-vel { animation: none !important; } }

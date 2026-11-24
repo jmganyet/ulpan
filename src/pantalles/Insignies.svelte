@@ -1,4 +1,5 @@
 <script lang="ts" module>
+  import { tancaAmbSortida } from '../peces/sortida'
   const MESOS = ['gen.', 'febr.', 'març', 'abr.', 'maig', 'juny', 'jul.', 'ag.', 'set.', 'oct.', 'nov.', 'des.']
   /** «21 nov.» */
   export const dataCurta = (ms: number): string => { const d = new Date(ms); return `${d.getDate()} ${MESOS[d.getMonth()]}` }
@@ -27,7 +28,11 @@
     await tick()
     dacord?.focus()
   }
-  function tanca() { obert = null; origen?.focus() }
+  let tancant = $state(false)
+  function tanca() {
+    if (tancant) return
+    tancaAmbSortida((b) => { tancant = b }, () => { obert = null; origen?.focus() })
+  }
   $effect(() => {
     if (!obert) return
     const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') tanca() }
@@ -63,8 +68,8 @@
 
 {#if obert}
   <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions (el vel és per al ratolí: Escape i «D'acord» tanquen) -->
-  <div class="vel" onclick={tanca} aria-hidden="true"></div>
-  <div class="full" role="dialog" aria-modal="true" aria-labelledby="full-nom">
+  <div class="vel" class:surt-vel={tancant} onclick={tanca} aria-hidden="true"></div>
+  <div class="full" class:surt-full={tancant} role="dialog" aria-modal="true" aria-labelledby="full-nom">
     <span class="ansa" aria-hidden="true"></span>
     <Medalla insignia={obert.insignia} tancada={!obert.guanyada} pct={obert.pct} mida="gran" />
     <h2 id="full-nom">{obert.insignia.nom}</h2>
