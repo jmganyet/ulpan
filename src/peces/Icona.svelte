@@ -1,11 +1,12 @@
 <script lang="ts">
   import { BASE } from '../contingut/index'
 
-  // Icones de Phosphor (pes duotone) en SVG, copiades de @phosphor-icons/core a src/icones/: només les que
-  // fa servir l'app. Agafen el color del text (currentColor) i la mida de la lletra del voltant (1em).
-  const fitxers = import.meta.glob('../icones/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+  // Icones de Phosphor en SVG, copiades de @phosphor-icons/core: a src/icones/, les del vocabulari (pes duotone);
+  // a src/icones/ui/, les de la interfície (pes regular, i fill per als controls de so), amb el prefix «ui/».
+  // Agafen el color del text (currentColor) i la mida de la lletra del voltant (1em).
+  const fitxers = import.meta.glob('../icones/**/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 
-  /** `nom`: icona de Phosphor o dibuix propi (`propia:<fitxer>.svg`). */
+  /** `nom`: icona de Phosphor (`house`, `ui/play`) o dibuix propi (`propia:<fitxer>.svg`). */
   let { nom, mida = '1em' }: { nom: string; mida?: string } = $props()
   const propia = $derived(nom.startsWith('propia:') ? `${BASE}imatges/${nom.slice('propia:'.length)}` : null)
   const svg = $derived(fitxers[`../icones/${nom}.svg`] ?? '')

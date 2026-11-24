@@ -1,14 +1,17 @@
+import { ajustaObjectiu, OBJECTIU_PER_DEFECTE } from './progres/diari'
+
 /** Lletra de l'hebreu: quadrada, cursiva o totes dues (la quadrada i, a sota, la cursiva). */
 export type Lletra = 'quadrada' | 'cursiva' | 'dues'
 export type Preferencies = {
   vocals: boolean; lletra: Lletra; sons: boolean; translit: boolean; dialegLent: boolean
   /** Traducció catalana sota cada línia dels diàlegs i textos. */ traduccio: boolean
   /** Als diàlegs, una pausa després de cada línia per repetir-la. */ repetir: boolean
+  /** Objectiu diari: respostes al dia. */ objectiu: number
 }
 
 const CLAU = 'ulpan:preferencies'
 // Niqqud visible d'entrada (triat a referencia/dialeg.html el 2026-11-04: `niqqud=si`).
-const PER_DEFECTE: Preferencies = { vocals: true, lletra: 'quadrada', sons: true, translit: false, dialegLent: false, traduccio: false, repetir: false }
+const PER_DEFECTE: Preferencies = { vocals: true, lletra: 'quadrada', sons: true, translit: false, dialegLent: false, traduccio: false, repetir: false, objectiu: OBJECTIU_PER_DEFECTE }
 const LLETRES: Lletra[] = ['quadrada', 'cursiva', 'dues']
 
 function llegeix(): Preferencies {
@@ -23,6 +26,7 @@ function llegeix(): Preferencies {
         dialegLent: typeof x.dialegLent === 'boolean' ? x.dialegLent : PER_DEFECTE.dialegLent,
         traduccio: typeof x.traduccio === 'boolean' ? x.traduccio : PER_DEFECTE.traduccio,
         repetir: typeof x.repetir === 'boolean' ? x.repetir : PER_DEFECTE.repetir,
+        objectiu: typeof x.objectiu === 'number' ? ajustaObjectiu(x.objectiu) : PER_DEFECTE.objectiu,
       }
     }
   } catch {

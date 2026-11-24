@@ -1,3 +1,4 @@
+import { ajustaObjectiu } from './progres/diari'
 import { desaPreferencies, escoltaPreferencies, preferenciesActuals, type Lletra, type Preferencies } from './preferencies'
 
 // Les preferències com a estat de Svelte: una sola còpia per a tota l'app, al dia amb desaPreferencies().
@@ -15,6 +16,7 @@ export const pref = {
   get dialegLent() { return estat.dialegLent },
   get traduccio() { return estat.traduccio },
   get repetir() { return estat.repetir },
+  get objectiu() { return estat.objectiu },
   setVocals: (vocals: boolean) => fixa({ vocals }),
   setLletra: (lletra: Lletra) => fixa({ lletra }),
   setSons: (sons: boolean) => fixa({ sons }),
@@ -22,4 +24,5 @@ export const pref = {
   setDialegLent: (dialegLent: boolean) => fixa({ dialegLent }),
   setTraduccio: (traduccio: boolean) => fixa({ traduccio }),
   setRepetir: (repetir: boolean) => fixa({ repetir }),
+  setObjectiu: (objectiu: number) => fixa({ objectiu: ajustaObjectiu(objectiu) }),
 }

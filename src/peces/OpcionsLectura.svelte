@@ -2,7 +2,6 @@
   import type { Snippet } from 'svelte'
   import type { Lletra } from '../preferencies'
   import { pref } from '../preferencies.svelte'
-  import Icona from './Icona.svelte'
   import Interruptor from './Interruptor.svelte'
   import Segments from './Segments.svelte'
 
@@ -56,9 +55,9 @@
   const ajuda = $derived(pref.vocals || pref.lletra !== 'quadrada' || (ambTranslit && pref.translit) || (ambTraduccio && pref.traduccio))
 </script>
 
-<button bind:this={boto} type="button" class="boto-aa" class:petit aria-label="Opcions de lectura" aria-haspopup="dialog" aria-expanded={obert}
+<button bind:this={boto} type="button" class="boto-aa pr" class:petit aria-label="Opcions de lectura" aria-haspopup="dialog" aria-expanded={obert}
   onclick={() => { obert = true }}>
-  <Icona nom="text-aa" />
+  <span class="aa" aria-hidden="true">Aa</span>
   {#if ajuda}<span class="punt" aria-hidden="true"></span>{/if}
 </button>
 {#if obert}
@@ -71,33 +70,34 @@
         <h2>Lectura</h2>
         <button type="button" class="tanca-full" onclick={tanca}>Fet</button>
       </div>
-      <Interruptor actiu={pref.vocals} alCanviar={pref.setVocals} nom="Niqqud" explicacio="Els punts de les vocals" />
-      <div class="opcio-full">
-        <span>Lletra</span>
-        <Segments opcions={LLETRES} valor={pref.lletra} etiqueta="Lletra" tria={pref.setLletra}>
-          {#snippet opcio(v)}{#if v !== 'dues'}<span class={v} aria-hidden="true">א </span>{/if}{NOMS[v]}{/snippet}
-        </Segments>
+      <div class="grup">
+        <Interruptor actiu={pref.vocals} alCanviar={pref.setVocals} nom="Vocals (nikud)" explicacio="Els punts de les vocals" />
+        <div class="f">
+          <span class="f-t">Lletra</span>
+          <Segments opcions={LLETRES} valor={pref.lletra} etiqueta="Lletra" tria={pref.setLletra}>
+            {#snippet opcio(v)}{NOMS[v]}{/snippet}
+          </Segments>
+        </div>
+        {#if ambTranslit}<Interruptor actiu={pref.translit} alCanviar={pref.setTranslit} nom="Transcripció" explicacio="En lletres llatines" />{/if}
+        {#if ambTraduccio}<Interruptor actiu={pref.traduccio} alCanviar={pref.setTraduccio} nom="Traducció" explicacio="En català, sota cada línia" />{/if}
+        {@render children?.()}
       </div>
-      {#if ambTranslit}<Interruptor actiu={pref.translit} alCanviar={pref.setTranslit} nom="Transcripció" explicacio="En lletres llatines" />{/if}
-      {#if ambTraduccio}<Interruptor actiu={pref.traduccio} alCanviar={pref.setTraduccio} nom="Traducció" explicacio="En català, sota cada línia" />{/if}
-      {@render children?.()}
-      <p class="petit">Es manté a tota l'app fins que ho tornis a canviar.</p>
+      <p class="peu-seccio">Es manté a tota l'app fins que ho tornis a canviar.</p>
     </div>
   </div>
 {/if}
 
 <style>
-  /* Opcions de lectura: botó Aa i full que s'obre des de baix (triat a referencia/dialeg.html el 2026-11-04) */
-  .boto-aa { position: relative; border: 1px solid var(--filet); background: var(--blanc); color: var(--accent); border-radius: 12px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
-  .boto-aa.petit { width: 40px; height: 40px; border: 0; }
-  @media (hover: hover) { .boto-aa:hover { background: var(--gris-clar); } }
-  .punt { position: absolute; top: 7px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--color-unitat, var(--tinta)); }
-  .vel-full { position: fixed; inset: 0; background: var(--vel); z-index: 20; }
-  .full-opcions { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 520px; margin: 0 auto; max-height: 85vh; overflow-y: auto; overscroll-behavior: contain; background: var(--blanc); color: var(--tinta); border-radius: 20px 20px 0 0; padding: 10px 18px calc(18px + env(safe-area-inset-bottom)); }
-  .ansa { width: 36px; height: 4px; border-radius: 4px; background: var(--filet); margin: 0 auto 8px; }
-  .full-cap { display: flex; align-items: center; justify-content: space-between; }
+  /* Opcions de lectura: botó «Aa» i full que puja des de baix amb molla */
+  .boto-aa { position: relative; border: 0; background: none; color: var(--accent); border-radius: 12px; width: 44px; height: 44px; flex: none; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .aa { font-size: var(--t-m); font-weight: 600; }
+  .punt { position: absolute; top: 8px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--color-unitat, var(--accent)); }
+  .vel-full { position: fixed; inset: 0; background: var(--vel); z-index: 20; animation: fon .25s ease both; }
+  .full-opcions { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 520px; margin: 0 auto; max-height: 85vh; overflow-y: auto; overscroll-behavior: contain; background: var(--fons); color: var(--tinta); border-radius: 22px 22px 0 0; padding: 10px 16px calc(22px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; animation: full .45s var(--molla) both; }
+  @keyframes full { from { transform: translateY(100%); } }
+  .ansa { width: 36px; height: 5px; border-radius: 5px; background: var(--filet); margin: 0 auto; }
+  .full-cap { display: flex; align-items: center; justify-content: space-between; padding: 0 4px; }
   .full-cap h2 { font-size: var(--t-m); margin: 0; }
-  .tanca-full { border: 0; background: none; color: var(--accent); font-size: var(--t-m); font-weight: 600; padding: 10px 4px; cursor: pointer; }
-  .opcio-full { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gris-clar); font-size: var(--t-m); }
-  .full-opcions > .petit { margin: 12px 0 0; }
+  .tanca-full { border: 0; background: none; color: var(--accent); font-size: var(--t-m); font-weight: 600; min-height: 44px; padding: 0 4px; cursor: pointer; }
+  .f { cursor: default; }
 </style>
