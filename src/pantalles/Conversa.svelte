@@ -14,7 +14,7 @@
 
 <div class="conversa-pantalla" style:--color-unitat={unitat.color}>
   <!-- Capçalera d'una línia: el títol del text ja hi és, al bloc (no es repeteix a la vista) -->
-  <Capcalera color={unitat.color} enrere="#/u/{unitat.id}" enrereText={unitat.titol} titolAmagat
+  <Capcalera color={unitat.color} enrere="#/u/{unitat.id}" enrereText="Unitat {unitat.num}" titolAmagat
     titol={blocs[0] ? titol(blocs[0]) : unitat.titol} nota="pàg. {Number(pag.replace(/\D/g, '')) || pag}" />
   {#if blocs.length === 0}<p class="petit">No hi ha cap text en aquesta pàgina.</p>{/if}
   {#each blocs as t (t.id)}<BlocText text={t} deps={reals} />{/each}

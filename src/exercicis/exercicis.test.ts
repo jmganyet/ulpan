@@ -25,7 +25,7 @@ describe('Forat', () => {
     const f = vi.fn()
     render(Forat, { ex, onRespon: f })
     await fireEvent.click(screen.getByText('גרה'))
-    await fireEvent.click(screen.getByText('גר'))
+    await fireEvent.click(screen.getByRole('button', { name: 'גר' }))
     expect(f).toHaveBeenCalledTimes(1)
     expect(f).toHaveBeenCalledWith(false)
   })

@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
-import { render, screen, waitFor, cleanup } from '@testing-library/svelte'
+import { render, screen, waitFor, cleanup, fireEvent } from '@testing-library/svelte'
 import App from './App.svelte'
 import { progresBuit } from './progres/srs'
 import type { Magatzem } from './progres/magatzem'
@@ -24,7 +24,7 @@ describe('App', () => {
   it('l\'inici carrega l\'índex i llegeix el progrés un sol cop', async () => {
     const m = magatzem()
     render(App, { magatzem: m })
-    await waitFor(() => expect(screen.getByText(/1 · Presentacions/)).toBeTruthy())
+    await waitFor(() => expect(screen.getByText('Presentacions')).toBeTruthy())
     expect(m.llegeix).toHaveBeenCalledTimes(1)
   })
   it('mostra els avisos de magatzem no disponible i de dades recuperades', async () => {
@@ -48,7 +48,7 @@ describe('App', () => {
   it('#/u/<id>/exercicis mostra la pantalla d\'exercicis', async () => {
     window.location.hash = '#/u/u01/exercicis'
     render(App, { magatzem: magatzem() })
-    await waitFor(() => expect(document.querySelector('.sessio')).toBeTruthy())
+    await waitFor(() => expect(screen.getByText(/No hi ha res per practicar/)).toBeTruthy())
   })
   it('canviar de punt de gramàtica torna a pintar la pantalla', async () => {
     const ex = (id: string) => ({ id, text: { u: 'שלום' }, perComprovar: false })
@@ -64,6 +64,33 @@ describe('App', () => {
     window.location.hash = '#/u/u01/gramatica/2'
     window.dispatchEvent(new HashChangeEvent('hashchange'))
     await waitFor(() => expect(screen.getByRole('heading', { name: 'Segon punt' })).toBeTruthy())
+  })
+  it("les pestanyes: a l'inici sí, a les sessions no", async () => {
+    render(App, { magatzem: magatzem() })
+    await waitFor(() => expect(screen.getByRole('navigation', { name: 'Seccions' })).toBeTruthy())
+    expect(screen.getByRole('link', { name: 'Aprèn' }).getAttribute('aria-current')).toBe('page')
+    window.location.hash = '#/u/u01/exercicis'
+    window.dispatchEvent(new HashChangeEvent('hashchange'))
+    await waitFor(() => expect(screen.queryByRole('navigation', { name: 'Seccions' })).toBeNull())
+  })
+  it('la pestanya Progrés i les insígnies', async () => {
+    window.location.hash = '#/progres'
+    render(App, { magatzem: magatzem() })
+    await waitFor(() => expect(screen.getByText('Repassos que vénen')).toBeTruthy())
+    expect(screen.getByRole('img', { name: "Objectiu d'avui: 0 de 20 respostes" })).toBeTruthy()
+    window.location.hash = '#/progres/insignies'
+    window.dispatchEvent(new HashChangeEvent('hashchange'))
+    await waitFor(() => expect(screen.getByText('de 12 guanyades')).toBeTruthy())
+  })
+  it('una insígnia nova es celebra fora de les sessions', async () => {
+    const p = progresBuit()
+    p.dies['2026-01-01'] = { respostes: 1, encerts: 1, minuts: 0, sessions: 1, perfectes: 0, senseVocals: 0, cursiva: 0 }
+    const m = magatzem({ llegeix: vi.fn(() => p) } as never)
+    render(App, { magatzem: m })
+    await waitFor(() => expect(screen.getByRole('dialog', { name: 'Alef' })).toBeTruthy())
+    expect(m.desa.mock.calls.at(-1)![0].insignies.alef).toBeTypeOf('number')
+    await fireEvent.click(screen.getByText('Continua'))
+    expect(screen.queryByRole('dialog')).toBeNull()
   })
   it('un error de càrrega mostra un missatge en català', async () => {
     window.location.hash = '#/u/u99'

@@ -28,7 +28,7 @@ describe('Conversa', () => {
     render(Conversa, { unitat, pag: 'pag-28', deps: fals().deps })
     expect(document.querySelectorAll('section.bloc-conversa').length).toBe(2)
     // Tots els personatges a la vista, en una línia; el text narratiu no en té.
-    expect(screen.getAllByText('Escolta').length).toBe(1)
+    expect(screen.getAllByText('Ningú').length).toBe(1)
     expect(screen.getAllByLabelText(/^Fas de /).length).toBe(2)
     // Cada bloc té el seu reproductor (barra fixa a baix) i el seu botó Aa.
     expect(screen.getAllByLabelText('Reprodueix').length).toBe(2)

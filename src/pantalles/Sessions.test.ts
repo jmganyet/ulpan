@@ -33,7 +33,7 @@ describe('Exercicis', () => {
     await fireEvent.click(screen.getByRole('button', { name: 'גר' }))
     await fireEvent.click(screen.getByText('Continua'))
     expect(screen.getByText('Sessió acabada')).toBeTruthy()
-    expect(screen.getByText('0 / 1')).toBeTruthy()
+    expect(screen.getByText('0/1')).toBeTruthy()
   })
   it('amb exercicis buits però paraules, fa la sessió de paraules', async () => {
     render(Exercicis, { unitat: unitat('u01', 1, [par('u01-0', 'casa')]), progres: progresBuit(), canvia: () => {} })

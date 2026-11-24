@@ -1,38 +1,39 @@
 <script lang="ts">
-  const LLETRES: [string, string][] = [
-    ['א', 'alef'], ['ב', 'bet'], ['ג', 'guímel'], ['ד', 'dàlet'], ['ה', 'he'], ['ו', 'vav'], ['ז', 'zain'],
-    ['ח', 'het'], ['ט', 'tet'], ['י', 'iod'], ['כ', 'kaf'], ['ל', 'làmed'], ['מ', 'mem'], ['נ', 'nun'],
-    ['ס', 'sàmec'], ['ע', 'ain'], ['פ', 'pe'], ['צ', 'tsade'], ['ק', 'qof'], ['ר', 'resh'], ['ש', 'xin'], ['ת', 'tav'],
-  ]
-  const FINALS: [string, string][] = [
-    ['ך', 'kaf final'], ['ם', 'mem final'], ['ן', 'nun final'], ['ף', 'pe final'], ['ץ', 'tsade final'],
-  ]
+  import { dominiLletra, FINALS, LLETRES, type Lletra } from '../alefat'
+  import { progresBuit, type Progres } from '../progres/srs'
+  import GranCap from '../peces/GranCap.svelte'
+
+  let { progres = progresBuit() }: { progres?: Progres } = $props()
+  const COLOR = { reconeixes: 'var(--be)', dubtes: 'var(--taronja)', practicar: 'var(--filet)' }
+  const NOM = { reconeixes: 'La reconeixes', dubtes: 'Encara dubtes', practicar: 'Per practicar' }
 </script>
 
-{#snippet fila([g, nom]: [string, string])}
-  <tr>
-    <td><span dir="rtl" lang="he" class="quadrada gran">{g}</span></td>
-    <td><span dir="rtl" lang="he" class="cursiva gran">{g}</span></td>
-    <td>{nom}</td>
-  </tr>
+{#snippet lletra(l: Lletra, ambDomini: boolean)}
+  {@const d = dominiLletra(progres, l)}
+  <li class="ll" aria-label="{l.nom}{ambDomini ? `: ${NOM[d].toLowerCase()}` : ''}">
+    {#if ambDomini}<span class="dom" style:background={COLOR[d]}></span>{/if}
+    <span class="q" lang="he" aria-hidden="true">{l.g}</span><span class="c" lang="he" aria-hidden="true">{l.g}</span>
+    <span class="nm" aria-hidden="true">{l.nom}</span>
+  </li>
 {/snippet}
 
-<div class="alefat">
-  <a class="enrere" href="#/">‹ Inici</a>
-  <h1>Alefat</h1>
-  <p class="petit">Pàgina de consulta.</p>
-  <table>
-    <thead><tr><th>Quadrada</th><th>Cursiva</th><th>Nom</th></tr></thead>
-    <tbody>
-      {#each LLETRES as l (l[1])}{@render fila(l)}{/each}
-      <tr><th colspan={3} class="petit">Formes finals</th></tr>
-      {#each FINALS as l (l[1])}{@render fila(l)}{/each}
-    </tbody>
-  </table>
+<GranCap sobre="Aprèn" titol="Alefat" />
+<a class="btn pr" href="#/alefat/practica">Practica les lletres</a>
+<ul class="lletres" aria-label="Les 22 lletres">{#each LLETRES as l (l.nom)}{@render lletra(l, true)}{/each}</ul>
+<div class="llegenda">
+  {#each ['reconeixes', 'dubtes', 'practicar'] as const as k (k)}<span><i style:background={COLOR[k]}></i>{NOM[k]}</span>{/each}
 </div>
+<h2 class="seccio">Formes finals</h2>
+<ul class="lletres" aria-label="Formes finals">{#each FINALS as l (l.nom)}{@render lletra(l, false)}{/each}</ul>
 
 <style>
-  .alefat { padding-top: 8px; }
-  table { border-collapse: collapse; width: 100%; }
-  td, th { text-align: center; padding: 4px; border-bottom: 1px solid var(--filet); }
+  .lletres { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 8px; }
+  .ll { background: var(--blanc); border-radius: 12px; padding: 8px 4px 6px; display: flex; flex-direction: column; align-items: center; position: relative; animation: entra .4s var(--suau) both; }
+  .q { font-family: 'FrankRuehl', serif; font-size: var(--h-l); line-height: 1.15; }
+  .c { font-family: 'Gveret', cursive; font-size: var(--h-s); color: var(--gris); line-height: 1; }
+  .nm { font-size: var(--t-xs); color: var(--gris); margin-top: 2px; }
+  .dom { position: absolute; top: 7px; right: 7px; width: 7px; height: 7px; border-radius: 50%; }
+  .llegenda { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: var(--t-xs); color: var(--gris); }
+  .llegenda span { display: flex; align-items: center; gap: 5px; }
+  .llegenda i { width: 9px; height: 9px; border-radius: 3px; display: block; }
 </style>

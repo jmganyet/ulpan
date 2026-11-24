@@ -8,7 +8,8 @@ export type TipusParaula = 'paraula-nova' | 'tria-imatge' | 'imatge-paraula' | '
 export type TipusPregunta = Exclude<TipusParaula, 'paraula-nova'>
 const PREGUNTES: string[] = ['tria-imatge', 'imatge-paraula', 'so-paraula', 'traduccio']
 export const esPregunta = (t: string): t is TipusPregunta => PREGUNTES.includes(t)
-export type Pas = { tipus: TipusParaula | Exercici['tipus']; ref: string }
+/** `lletra`: reconèixer una lletra de l'alefat. */
+export type Pas = { tipus: TipusParaula | Exercici['tipus'] | 'lletra'; ref: string }
 export type Rng = () => number
 
 const TANDA = 5
@@ -135,4 +136,17 @@ export function sessioRepas(unitats: Unitat[], p: Progres, ara: number, minuts: 
     passos.push({ tipus: 'paraula-nova', ref: w.id }, pasParaula(w, totes, rng))
   }
   return passos
+}
+
+/** Una paraula difícil: l'has fallada més d'un cop. */
+export const esDificil = (f: { errors: number }) => f.errors >= 2
+
+/** «Només les difícils»: les paraules fallades més d'un cop, les que més errors tenen primer, tant si toquen com si no. */
+export function sessioDificils(unitats: Unitat[], p: Progres, max = 20, rng: Rng = Math.random): Pas[] {
+  const totes = paraulesDe(unitats)
+  return totes
+    .filter((w) => !w.perComprovar && teClau(p.fitxes, w.id) && esDificil(p.fitxes[w.id]))
+    .sort((a, b) => p.fitxes[b.id].errors - p.fitxes[a.id].errors)
+    .slice(0, max)
+    .map((w) => pasParaula(w, totes, rng))
 }

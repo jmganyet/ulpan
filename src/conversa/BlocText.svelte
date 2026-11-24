@@ -51,7 +51,13 @@
   // Línies que sonen (en mode repetir, cada línia té dos passos: compta un cop)
   const unica = $derived([...new Set(so.passos.map((p) => p.linia))])
   const posicio = $derived(Math.max(0, unica.indexOf(so.linia)))
-  const quiAra = $derived(dialeg && unica.length ? (text.linies[unica[posicio]]?.qui ?? persones[quiDe(text, unica[posicio])]) : '')
+  const quiAra = $derived.by(() => {
+    if (!dialeg || !unica.length) return ''
+    const l = unica[posicio]
+    // Quan fas d'un personatge i li toca a ell, la barra t'ho diu.
+    if (jo >= 0 && quiDe(text, l) === jo) return `Ara et toca a tu${text.linies[l]?.ca ? `: «${text.linies[l].ca}»` : ''}`
+    return text.linies[l]?.qui ?? persones[quiDe(text, l)]
+  })
 </script>
 
 <section class="bloc-conversa">
@@ -61,11 +67,11 @@
     <span class="petit">{text.titol.ca}</span>
   </h2>
   {#if dialeg}
-    <p class="petit fas-de" id="fas-{text.id}">Escolta, o fes d'un personatge:</p>
     <div class="personatges" role="group" aria-labelledby="fas-{text.id}">
-      <button type="button" class="xip" aria-pressed={jo < 0} onclick={() => fesDe(-1)}>Escolta</button>
+      <span class="etiq fas-de" id="fas-{text.id}">Qui fas tu:</span>
+      <button type="button" class="xip pr" aria-pressed={jo < 0} onclick={() => fesDe(-1)}>Ningú</button>
       {#each persones as n, i (n)}
-        <button type="button" class="xip pc pc{i % COLORS}" aria-pressed={jo === i} aria-label="Fas de {n}" onclick={() => fesDe(i)}>
+        <button type="button" class="xip pr pc pc{i % COLORS}" aria-pressed={jo === i} aria-label="Fas de {n}" onclick={() => fesDe(i)}>
           <span dir="rtl" lang={esHebreu(n) ? 'he' : undefined}>{n}</span>
         </button>
       {/each}
@@ -97,15 +103,15 @@
     {/each}
   </div>
   <div class="barra-so">
-    <button type="button" class="rodo" aria-label="Línia anterior" onclick={() => r.prev()}><Icona nom="skip-back" /></button>
-    <button type="button" class="rodo gran-play" aria-label={so.sonant ? 'Pausa' : 'Reprodueix'}
+    <button type="button" class="rodo pr" aria-label="Línia anterior" onclick={() => r.prev()}><Icona nom="ui/skip-back" /></button>
+    <button type="button" class="rodo gran-play pr" aria-label={so.sonant ? 'Pausa' : 'Reprodueix'}
       disabled={so.passos.length === 0} onclick={() => (so.sonant ? r.pause() : void r.play())}>
-      <Icona nom={so.sonant ? 'pause' : 'play'} />
+      <Icona nom={so.sonant ? 'ui/pause' : 'ui/play'} />
     </button>
-    <button type="button" class="rodo" aria-label="Línia següent" onclick={() => r.next()}><Icona nom="skip-forward" /></button>
+    <button type="button" class="rodo pr" aria-label="Línia següent" onclick={() => r.next()}><Icona nom="ui/skip-forward" /></button>
     <span class="info-so">
       {#if unica.length > 0}<b aria-label="Línia {posicio + 1} de {unica.length}">{posicio + 1} de {unica.length}</b>{/if}
-      {#if quiAra}<span dir="rtl" class="qui-ara">{quiAra}</span>{/if}
+      {#if quiAra}<span dir="auto" class="qui-ara">{quiAra}</span>{/if}
       {#if unica.length > 0}<span class="progres-so" aria-hidden="true"><i style:width="{Math.round(((posicio + 1) / unica.length) * 100)}%"></i></span>{/if}
     </span>
     <button type="button" class="velocitat" aria-pressed={pref.dialegLent} aria-label="A poc a poc"
@@ -123,7 +129,7 @@
   .xip { border: 0; background: var(--gris-clar); color: var(--tinta); border-radius: 99px; padding: 7px 11px; font-size: var(--t-s); cursor: pointer; flex: none; }
   .xip[aria-pressed='true'] { background: var(--accent); color: var(--sobre-color); }
   /* Qui fas tu: tots els personatges a la vista, en una línia */
-  .fas-de { margin: 6px 0 4px; }
+  .fas-de { flex: none; margin-right: 4px; }
   .personatges { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; margin: 0 0 6px; min-width: 0; }
   .personatges .xip { padding: 7px 9px; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .personatges [lang='he'] { font-family: 'FrankRuehl', serif; font-size: var(--h-s); }
@@ -137,7 +143,8 @@
   .pc4 { --pf: var(--pc4-fons); --pt: var(--pc4-tinta); }
   .xip.pc { background: var(--pf); color: var(--pt); box-shadow: inset 0 0 0 1px var(--vora-suau); }
   .xip.pc[aria-pressed='true'] { background: var(--pt); color: var(--sobre-color); }
-  .bomb.actual { box-shadow: 0 0 0 3px var(--tinta); }
+  .bomb.actual { box-shadow: 0 0 0 3px var(--accent); }
+  .bomb { animation: puja .35s var(--suau) both; transition: box-shadow .3s ease; }
   .qui { display: block; font-size: var(--t-xs); font-weight: 600; color: var(--pt); }
   .bomb-text { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; padding: 0; text-align: inherit; display: block; }
   .bomb-text:disabled { cursor: default; }
@@ -146,21 +153,21 @@
   .bomb.amagat { background: repeating-linear-gradient(45deg, var(--gris-clar), var(--gris-clar) 6px, var(--filet) 6px, var(--filet) 12px); }
   .torn { border: 0; background: none; color: var(--tinta); font-size: var(--t-s); padding: 4px 0; text-align: start; cursor: pointer; }
   /* Reproductor: barra fixa a baix mentre el bloc és a la vista */
-  .barra-so { position: sticky; bottom: 0; z-index: 4; display: flex; align-items: center; gap: 8px; margin: 0 -16px; padding: 8px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--blanc); box-shadow: 0 -1px 0 var(--filet); }
-  .rodo { border: 0; background: var(--accent-suau); color: var(--accent); border-radius: 99px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
-  .rodo.gran-play { width: 56px; height: 56px; background: var(--accent); color: var(--sobre-color); }
+  .barra-so { position: sticky; bottom: 0; z-index: 4; display: flex; align-items: center; gap: 10px; margin: 0 -16px; padding: 10px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--flotant); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); box-shadow: inset 0 .5px 0 var(--filet); }
+  .rodo { border: 0; background: var(--gris-clar); color: var(--tinta); border-radius: 99px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .rodo.gran-play { width: 52px; height: 52px; background: var(--accent); color: var(--sobre-color); }
   .rodo:disabled { opacity: .4; cursor: default; }
   .info-so { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: var(--t-s); line-height: 1.3; }
   .info-so b { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .qui-ara { color: var(--gris); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: start; }
-  .progres-so { display: block; height: 3px; border-radius: 3px; background: var(--filet); margin-top: 4px; overflow: hidden; }
-  .progres-so i { display: block; height: 100%; background: var(--color-unitat, var(--tinta)); }
+  .progres-so { display: block; height: 3px; border-radius: 3px; background: var(--gris-clar); margin-top: 4px; overflow: hidden; }
+  .progres-so i { display: block; height: 100%; background: var(--accent); transition: width .4s var(--suau); }
   .velocitat { border: 1px solid var(--filet); background: var(--blanc); color: var(--tinta); border-radius: 99px; height: 36px; padding: 0 10px; font-size: var(--t-s); font-variant-numeric: tabular-nums; cursor: pointer; flex: none; }
   .velocitat[aria-pressed='true'] { background: var(--accent); color: var(--sobre-color); border-color: var(--accent); }
   @media (hover: hover) {
     .xip[aria-pressed='false']:hover, .rodo:not(.gran-play):not(:disabled):hover { background: var(--filet); }
     .xip.pc[aria-pressed='false']:hover { box-shadow: inset 0 0 0 2px var(--pt); }
-    .rodo.gran-play:not(:disabled):hover, .velocitat[aria-pressed='true']:hover { background: var(--tinta-clara); }
+    .rodo.gran-play:not(:disabled):hover, .velocitat[aria-pressed='true']:hover { background: var(--accent-fosc); }
     .velocitat[aria-pressed='false']:hover { background: var(--gris-clar); }
     .bomb-text:not(:disabled):hover { text-decoration: underline; text-decoration-color: var(--pt); text-underline-offset: 6px; }
   }

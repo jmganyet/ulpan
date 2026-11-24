@@ -12,43 +12,44 @@
   const base = $derived(`#/u/${u.id}`)
 </script>
 
+<Capcalera color={u.color} enrere={base} enrereText="Unitat {u.num}" titol="Gramàtica" nota={punt ? `${k}/${u.gramatica.length}` : undefined}>
+  {#snippet eines()}{#if punt}<OpcionsLectura />{/if}{/snippet}
+</Capcalera>
 {#if !punt}
-  <div class="aviat">
-    <a class="enrere" href={base}>‹ {u.titol}</a>
-    <p class="avis">Aquest punt de gramàtica no existeix.</p>
-  </div>
+  <p class="avis">Aquest punt de gramàtica no existeix.</p>
 {:else}
-  <div class="gramatica">
-    <Capcalera color={u.color} enrere={base} enrereText={u.titol} titol={punt.titol} nota="{k}/{u.gramatica.length}">
-      {#snippet eines()}<OpcionsLectura petit />{/snippet}
-    </Capcalera>
-    <p class="explicacio">{punt.explicacio}<Marques extra={punt.extra} /></p>
-    <ul class="exemples">
+  <h2 class="titol-gran">{punt.titol}</h2>
+  <p class="explica">{punt.explicacio}<Marques extra={punt.extra} /></p>
+  {#if punt.exemples.length}
+    <ul class="grup taula">
       {#each punt.exemples as l (l.id)}
-        <li>
-          <span class="heb"><Hebreu valor={l.text} classe="gran" subratllat={l.subratllat} /></span>
-          {#if l.extra || l.perComprovar}<span class="marques"><Marques extra={l.extra} perComprovar={l.perComprovar} /></span>{/if}
-          {#if l.ca}<span class="ca">{l.ca}</span>{/if}
-          {#if !l.perComprovar}<span class="so"><BotoSo audio={l.audio} etiqueta={l.text.u} /></span>{/if}
+        <li class="tf">
+          {#if !l.perComprovar}<BotoSo audio={l.audio} etiqueta={l.text.u} />{:else}<span></span>{/if}
+          <span class="ca">{l.ca ?? ''}<Marques extra={l.extra} perComprovar={l.perComprovar} /></span>
+          <span class="heb"><Hebreu valor={l.text} subratllat={l.subratllat} /></span>
         </li>
       {/each}
     </ul>
-    <a class="btn" href="{base}/exercicis">Practica-ho</a>
-    <nav class="duo">
-      {#if k > 1}<a class="btn clar" href="{base}/gramatica/{k - 1}">‹ Anterior</a>{:else}<span></span>{/if}
-      {#if k < u.gramatica.length}<a class="btn clar" href="{base}/gramatica/{k + 1}">Següent ›</a>{:else}<span></span>{/if}
-    </nav>
-  </div>
+  {/if}
+  <a class="btn sec pr" href="{base}/exercicis">Practica-ho</a>
+  <nav class="passos" aria-label="Punts de gramàtica">
+    {#if k > 1}<a class="enllac" href="{base}/gramatica/{k - 1}">‹ Anterior</a>{:else}<span></span>{/if}
+    <span class="punts" aria-hidden="true">{#each u.gramatica as g, i (g.id)}<i class:act={i === k - 1}></i>{/each}</span>
+    {#if k < u.gramatica.length}<a class="enllac" href="{base}/gramatica/{k + 1}">Següent ›</a>{:else}<span></span>{/if}
+  </nav>
 {/if}
 
 <style>
-  .aviat { padding-top: 8px; }
-  .explicacio { background: var(--blanc); border-radius: 16px; padding: 12px 14px; white-space: pre-line; }
-  .exemples { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-direction: column; gap: 8px; }
-  /* Cada exemple: hebreu i traducció a l'esquerra, el so al costat (sense files buides) */
-  li { background: var(--blanc); border-radius: 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'heb so' 'ca so'; align-items: center; gap: 2px 10px; padding: 8px 10px 8px 14px; }
-  .heb { grid-area: heb; justify-self: end; }
-  .marques { grid-column: 1; grid-row: 3; justify-self: start; margin: 2px 0 0; }
-  .ca { grid-area: ca; margin: 0; font-size: var(--t-s); }
-  .so { grid-area: so; }
+  .titol-gran { font-size: var(--t-xl); margin-top: 4px; }
+  .explica { background: var(--blanc); border-radius: 14px; padding: 14px 16px; font-size: var(--t-m); line-height: 1.45; white-space: pre-line; margin: 0; }
+  .explica :global([lang='he']) { font-size: var(--h-s); }
+  .tf { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 56px; padding: 6px 12px 6px 12px; position: relative; }
+  .tf + .tf::before { content: ''; position: absolute; top: 0; left: 16px; right: 0; height: .5px; background: var(--filet); }
+  .ca { font-size: var(--t-m); }
+  .heb { justify-self: end; font-size: var(--h-m); text-align: right; }
+  .tf :global(.so) { width: 40px; min-width: 40px; height: 40px; font-size: var(--h-s); }
+  .passos { display: flex; justify-content: space-between; align-items: center; }
+  .punts { display: flex; gap: 6px; }
+  .punts i { width: 7px; height: 7px; border-radius: 50%; background: var(--filet); }
+  .punts i.act { background: var(--accent); }
 </style>

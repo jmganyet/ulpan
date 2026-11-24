@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Unitat } from '../contingut/tipus'
   import type { Progres } from '../progres/srs'
+  import Capcalera from '../peces/Capcalera.svelte'
   import SessioPantalla from '../exercicis/SessioPantalla.svelte'
   import { sessioUnitat } from '../exercicis/sessio'
 
@@ -11,15 +12,8 @@
 </script>
 
 {#if passos.length === 0}
-  <div class="sessio">
-    <a class="enrere" href="#/u/{u.id}">‹ {u.titol}</a>
-    <h1>Exercicis</h1>
-    <p class="avis">No hi ha res per practicar en aquesta unitat ara mateix.</p>
-  </div>
+  <Capcalera color={u.color} enrere="#/u/{u.id}" enrereText="Unitat {u.num}" titol="Exercicis" />
+  <p class="avis">No hi ha res per practicar en aquesta unitat ara mateix.</p>
 {:else}
-  <SessioPantalla titol="Exercicis · {u.titol}" color={u.color} enrere="#/u/{u.id}" {passos} unitats={[u]} {progres} {canvia} />
+  <SessioPantalla titol={u.titol} color={u.color} enrere="#/u/{u.id}" {passos} unitats={[u]} {progres} {canvia} subtitol="{u.titol} · exercicis" />
 {/if}
-
-<style>
-  .sessio { padding-top: 8px; }
-</style>

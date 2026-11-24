@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { ambIconaDistinta, opcionsDistractores, sessioRepas, sessioUnitat } from './sessio'
+import { ambIconaDistinta, opcionsDistractores, sessioDificils, sessioRepas, sessioUnitat } from './sessio'
 import type { Paraula } from '../contingut/tipus'
 import { dues, llavor, par, forat } from './fixtures'
 import { progresBuit, respon } from '../progres/srs'
@@ -152,5 +152,15 @@ describe('paraules vistes però no contestades (R16)', () => {
     expect(noves).toEqual(['u01-0', 'u01-1', 'u01-2', 'u01-3', 'u01-4'])
     const d = sessioRepas(u, { ...progresBuit(), darrera: { unitat: 'u02', pas: 'vocabulari' } }, ara, 5, llavor())
     expect(d.filter((x) => x.tipus === 'paraula-nova').map((x) => x.ref)).toEqual(['u02-0', 'u02-1', 'u02-2', 'u02-3'])
+  })
+})
+
+describe('sessioDificils', () => {
+  it('només les paraules fallades més d\'un cop, les de més errors primer', () => {
+    let p = progresBuit()
+    for (let i = 0; i < 2; i++) p = respon(p, 'u01-0', false, 1)
+    for (let i = 0; i < 3; i++) p = respon(p, 'u02-1', false, 1)
+    p = respon(p, 'u01-1', false, 1)
+    expect(sessioDificils(dues(), p).map((x) => x.ref)).toEqual(['u02-1', 'u01-0'])
   })
 })
