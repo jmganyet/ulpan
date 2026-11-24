@@ -32,7 +32,7 @@ describe('guió del pòdcast', () => {
   it('quatre capítols, amb la introducció al primer i el comiat a l\'últim', () => {
     const { pla } = plaEpisodi(u)
     expect(pla.capitols.map((c) => c.titol)).toEqual(['Diàlegs seguits', 'Escolta i repeteix', 'Pregunta i resposta', 'Repàs'])
-    expect(pla.capitols[0].segments[0].clips).toContainEqual({ tipus: 'tts', text: 'Bereixit. Unitat 1: Presentacions.', veu: JOANA })
+    expect(pla.capitols[0].segments[0].clips).toContainEqual({ tipus: 'tts', text: 'Bereixit. Unitat 1: Presentacions. Diàlegs, paraules, preguntes i repàs.', veu: JOANA })
     expect(pla.capitols[3].segments.at(-1)!.ca).toBe('Fins a la propera')
   })
   it('diàlegs: les línies comprovades seguides i després amb la traducció, amb la veu de qui parla', () => {
