@@ -23,10 +23,10 @@ describe('Hebreu', () => {
     render(Hebreu, { valor: { u: 'אני' } })
     expect(screen.getByText('אני')).toBeTruthy()
   })
-  it('amb extraVocals i vocals visibles porta la marca extra', async () => {
+  it('les vocals afegides no porten marca: ho explica el full de Lectura', async () => {
     desaPreferencies({ vocals: true, lletra: 'quadrada', sons: true, translit: true, dialegLent: false, traduccio: false, repetir: false, objectiu: 20 })
     render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם', extraVocals: true } })
-    expect(screen.getByText('extra')).toBeTruthy()
+    expect(screen.queryByText('extra')).toBeNull()
   })
   it('sense vocals visibles no hi ha marca extra', async () => {
     render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם', extraVocals: true } })

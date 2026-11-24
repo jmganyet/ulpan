@@ -3,7 +3,6 @@
   import { treuVocals } from '../hebreu'
   import { pref } from '../preferencies.svelte'
   import EnLletra from './EnLletra.svelte'
-  import Marques from './Marques.svelte'
 
   type Props = {
     valor: HebreuT; /** Força les vocals (vocabulari) sense mirar la preferència. */ sempreVocals?: boolean; classe?: string
@@ -30,4 +29,4 @@
 
 {#snippet contingut()}{#if clau.size}{#each trossos(text, clau) as t}{#if typeof t === 'string'}{t}{:else}{t[0]}<u>{t[1]}</u>{t[2]}{/if}{/each}{:else}{text}{/if}{/snippet}
 
-<EnLletra lletra={pref.lletra} {classe}>{@render contingut()}</EnLletra>{#if ambVocals && valor.n !== undefined}<Marques extra={valor.extraVocals} />{/if}
+<EnLletra lletra={pref.lletra} {classe}>{@render contingut()}</EnLletra>

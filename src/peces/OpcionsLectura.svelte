@@ -76,7 +76,7 @@
         <button type="button" class="tanca-full" onclick={tanca}>Fet</button>
       </div>
       <div class="grup">
-        <Interruptor actiu={pref.vocals} alCanviar={pref.setVocals} nom="Vocals (nikud)" explicacio="Els punts de les vocals" />
+        <Interruptor actiu={pref.vocals} alCanviar={pref.setVocals} nom="Vocals (nikud)" explicacio="Als diàlegs i exercicis les afegeix l'app: no són al dossier" />
         <div class="f">
           <span class="f-t">Lletra</span>
           <Segments opcions={LLETRES} valor={pref.lletra} etiqueta="Lletra" tria={pref.setLletra}>
