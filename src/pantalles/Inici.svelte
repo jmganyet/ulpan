@@ -94,7 +94,8 @@
   .unitat { --filet-esq: 56px; min-height: 50px; gap: 12px; }
   .nom { flex: 1; }
   .unitat :global(.icona), .grup :global(.icona) { color: var(--chev); }
-  .num.lletra { background: var(--tinta); font-family: 'FrankRuehl', serif; font-size: var(--h-s); font-weight: 400; }
+  /* Rajola gris amb la lletra en tinta: abans, tinta sobre tinta en mode fosc (un quadrat buit). */
+  .num.lletra { background: var(--gris-clar); color: var(--tinta); font-family: 'FrankRuehl', serif; font-size: var(--h-s); font-weight: 400; }
   .pct { font-size: var(--t-s); color: var(--gris); font-variant-numeric: tabular-nums; width: 40px; text-align: right; }
   .barra { width: 48px; height: 4px; border-radius: 4px; background: var(--gris-clar); overflow: hidden; flex: none; }
   .barra b { display: block; height: 100%; border-radius: 4px; background: var(--u); transform-origin: left; animation: omple .9s var(--suau) both; animation-delay: calc(var(--i) * 70ms + .2s); }
