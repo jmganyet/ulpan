@@ -108,7 +108,7 @@ button { font: inherit; color: inherit; }
 .f-d { font-size: var(--t-s); color: var(--gris); font-variant-numeric: tabular-nums; }
 .chev { color: var(--chev); flex: none; }
 .f.perill { color: var(--mal-text); }
-.targeta { background: var(--blanc); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.bloc { background: var(--blanc); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
 /* El número de la unitat, en un quadradet del seu color */
 .num { width: 30px; height: 30px; flex: none; border-radius: 8px; display: grid; place-items: center; background: var(--u, var(--accent)); color: var(--sobre-color); font-size: var(--t-s); font-weight: 600; }
 .etiq { font-size: var(--t-xs); color: var(--gris); }

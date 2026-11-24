@@ -179,6 +179,7 @@
   .tres b { font-size: var(--t-l); font-variant-numeric: tabular-nums; }
   .tres span { font-size: var(--t-xs); color: var(--gris); text-align: center; }
   .resum .quadrada { font-size: var(--h-s); }
+  .resum li + li::before { content: ''; position: absolute; top: 0; left: 14px; right: 0; height: .5px; background: var(--filet); }
   .botons { display: flex; flex-direction: column; gap: 8px; }
 
   /* La disposició dels exercicis, compartida per tots: tot ha de cabre en una pantalla de mòbil (2026-11-04) */

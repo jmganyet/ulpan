@@ -38,7 +38,7 @@
 
 <GranCap titol="Progrés" />
 
-<section class="targeta">
+<section class="bloc">
   <div class="anell-fila">
     <svg class="anell" viewBox="0 0 104 104" role="img" aria-label="Objectiu d'avui: {obj.fet} de {obj.objectiu} respostes">
       <circle class="pista-anell" cx="52" cy="52" r="44" fill="none" stroke-width="12"></circle>
@@ -54,7 +54,7 @@
   </div>
 </section>
 
-<a href="#/progres/insignies" class="targeta ins-card fila">
+<a href="#/progres/insignies" class="bloc ins-card fila">
   <span class="t-cap"><span class="t-tit">Insígnies</span><span class="t-sub">{guanyades.length} de {insignies.length} <Icona nom="ui/caret-right" mida="12px" /></span></span>
   {#if guanyades.length}
     <span class="mms">{#each guanyades.slice(0, 5) as g, i (g.insignia.id)}<Medalla insignia={g.insignia} mida="mini" {i} />{/each}</span>
@@ -62,7 +62,7 @@
   {#if seguent}<span class="t-sub">Pròxima: {seguent.insignia.nom} · {seguent.v} de {seguent.max} {seguent.insignia.unitat}</span>{/if}
 </a>
 
-<section class="targeta">
+<section class="bloc">
   <div class="t-cap"><h2 class="t-tit">Repassos que vénen</h2><span class="t-sub" aria-live="polite">{prev[diaSel]} paraules {diaSel === 0 ? 'avui' : `el ${nomDia(diaSel)}`}</span></div>
   <div class="barres">
     {#each prev as v, i (i)}
@@ -75,7 +75,7 @@
   </div>
 </section>
 
-<section class="targeta">
+<section class="bloc">
   <div class="t-cap"><h2 class="t-tit">Domini per unitat</h2></div>
   <div class="dom">
     {#each index as u, i (u.id)}
@@ -96,7 +96,7 @@
   </div>
 </section>
 
-<section class="targeta">
+<section class="bloc">
   <div class="t-cap"><h2 class="t-tit">Activitat</h2><span class="t-sub">12 setmanes</span></div>
   <div class="calor" role="img" aria-label="Dies d'estudi de les últimes 12 setmanes">
     {#each calor as n, k (k)}<span class="cel" style:background={n < 0 ? 'transparent' : `var(--calor-${n})`} style:animation-delay="{300 + Math.floor(k / 7) * 35}ms"></span>{/each}

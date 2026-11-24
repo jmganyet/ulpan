@@ -65,7 +65,7 @@
   <section class="repas">
     <p class="etiq">{nomesDificils ? 'Paraules difícils' : 'Toca repassar avui'}</p>
     <p class="xifra"><Compta valor={nomesDificils ? dificils.length : venc.length} /> <span>paraules</span></p>
-    <p class="nota">Uns {minutsDe(nomesDificils ? dificils.length : venc.length)} minuts{#if !nomesDificils && procedencia(venc, index)} · {procedencia(venc, index)}{/if}</p>
+    <p class="nota">Uns {minutsDe(nomesDificils ? dificils.length : venc.length)} minuts{!nomesDificils && procedencia(venc, index) ? ` · ${procedencia(venc, index)}` : ''}</p>
     <a class="btn pr" href={nomesDificils ? '#/repas/dificils' : '#/repas/sessio'}>Comença el repàs</a>
   </section>
 {/if}
@@ -93,6 +93,7 @@
   .xifra { font-size: var(--t-xifra); font-weight: 700; letter-spacing: -.5px; line-height: 1.05; font-variant-numeric: tabular-nums; }
   .xifra > span:last-child { font-size: var(--t-m); font-weight: 400; color: var(--gris); letter-spacing: 0; }
   .nota { font-size: var(--t-s); color: var(--gris); margin-bottom: 10px !important; }
+  li + li .f::before { content: ''; position: absolute; top: 0; left: 14px; right: 0; height: .5px; background: var(--filet); }
   .he { font-family: 'FrankRuehl', serif; font-size: var(--h-s); }
   .buit { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 48px 24px 24px; }
   .ic-buit { width: 72px; height: 72px; border-radius: 50%; background: var(--accent-suau); color: var(--accent); display: grid; place-items: center; animation: pop .6s var(--molla) both; }
