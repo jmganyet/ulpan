@@ -6,10 +6,16 @@ import type { Curat } from './genera-contingut'
 
 export type ContextValida = { icones: Set<string>; imatges: Set<string> }
 
-/** Noms d'icona de Phosphor (duotone) llegits del paquet instal·lat. */
+/** Noms de les icones de Phosphor (duotone) que porta l'app: els SVG copiats a src/icones/. */
 export function iconesPhosphor(): Set<string> {
-  const css = readFileSync(join(process.cwd(), 'node_modules/@phosphor-icons/web/src/duotone/style.css'), 'utf8')
-  return new Set([...css.matchAll(/\.ph-duotone\.ph-([a-z0-9-]+):before/g)].map((m) => m[1]))
+  const d = join(process.cwd(), 'src/icones')
+  return new Set(existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)) : [])
+}
+
+/** Si la icona és de Phosphor però encara no s'ha copiat a l'app, d'on s'ha de copiar. */
+function origenPhosphor(nom: string): string | null {
+  const f = join('node_modules/@phosphor-icons/core/assets/duotone', `${nom}-duotone.svg`)
+  return existsSync(join(process.cwd(), f)) ? f : null
 }
 
 export function imatgesPropies(): Set<string> {
@@ -90,7 +96,10 @@ export function valida(u: Unitat, curat: Curat, context: ContextValida = ctx()):
     if (!ids.has(id)) err.push(`icona de «${id}»: la paraula no existeix`)
     if (nom.startsWith('propia:')) {
       if (!context.imatges.has(nom.slice(7))) err.push(`icona «${nom}» (${id}): no hi ha el fitxer a public/imatges/`)
-    } else if (!context.icones.has(nom)) err.push(`icona «${nom}» (${id}): no és una icona de Phosphor`)
+    } else if (!context.icones.has(nom)) {
+      const origen = origenPhosphor(nom)
+      err.push(origen ? `icona «${nom}» (${id}): copia ${origen} a src/icones/${nom}.svg` : `icona «${nom}» (${id}): no és una icona de Phosphor`)
+    }
   }
 
   // Extres.
