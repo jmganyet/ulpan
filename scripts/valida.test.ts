@@ -40,9 +40,13 @@ describe('valida', () => {
     const e = errors({ icones: { 'u05-3': 'no-existeix' } })
     expect(e.some((m) => m.includes('no-existeix'))).toBe(true)
   })
-  it('icona Phosphor vàlida, i propia que no hi és', () => {
-    expect(errors({ icones: { 'u05-3': 'house' } })).toEqual([])
+  it('icona Fluent, composta i color vàlides; propia i Fluent que no hi són', () => {
+    expect(errors({ icones: { 'u05-3': 'fluent:house' } })).toEqual([])
+    expect(errors({ icones: { 'u05-3': 'fluent:index-pointing-at-the-viewer+woman*2' } })).toEqual([])
+    expect(errors({ icones: { 'u05-3': 'color:#000000' } })).toEqual([])
     expect(errors({ icones: { 'u05-3': 'propia:cap.svg' } }).length).toBe(1)
+    expect(errors({ icones: { 'u05-3': 'fluent:cap+man' } }).length).toBe(1)
+    expect(errors({ icones: { 'u05-3': 'color:negre' } }).some((m) => m.includes('format'))).toBe(true)
   })
   it('correcta fora de rang', () => {
     const e = errors({ exercicis: [{ tipus: 'forat', origen: 'extra', extra: true, frase: { u: 'x' }, opcions: ['a', 'b'], correcta: 2, retro: '' }] })

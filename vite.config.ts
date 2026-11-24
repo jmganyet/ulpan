@@ -43,7 +43,7 @@ export default defineConfig({
       includeAssets: ['contingut/*.json', 'fonts/*', 'imatges/*', 'icona.svg', 'apple-touch-icon.png'],
       workbox: {
         // El JSON del pòdcast (capítols i transcripció, uns 30 kB) va precarregat: sense connexió també cal.
-        globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*', 'podcasts/*.json'],
+        globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*', 'imatges/fluent/*.svg', 'podcasts/*.json'],
         globIgnores: ['audio/**', 'podcasts/*.m4a'],
         // Amb ESTATICS, el runtime de Workbox va dins el service worker (un .js a part no passaria per la porta).
         inlineWorkboxRuntime: !!ESTATICS,

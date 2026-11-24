@@ -3,8 +3,9 @@ import { join } from 'node:path'
 import type { Unitat } from '../src/contingut/tipus'
 import { iguals, normalitza } from '../src/hebreu'
 import type { Curat } from './genera-contingut'
+import { fitxersFluent, llegeixImatge } from '../src/contingut/imatge'
 
-export type ContextValida = { icones: Set<string>; imatges: Set<string> }
+export type ContextValida = { icones: Set<string>; imatges: Set<string>; fluent?: Set<string> }
 
 /** Noms de les icones de Phosphor (duotone) que porta l'app: els SVG copiats a src/icones/. */
 export function iconesPhosphor(): Set<string> {
@@ -23,8 +24,28 @@ export function imatgesPropies(): Set<string> {
   return new Set(existsSync(d) ? readdirSync(d) : [])
 }
 
+export function imatgesFluent(): Set<string> {
+  const d = join(process.cwd(), 'public/imatges/fluent')
+  return new Set(existsSync(d) ? readdirSync(d) : [])
+}
+
 let ctxDefecte: ContextValida | undefined
-const ctx = (): ContextValida => (ctxDefecte ??= { icones: iconesPhosphor(), imatges: imatgesPropies() })
+const ctx = (): ContextValida => (ctxDefecte ??= { icones: iconesPhosphor(), imatges: imatgesPropies(), fluent: imatgesFluent() })
+
+/** Errors d'una icona: format, i que hi hagi els fitxers. */
+function erradaIcona(nom: string, id: string, context: ContextValida): string[] {
+  const im = llegeixImatge(nom)
+  if (!im) return [`icona «${nom}» (${id}): format desconegut`]
+  if (im.tipus === 'fluent' || im.tipus === 'composta')
+    return fitxersFluent(im).filter((f) => !context.fluent?.has(f))
+      .map((f) => `icona «${nom}» (${id}): no hi ha ${f} a public/imatges/fluent/`)
+  if (im.tipus === 'color') return []
+  if (im.tipus === 'propia')
+    return context.imatges.has(im.fitxer) ? [] : [`icona «${nom}» (${id}): no hi ha el fitxer a public/imatges/`]
+  if (context.icones.has(nom)) return []
+  const origen = origenPhosphor(nom)
+  return [origen ? `icona «${nom}» (${id}): copia ${origen} a src/icones/${nom}.svg` : `icona «${nom}» (${id}): no és una icona de Phosphor`]
+}
 
 export function valida(u: Unitat, curat: Curat, context: ContextValida = ctx()): Error[] {
   const err: string[] = []
@@ -94,13 +115,10 @@ export function valida(u: Unitat, curat: Curat, context: ContextValida = ctx()):
   const ids = new Set(u.vocabulari.map((p) => p.id))
   for (const [id, nom] of Object.entries(curat.icones ?? {})) {
     if (!ids.has(id)) err.push(`icona de «${id}»: la paraula no existeix`)
-    if (nom.startsWith('propia:')) {
-      if (!context.imatges.has(nom.slice(7))) err.push(`icona «${nom}» (${id}): no hi ha el fitxer a public/imatges/`)
-    } else if (!context.icones.has(nom)) {
-      const origen = origenPhosphor(nom)
-      err.push(origen ? `icona «${nom}» (${id}): copia ${origen} a src/icones/${nom}.svg` : `icona «${nom}» (${id}): no és una icona de Phosphor`)
-    }
+    err.push(...erradaIcona(nom, id, context))
   }
+  for (const p of u.vocabulari.filter((p) => p.extra || /-x\d+$/.test(p.id)))
+    if (p.icona && !curat.icones?.[p.id]) err.push(...erradaIcona(p.icona, p.id, context))
 
   // Extres.
   for (const [i, p] of (curat.extres?.vocabulari ?? []).entries())

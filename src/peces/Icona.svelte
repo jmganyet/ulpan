@@ -1,19 +1,33 @@
 <script lang="ts">
-  import { BASE, ESTATICS } from '../contingut/index'
+  import { ESTATICS } from '../contingut/index'
+  import { llegeixImatge } from '../contingut/imatge'
 
-  // Icones de Phosphor en SVG, copiades de @phosphor-icons/core: a src/icones/, les del vocabulari (pes duotone);
-  // a src/icones/ui/, les de la interfície (pes regular, i fill per als controls de so), amb el prefix «ui/».
-  // Agafen el color del text (currentColor) i la mida de la lletra del voltant (1em).
+  // Icones de Phosphor en SVG, copiades de @phosphor-icons/core a src/icones/ui/ (interfície: pes regular,
+  // i fill per als controls de so). Agafen el color del text (currentColor) i la mida de la lletra del voltant (1em).
+  // Les il·lustracions del vocabulari són emojis Fluent plans (public/imatges/fluent/, MIT), rajoles compostes
+  // de mà + persona per als pronoms, o una mostra de color: vegeu src/contingut/imatge.ts.
   const fitxers = import.meta.glob('../icones/**/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 
-  /** `nom`: icona de Phosphor (`house`, `ui/play`) o dibuix propi (`propia:<fitxer>.svg`). */
+  /** `nom`: icona de Phosphor (`ui/play`), `fluent:<slug>`, `fluent:<mà>+<persona>[*2]`, `color:#hex` o `propia:<fitxer>.svg`. */
   let { nom, mida = '1em' }: { nom: string; mida?: string } = $props()
-  const propia = $derived(nom.startsWith('propia:') ? `${ESTATICS}imatges/${nom.slice('propia:'.length)}` : null)
-  const svg = $derived(fitxers[`../icones/${nom}.svg`] ?? '')
+  const im = $derived(llegeixImatge(nom))
+  const fluent = (slug: string) => `${ESTATICS}imatges/fluent/${slug}.svg`
+  const svg = $derived(im?.tipus === 'phosphor' || im === null ? (fitxers[`../icones/${nom}.svg`] ?? '') : '')
 </script>
 
-{#if propia}
-  <img src={propia} alt="" style:width={mida} style:height={mida} />
+{#if im?.tipus === 'fluent'}
+  <img src={fluent(im.slug)} alt="" width="32" height="32" style:width={mida} style:height={mida} />
+{:else if im?.tipus === 'composta'}
+  <!-- La persona (o dues) gran; la mà, petita al racó de baix a l'esquerra. -->
+  <span class="composta" class:dues={im.dues} style:width={mida} style:height={mida} aria-hidden="true">
+    {#if im.dues}<img class="persona darrere" src={fluent(im.persona)} alt="" width="32" height="32" />{/if}
+    <img class="persona" src={fluent(im.persona)} alt="" width="32" height="32" />
+    <img class="ma" src={fluent(im.ma)} alt="" width="32" height="32" />
+  </span>
+{:else if im?.tipus === 'color'}
+  <span class="mostra-caixa" style:width={mida} style:height={mida} aria-hidden="true"><span class="mostra" style:background={im.hex}></span></span>
+{:else if im?.tipus === 'propia'}
+  <img src={`${ESTATICS}imatges/${im.fitxer}`} alt="" style:width={mida} style:height={mida} />
 {:else}
   <span class="icona" style:width={mida} style:height={mida} aria-hidden="true">{@html svg}</span>
 {/if}
@@ -21,5 +35,16 @@
 <style>
   .icona { display: inline-flex; flex: none; vertical-align: -0.125em; }
   .icona :global(svg) { width: 100%; height: 100%; }
-  img { display: block; }
+  img { display: block; flex: none; }
+
+  .composta { position: relative; display: block; flex: none; }
+  .composta img { position: absolute; }
+  .persona { width: 80%; height: 80%; top: 0; right: 0; }
+  .dues .persona { width: 66%; height: 66%; top: 6%; right: 0; }
+  .dues .persona.darrere { top: 0; right: 30%; }
+  .ma { width: 52%; height: 52%; left: 0; bottom: 0; }
+
+  .mostra-caixa { display: grid; place-items: center; flex: none; }
+  /* El filet fa visible el negre en mode fosc i el blanc en mode clar. */
+  .mostra { width: 78%; height: 78%; border-radius: 24%; box-shadow: inset 0 0 0 1.5px var(--filet); }
 </style>
