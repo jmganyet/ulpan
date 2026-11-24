@@ -24,7 +24,8 @@
   let boto: HTMLButtonElement | undefined = $state()
   let full: HTMLDivElement | undefined = $state()
 
-  const tanca = () => { obert = false; boto?.focus() }
+  // L'app deixa de ser inert abans de tornar el focus al botó (un element inert no el pot rebre).
+  const tanca = () => { obert = false; document.querySelector('.app')?.removeAttribute('inert'); boto?.focus() }
 
   /** El full va al final del <body>, germà de l'app, perquè l'app es pugui fer inert mentre és obert. */
   function alCos(node: HTMLElement) {
