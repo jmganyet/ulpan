@@ -51,7 +51,7 @@
 
 <style>
   .inici { display: flex; flex-direction: column; gap: 10px; padding-top: 22px; }
-  .gran-bloc { background: var(--accent); color: var(--blanc); border-radius: 22px; padding: 16px; }
+  .gran-bloc { background: var(--accent); color: var(--sobre-color); border-radius: 22px; padding: 16px; }
   .gran-bloc .petit { color: var(--blanc-75); }
   .x { font-size: var(--t-l); font-weight: 600; }
   .continua { display: flex; gap: 10px; align-items: center; background: var(--blanc); border-radius: 18px; padding: 12px; text-decoration: none; }

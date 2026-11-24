@@ -26,7 +26,7 @@
 
 <style>
   .targeta { background: var(--blanc); border-radius: 20px; overflow: hidden; }
-  .plafo { height: 76px; display: flex; align-items: center; justify-content: center; color: var(--blanc); font-size: 48px; }
+  .plafo { height: 76px; display: flex; align-items: center; justify-content: center; color: var(--sobre-color); font-size: 48px; }
   .targeta-cos { padding: 8px 12px 10px; text-align: center; }
   .ca { font-size: var(--t-m); margin-top: 2px; }
   .targeta-peu { margin-top: 8px; display: flex; justify-content: center; align-items: center; gap: 6px; }

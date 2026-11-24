@@ -58,6 +58,6 @@
 </div>
 
 <style>
-  .plafo { display: flex; align-items: center; justify-content: center; color: var(--blanc); height: 60px; border-radius: 12px; font-size: 36px; }
+  .plafo { display: flex; align-items: center; justify-content: center; color: var(--sobre-color); height: 60px; border-radius: 12px; font-size: 36px; }
   .gran-plafo { height: 92px; border-radius: 18px; font-size: 52px; }
 </style>

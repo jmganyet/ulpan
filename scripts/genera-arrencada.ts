@@ -7,10 +7,11 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import sharp from 'sharp'
 
 // Els colors de l'estil Apple de l'app: si canvien a base.css, cal tornar a generar les pantalles.
-const FONS = '#f2f2f7'
-const TARGETA = '#ffffff'
-const PESTANYES = '#f9f9f9'
-const FILET = '#d1d1d6'
+type Tema = { sufix: string; media: string; fons: string; targeta: string; pestanyes: string; filet: string }
+const TEMES: Tema[] = [
+  { sufix: '', media: ' and (prefers-color-scheme: light)', fons: '#f2f2f7', targeta: '#ffffff', pestanyes: '#f9f9f9', filet: '#d1d1d6' },
+  { sufix: '-fosc', media: ' and (prefers-color-scheme: dark)', fons: '#000000', targeta: '#1c1c1e', pestanyes: '#161616', filet: '#38383a' },
+]
 
 type Aparell = { w: number; h: number; r: number; dalt: number; baix: number }
 
@@ -37,7 +38,7 @@ const APARELLS: Aparell[] = [
 ]
 
 /** L'inici buit, en punts CSS: les mateixes caixes que l'inici, sense res a dins. */
-function svg({ w, h, dalt, baix }: Aparell): string {
+function svg({ w, h, dalt, baix }: Aparell, { fons: FONS, targeta: TARGETA, pestanyes: PESTANYES, filet: FILET }: Tema): string {
   const ample = Math.min(w, 520) - 32
   const x = (w - ample) / 2
   const caixa = (y: number, alt: number) => `<rect x="${x}" y="${y}" width="${ample}" height="${alt}" rx="14" fill="${TARGETA}"/>`
@@ -55,11 +56,11 @@ ${caixa(y0 + 274, 200)}
 
 mkdirSync('public/arrencada', { recursive: true })
 const links: string[] = []
-for (const a of APARELLS) {
-  const nom = `arrencada-${a.w * a.r}x${a.h * a.r}.png`
-  await sharp(Buffer.from(svg(a)), { density: 72 * a.r }).resize(a.w * a.r, a.h * a.r).png().toFile(`public/arrencada/${nom}`)
+for (const t of TEMES) for (const a of APARELLS) {
+  const nom = `arrencada-${a.w * a.r}x${a.h * a.r}${t.sufix}.png`
+  await sharp(Buffer.from(svg(a, t)), { density: 72 * a.r }).resize(a.w * a.r, a.h * a.r).png().toFile(`public/arrencada/${nom}`)
   links.push(
-    `    <link rel="apple-touch-startup-image" href="/arrencada/${nom}" media="(device-width: ${a.w}px) and (device-height: ${a.h}px) and (-webkit-device-pixel-ratio: ${a.r}) and (orientation: portrait)" />`,
+    `    <link rel="apple-touch-startup-image" href="/arrencada/${nom}" media="(device-width: ${a.w}px) and (device-height: ${a.h}px) and (-webkit-device-pixel-ratio: ${a.r}) and (orientation: portrait)${t.media}" />`,
   )
 }
 
@@ -70,4 +71,4 @@ const i = html.indexOf(INICI)
 const j = html.indexOf(FI)
 if (i < 0 || j < 0) throw new Error(`Falten els marcadors ${INICI} i ${FI} a index.html`)
 writeFileSync('index.html', html.slice(0, i + INICI.length) + '\n' + links.join('\n') + '\n    ' + html.slice(j))
-console.log(`${APARELLS.length} pantalles d'arrencada a public/arrencada/`)
+console.log(`${APARELLS.length * TEMES.length} pantalles d'arrencada a public/arrencada/`)

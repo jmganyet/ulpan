@@ -121,7 +121,7 @@
   .bloc-conversa { margin: 14px 0 26px; }
   .titol-bloc { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: var(--t-l); margin: 0 0 8px; text-wrap: balance; }
   .xip { border: 0; background: var(--gris-clar); color: var(--tinta); border-radius: 99px; padding: 7px 11px; font-size: var(--t-s); cursor: pointer; flex: none; }
-  .xip[aria-pressed='true'] { background: var(--accent); color: var(--blanc); }
+  .xip[aria-pressed='true'] { background: var(--accent); color: var(--sobre-color); }
   /* Qui fas tu: tots els personatges a la vista, en una línia */
   .fas-de { margin: 6px 0 4px; }
   .personatges { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; margin: 0 0 6px; min-width: 0; }
@@ -136,7 +136,7 @@
   .pc2 { --pf: var(--pc2-fons); --pt: var(--pc2-tinta); } .pc3 { --pf: var(--pc3-fons); --pt: var(--pc3-tinta); }
   .pc4 { --pf: var(--pc4-fons); --pt: var(--pc4-tinta); }
   .xip.pc { background: var(--pf); color: var(--pt); box-shadow: inset 0 0 0 1px var(--vora-suau); }
-  .xip.pc[aria-pressed='true'] { background: var(--pt); color: var(--blanc); }
+  .xip.pc[aria-pressed='true'] { background: var(--pt); color: var(--sobre-color); }
   .bomb.actual { box-shadow: 0 0 0 3px var(--tinta); }
   .qui { display: block; font-size: var(--t-xs); font-weight: 600; color: var(--pt); }
   .bomb-text { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; padding: 0; text-align: inherit; display: block; }
@@ -148,7 +148,7 @@
   /* Reproductor: barra fixa a baix mentre el bloc és a la vista */
   .barra-so { position: sticky; bottom: 0; z-index: 4; display: flex; align-items: center; gap: 8px; margin: 0 -16px; padding: 8px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--blanc); box-shadow: 0 -1px 0 var(--filet); }
   .rodo { border: 0; background: var(--accent-suau); color: var(--accent); border-radius: 99px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
-  .rodo.gran-play { width: 56px; height: 56px; background: var(--accent); color: var(--blanc); }
+  .rodo.gran-play { width: 56px; height: 56px; background: var(--accent); color: var(--sobre-color); }
   .rodo:disabled { opacity: .4; cursor: default; }
   .info-so { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: var(--t-s); line-height: 1.3; }
   .info-so b { font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -156,7 +156,7 @@
   .progres-so { display: block; height: 3px; border-radius: 3px; background: var(--filet); margin-top: 4px; overflow: hidden; }
   .progres-so i { display: block; height: 100%; background: var(--color-unitat, var(--tinta)); }
   .velocitat { border: 1px solid var(--filet); background: var(--blanc); color: var(--tinta); border-radius: 99px; height: 36px; padding: 0 10px; font-size: var(--t-s); font-variant-numeric: tabular-nums; cursor: pointer; flex: none; }
-  .velocitat[aria-pressed='true'] { background: var(--accent); color: var(--blanc); border-color: var(--accent); }
+  .velocitat[aria-pressed='true'] { background: var(--accent); color: var(--sobre-color); border-color: var(--accent); }
   @media (hover: hover) {
     .xip[aria-pressed='false']:hover, .rodo:not(.gran-play):not(:disabled):hover { background: var(--filet); }
     .xip.pc[aria-pressed='false']:hover { box-shadow: inset 0 0 0 2px var(--pt); }
