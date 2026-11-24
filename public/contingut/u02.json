@@ -747,7 +747,7 @@
             "n": "מִי זֹאת? — הָאָחוֹת שֶׁל רוֹבֶּרְטוֹ.",
             "extraVocals": true
           },
-          "ca": "Qui és? — La germana del Roberto.",
+          "ca": "Qui és? — La germana d'en Roberto.",
           "perComprovar": false,
           "audio": {
             "normal": "b3805898206c.m4a",
@@ -1032,7 +1032,7 @@
             "n": "הוּא אַבָּא שֶׁל רוֹבֶּרְטוֹ.",
             "extraVocals": true
           },
-          "ca": "És el pare del Roberto.",
+          "ca": "És el pare d'en Roberto.",
           "perComprovar": false,
           "audio": {
             "normal": "5d05c05425fa.m4a",
@@ -1046,7 +1046,7 @@
             "n": "הֵם הַהוֹרִים שֶׁל רוֹבֶּרְטוֹ וְשֶׁל אֶסְתֵּר.",
             "extraVocals": true
           },
-          "ca": "Són els pares del Roberto i de l'Ester.",
+          "ca": "Són els pares d'en Roberto i de l'Ester.",
           "perComprovar": false,
           "audio": {
             "normal": "e3ad786367ff.m4a",
@@ -1840,7 +1840,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "És el pare del Roberto.",
+          "ca": "És el pare d'en Roberto.",
           "audio": {
             "normal": "5d05c05425fa.m4a",
             "lent": "5d05c05425fa.m4a"
@@ -1936,7 +1936,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "És la mare del Roberto.",
+          "ca": "És la mare d'en Roberto.",
           "audio": {
             "normal": "5944592d49d4.m4a",
             "lent": "5944592d49d4.m4a"
@@ -2004,7 +2004,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "Són la mare i el pare del Roberto i de l'Ester.",
+          "ca": "Són la mare i el pare d'en Roberto i de l'Ester.",
           "audio": {
             "normal": "f1c31d4f08dd.m4a",
             "lent": "f1c31d4f08dd.m4a"
@@ -2018,7 +2018,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "Són els pares del Roberto i de l'Ester.",
+          "ca": "Són els pares d'en Roberto i de l'Ester.",
           "audio": {
             "normal": "e3ad786367ff.m4a",
             "lent": "e3ad786367ff.m4a"
@@ -2044,7 +2044,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "Són el Roberto i l'Ester. Són els fills de la Sara i l'Itshak.",
+          "ca": "Són en Roberto i l'Ester. Són els fills de la Sara i l'Itshak.",
           "audio": {
             "normal": "96bc6ce1d18d.m4a",
             "lent": "96bc6ce1d18d.m4a"
@@ -2072,7 +2072,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "El Roberto és fill. És el fill de la Sara i l'Itshak.",
+          "ca": "En Roberto és fill. És el fill de la Sara i l'Itshak.",
           "audio": {
             "normal": "aba2af2398d6.m4a",
             "lent": "aba2af2398d6.m4a"
@@ -2097,7 +2097,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "El Roberto és germà. És el germà de l'Ester.",
+          "ca": "En Roberto és germà. És el germà de l'Ester.",
           "audio": {
             "normal": "0b1a7fa74994.m4a",
             "lent": "0b1a7fa74994.m4a"
@@ -2123,7 +2123,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "La Sara, l'Itshak, l'Ester i el Roberto són una família.",
+          "ca": "La Sara, l'Itshak, l'Ester i en Roberto són una família.",
           "audio": {
             "normal": "f2f2bbc57b6d.m4a",
             "lent": "f2f2bbc57b6d.m4a"
@@ -2513,7 +2513,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "5. ____ és alumne? — El Roberto."
+          "ca": "5. ____ és alumne? — En Roberto."
         },
         {
           "id": "pag-14-b4-l5",
@@ -2533,7 +2533,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "7. ____ és això? — El llibre del Roberto."
+          "ca": "7. ____ és això? — El llibre d'en Roberto."
         },
         {
           "id": "pag-14-b4-l7",
@@ -2543,7 +2543,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "8. ____ és? — El pare del Roberto."
+          "ca": "8. ____ és? — El pare d'en Roberto."
         },
         {
           "id": "pag-14-b4-l8",
@@ -2553,7 +2553,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "9. ____ és? — La germana del Roberto."
+          "ca": "9. ____ és? — La germana d'en Roberto."
         }
       ]
     }
@@ -3189,7 +3189,7 @@
       "text": "הֵם רוֹבֶּרְטוֹ וְאֶסְתֵּר. אֵלֶּה הַיְּלָדִים שֶׁל שָׂרָה וְיִצְחָק. אֶסְתֵּר - בַּת. הִיא הַבַּת שֶׁל שָׂרָה וְיִצְחָק. רוֹבֶּרְטוֹ - בֵּן. הוּא הַבֵּן שֶׁל שָׂרָה וְיִצְחָק.",
       "pregunta": "Qui és l'Ester?",
       "opcions": [
-        "La mare del Roberto",
+        "La mare d'en Roberto",
         "La filla de la Sara i l'Itshak",
         "La dona de l'Itshak"
       ],

@@ -25,7 +25,7 @@ textos:
     ca:
       0: "És aquesta l'habitació de la mestra?"
       1: "— No, no és l'habitació de la mestra."
-      2: "De qui és l'habitació? — L'habitació és del Roberto i de l'Emanuel."
+      2: "De qui és l'habitació? — L'habitació és d'en Roberto i de l'Emanuel."
   pag-20-b2:
     vocals:
       0: "שֶׁל מִי הַכֶּסֶף? - הַכֶּסֶף שֶׁל שָׂרָה."
@@ -99,7 +99,7 @@ textos:
       2: "3. Les imatges són noves? — No, ____ no són noves."
       3: "4. La imatge és bonica? — Sí, ____ és bonica."
       4: "5. El llibre és interessant? — Sí, ____ és molt interessant."
-      5: "6. L'habitació del Roberto és bonica? — No, ____ no és bonica."
+      5: "6. L'habitació d'en Roberto és bonica? — No, ____ no és bonica."
       6: "7. Els cigarrets són bons? — No, ____ no són bons."
       7: "8. Els llibres són interessants? — No, ____ no són interessants."
   pag-22-b0:
@@ -362,7 +362,7 @@ gramatica:
     exemples:
       - { n: "שֶׁל מִי הַכֶּסֶף? - הַכֶּסֶף שֶׁל שָׂרָה.", ca: "De qui són els diners? — Els diners són de la Sara." }
       - { n: "שֶׁל מִי הַכֶּלֶב? - הַכֶּלֶב שֶׁל הַיְּלָדִים.", ca: "De qui és el gos? — El gos és dels nens." }
-      - { n: "שֶׁל מִי הַחֶדֶר? - הַחֶדֶר שֶׁל רוֹבֶּרְטוֹ וְשֶׁל עִמָּנוּאֵל.", ca: "De qui és l'habitació? — L'habitació és del Roberto i de l'Emanuel." }
+      - { n: "שֶׁל מִי הַחֶדֶר? - הַחֶדֶר שֶׁל רוֹבֶּרְטוֹ וְשֶׁל עִמָּנוּאֵל.", ca: "De qui és l'habitació? — L'habitació és d'en Roberto i de l'Emanuel." }
       - { n: "זֶה הַחֶדֶר שֶׁל הַמּוֹרָה?", ca: "És aquesta l'habitació de la mestra?" }
   - id: pronom-resposta
     titol: El pronom que respon
@@ -576,7 +576,7 @@ exercicis:
       model: { n: "אֲנִי חָבֵר שֶׁל רוֹבֶּרְטוֹ לֵוִי. אֲנַחְנוּ חֲבֵרִים טוֹבִים.", u: "אני חבר של רוברטו לוי. אנחנו חברים טובים." } }
   - { tipus: forat, origen: "pag-26 ex. 13", extra: false, linies: [pag-26-b1-l9],
       frase: { u: "אני גר בחדר ____ רוברטו.", n: "אֲנִי גָּר בַּחֶדֶר ____ רוֹבֶּרְטוֹ." },
-      opcions: ["שֶׁל", "מִ־", "בְּ־"], correcta: 0, retro: "L'habitació és del Roberto: בַּחֶדֶר שֶׁל רוֹבֶּרְטוֹ." }
+      opcions: ["שֶׁל", "מִ־", "בְּ־"], correcta: 0, retro: "L'habitació és d'en Roberto: בַּחֶדֶר שֶׁל רוֹבֶּרְטוֹ." }
   - { tipus: autocorreccio, origen: "pag-26 ex. 13", extra: false, linies: [pag-26-b1-l11],
       enunciat: { n: "רָחֵל אִישָּׁה ____ וּמְעַנְייֶנֶת. הִיא ____ טוֹבָה מְאוֹד.", u: "רחל אישה ____ ומעניינת. היא ____ טובה מאוד." },
       model: { n: "רָחֵל אִישָּׁה יָפָה וּמְעַנְייֶנֶת. הִיא מוֹרָה טוֹבָה מְאוֹד.", u: "רחל אישה יפה ומעניינת. היא מורה טובה מאוד." } }

@@ -22,7 +22,7 @@ textos:
       10: "לֹא, אֲנִי לֹא תַּייָּר. סְטִיב תַּייָּר."
       11: "וְאַתָּה?"
     ca:
-      0: "Hola, sóc el Roberto."
+      0: "Hola, sóc en Roberto."
       1: "Jo sóc la Doris."
       2: "Molt de gust."
       3: "Molt de gust. Ets alumne?"
@@ -38,7 +38,7 @@ textos:
       0: "הוּא · רוֹבֶּרְטוֹ תַּלְמִיד. · הוּא עוֹלֶה חָדָשׁ. · הוּא לֹא תַּייָּר."
       1: "הִיא · דּוֹרִיס תַּלְמִידָה. · הִיא לֹא עוֹלָה חֲדָשָׁה. · הִיא תַּייֶּרֶת."
     ca:
-      0: "Ell · el Roberto és alumne. · És un immigrant nou. · No és turista."
+      0: "Ell · en Roberto és alumne. · És un immigrant nou. · No és turista."
       1: "Ella · la Doris és alumna. · No és una immigrant nova. · És turista."
   pag-03-b0:
     ca:
@@ -148,12 +148,12 @@ textos:
       7: "הֵם חֲבֵרִים טוֹבִים. · הֵן חֲבֵרוֹת טוֹבוֹת."
     ca:
       0: "La Tsiporà i el Iossef són mestres. · La Xoixanà i la Rakhel no són mestres."
-      1: "El Roberto i l'Emanuel són alumnes. · La Xoixanà i la Rakhel són alumnes."
+      1: "En Roberto i l'Emanuel són alumnes. · La Xoixanà i la Rakhel són alumnes."
       2: "Són alumnes nous. · Són alumnes noves."
       3: "Són bons alumnes. · Són bones alumnes."
       4: "No són turistes (m.). · No són turistes (f.)."
       5: "Són immigrants nous. · Són immigrants noves."
-      6: "El Roberto i l'Emanuel són amics. · La Xoixanà i la Rakhel són amigues."
+      6: "En Roberto i l'Emanuel són amics. · La Xoixanà i la Rakhel són amigues."
       7: "Són bons amics. · Són bones amigues."
   pag-06-b1:
     vocals:
@@ -221,7 +221,7 @@ textos:
       1: "El Boris i la Hanà són de Rússia. · La Natalie és de França."
   pag-07-b4:
     ca:
-      0: "El Roberto, l'Emanuel, el Mario, la Miriam i la Xoixanà són de Sud-amèrica."
+      0: "En Roberto, l'Emanuel, el Mario, la Miriam i la Xoixanà són de Sud-amèrica."
   pag-08-b0:
     vocals:
       1: "אֲנַחְנוּ, אַתֶּם, אַתֶּן, הֵם, הֵן"
@@ -242,7 +242,7 @@ textos:
     ca:
       0: "1. Ella és una bona alumna? — Sí, ____ és una bona alumna."
       1: "2. Ets la senyora Leví? — No, ____ no sóc la senyora Leví."
-      2: "3. Qui són? — ____ són el Roberto i l'Emanuel."
+      2: "3. Qui són? — ____ són en Roberto i l'Emanuel."
       3: "4. ____ són bones alumnes? — Sí, són bones alumnes."
       4: "5. D'on sou? — ____ som del Canadà."
       5: "6. ____ ets mestre? — No, sóc alumne."
@@ -270,7 +270,7 @@ textos:
       5: "2. La Tsiporà és molt bona mestra. (alumna, amiga)"
       8: "3. D'on ets? Sóc de Rússia. (vosaltres, ells, la Hanà, tu f.)"
       13: "4. Tu no ets turista. (tu f., ell, vosaltres m., vosaltres f.)"
-      14: "5. Som amics de l'Steve. (elles, la Doris, el Roberto)"
+      14: "5. Som amics de l'Steve. (elles, la Doris, en Roberto)"
       15: "6. L'Itshak és un immigrant nou. No és mestre. És alumne."
       16: "(la Sara, el Mario i l'Emanuel, la Tamar i l'Ester)"
 
@@ -312,7 +312,7 @@ gramatica:
     titol: La frase sense verb
     explicacio: En present no hi ha verb «ser»; es posa el subjecte i al costat el que se'n diu. Tampoc no hi ha article indefinit.
     exemples:
-      - { n: "אֲנִי רוֹבֶּרְטוֹ.", ca: "Sóc el Roberto." }
+      - { n: "אֲנִי רוֹבֶּרְטוֹ.", ca: "Sóc en Roberto." }
       - { n: "הוּא תַּלְמִיד.", ca: "És alumne." }
       - { n: "הֵם חֲבֵרִים טוֹבִים.", ca: "Són bons amics." }
       - { n: "הִיא לֹא תַּייֶּרֶת, הִיא עוֹלָה חֲדָשָׁה.", ca: "No és turista, és una immigrant nova.", extra: true }
@@ -437,7 +437,7 @@ exercicis:
   # Extra: comprensió i producció a partir dels diàlegs
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-02-b0-l0, pag-02-b0-l1, pag-02-b0-l2, pag-02-b0-l3, pag-02-b0-l4, pag-02-b0-l5],
       text: "שָׁלוֹם, אֲנִי רוֹבֶּרְטוֹ. — אֲנִי דּוֹרִיס. — נָעִים מְאוֹד. — נָעִים מְאוֹד. אַתָּה תַּלְמִיד? — כֵּן, אֲנִי תַּלְמִיד. אַתְּ תַּלְמִידָה? — כֵּן, אֲנִי תַּלְמִידָה.",
-      pregunta: "Què són el Roberto i la Doris?", opcions: ["Alumnes", "Mestres", "Turistes"], correcta: 0 }
+      pregunta: "Què són en Roberto i la Doris?", opcions: ["Alumnes", "Mestres", "Turistes"], correcta: 0 }
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-05-b2-l1, pag-05-b2-l2, pag-05-b2-l3, pag-05-b2-l4],
       text: "הֵם תַּייָּרִים? — לֹא, הֵם עוֹלִים חֲדָשִׁים מִבְּרָזִיל. — הֵם חֲבֵרִים? — כֵּן, הֵם חֲבֵרִים טוֹבִים.",
       pregunta: "D'on són?", opcions: ["D'Anglaterra", "Del Brasil", "De Rússia"], correcta: 1 }

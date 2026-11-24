@@ -870,7 +870,7 @@
             "n": "אֲנִי רוֹבֶּרְטוֹ.",
             "extraVocals": true
           },
-          "ca": "Sóc el Roberto.",
+          "ca": "Sóc en Roberto.",
           "perComprovar": false,
           "audio": {
             "normal": "1a8bbf14ac87.m4a",
@@ -1305,7 +1305,7 @@
           },
           "perComprovar": false,
           "qui": "רוברטו",
-          "ca": "Hola, sóc el Roberto.",
+          "ca": "Hola, sóc en Roberto.",
           "audio": {
             "normal": "15a7e0ffb15e.m4a",
             "lent": "15a7e0ffb15e.m4a"
@@ -1505,7 +1505,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "Ell · el Roberto és alumne. · És un immigrant nou. · No és turista.",
+          "ca": "Ell · en Roberto és alumne. · És un immigrant nou. · No és turista.",
           "audio": {
             "normal": "0c2d7bf2c3f3.m4a",
             "lent": "0c2d7bf2c3f3.m4a"
@@ -2307,7 +2307,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "El Roberto i l'Emanuel són alumnes. · La Xoixanà i la Rakhel són alumnes.",
+          "ca": "En Roberto i l'Emanuel són alumnes. · La Xoixanà i la Rakhel són alumnes.",
           "audio": {
             "normal": "7d5d8cd698c2.m4a",
             "lent": "7d5d8cd698c2.m4a"
@@ -2377,7 +2377,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "El Roberto i l'Emanuel són amics. · La Xoixanà i la Rakhel són amigues.",
+          "ca": "En Roberto i l'Emanuel són amics. · La Xoixanà i la Rakhel són amigues.",
           "audio": {
             "normal": "f3cffdae7a82.m4a",
             "lent": "f3cffdae7a82.m4a"
@@ -2902,7 +2902,7 @@
             "u": "רוברטו, עמנואל, מריו, מרים ושושנה מִדְּרוֹם-אמריקה."
           },
           "perComprovar": false,
-          "ca": "El Roberto, l'Emanuel, el Mario, la Miriam i la Xoixanà són de Sud-amèrica.",
+          "ca": "En Roberto, l'Emanuel, el Mario, la Miriam i la Xoixanà són de Sud-amèrica.",
           "audio": {
             "normal": "663a17187907.m4a",
             "lent": "663a17187907.m4a"
@@ -2986,7 +2986,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "3. Qui són? — ____ són el Roberto i l'Emanuel."
+          "ca": "3. Qui són? — ____ són en Roberto i l'Emanuel."
         },
         {
           "id": "pag-08-b1-l3",
@@ -3261,7 +3261,7 @@
           "subratllat": [
             "אנחנו"
           ],
-          "ca": "5. Som amics de l'Steve. (elles, la Doris, el Roberto)",
+          "ca": "5. Som amics de l'Steve. (elles, la Doris, en Roberto)",
           "audio": {
             "normal": "4bd845f98c04.m4a",
             "lent": "4bd845f98c04.m4a"
@@ -3853,7 +3853,7 @@
         "pag-02-b0-l5"
       ],
       "text": "שָׁלוֹם, אֲנִי רוֹבֶּרְטוֹ. — אֲנִי דּוֹרִיס. — נָעִים מְאוֹד. — נָעִים מְאוֹד. אַתָּה תַּלְמִיד? — כֵּן, אֲנִי תַּלְמִיד. אַתְּ תַּלְמִידָה? — כֵּן, אֲנִי תַּלְמִידָה.",
-      "pregunta": "Què són el Roberto i la Doris?",
+      "pregunta": "Què són en Roberto i la Doris?",
       "opcions": [
         "Alumnes",
         "Mestres",

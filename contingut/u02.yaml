@@ -117,7 +117,7 @@ textos:
       1: "L'Itshak Leví és marit."
       2: "És el marit de la Sara."
       3: "L'Itshak Leví és pare."
-      4: "És el pare del Roberto."
+      4: "És el pare d'en Roberto."
       5: "És el pare de l'Ester."
   pag-12-b2:
     vocals:
@@ -132,7 +132,7 @@ textos:
       1: "La Sara Leví és esposa."
       2: "És la dona de l'Itshak."
       3: "La Sara Leví és mare."
-      4: "És la mare del Roberto."
+      4: "És la mare d'en Roberto."
       5: "És la mare de l'Ester."
   pag-12-b3:
     vocals:
@@ -143,8 +143,8 @@ textos:
     ca:
       0: "Aquests són la Sara i l'Itshak. Són la senyora i el senyor Leví."
       1: "L'Itshak i la Sara són marit i muller."
-      2: "Són la mare i el pare del Roberto i de l'Ester."
-      3: "Són els pares del Roberto i de l'Ester."
+      2: "Són la mare i el pare d'en Roberto i de l'Ester."
+      3: "Són els pares d'en Roberto i de l'Ester."
   pag-13-b0:
     vocals:
       0: "הֵם רוֹבֶּרְטוֹ וְאֶסְתֵּר. אֵלֶּה הַיְּלָדִים שֶׁל שָׂרָה וְיִצְחָק."
@@ -152,10 +152,10 @@ textos:
       2: "רוֹבֶּרְטוֹ - בֵּן. הוּא הַבֵּן שֶׁל שָׂרָה וְיִצְחָק."
       4: "רוֹבֶּרְטוֹ - אָח. הוּא הָאָח שֶׁל אֶסְתֵּר."
     ca:
-      0: "Són el Roberto i l'Ester. Són els fills de la Sara i l'Itshak."
+      0: "Són en Roberto i l'Ester. Són els fills de la Sara i l'Itshak."
       1: "L'Ester és filla. És la filla de la Sara i l'Itshak."
-      2: "El Roberto és fill. És el fill de la Sara i l'Itshak."
-      4: "El Roberto és germà. És el germà de l'Ester."
+      2: "En Roberto és fill. És el fill de la Sara i l'Itshak."
+      4: "En Roberto és germà. És el germà de l'Ester."
   pag-13-b1:
     vocals:
       0: "שָׂרָה, יִצְחָק, אֶסְתֵּר וְרוֹבֶּרְטוֹ - מִשְׁפָּחָה."
@@ -163,7 +163,7 @@ textos:
       2: "זֹאת מִשְׁפָּחָה שֶׁל עוֹלִים חֲדָשִׁים מִבְּרָזִיל."
       3: "בְּבַקָּשָׁה לְהַכִּיר: מִשְׁפַּחַת לֵוִי."
     ca:
-      0: "La Sara, l'Itshak, l'Ester i el Roberto són una família."
+      0: "La Sara, l'Itshak, l'Ester i en Roberto són una família."
       1: "Aquesta és la família Leví. És una família d'immigrants."
       2: "És una família d'immigrants nous del Brasil."
       3: "Us presento la família Leví."
@@ -221,11 +221,11 @@ textos:
       1: "2. ____ és? — Alumne."
       2: "3. ____ és? — La Sara."
       3: "4. ____ és això? — És una imatge."
-      4: "5. ____ és alumne? — El Roberto."
+      4: "5. ____ és alumne? — En Roberto."
       5: "6. ____ és mestre? — El Iossef."
-      6: "7. ____ és això? — El llibre del Roberto."
-      7: "8. ____ és? — El pare del Roberto."
-      8: "9. ____ és? — La germana del Roberto."
+      6: "7. ____ és això? — El llibre d'en Roberto."
+      7: "8. ____ és? — El pare d'en Roberto."
+      8: "9. ____ és? — La germana d'en Roberto."
 
 icones:
   u02-2: "propia:nen.svg"       # יֶלֶד
@@ -261,7 +261,7 @@ gramatica:
       - { n: "מַה זֶּה? — זֶה סֵפֶר.", ca: "Què és això? — És un llibre." }
       - { n: "מַה זֶּה? — זֹאת תְּמוּנָה.", ca: "Què és això? — És una imatge." }
       - { n: "מִי זֶה? — זֶה אָדוֹן יִצְחָק לֵוִי.", ca: "Qui és? — És el senyor Itshak Leví." }
-      - { n: "מִי זֹאת? — הָאָחוֹת שֶׁל רוֹבֶּרְטוֹ.", ca: "Qui és? — La germana del Roberto." }
+      - { n: "מִי זֹאת? — הָאָחוֹת שֶׁל רוֹבֶּרְטוֹ.", ca: "Qui és? — La germana d'en Roberto." }
       - { n: "הַתְּמוּנָה יָפָה? — כָּכָה-כָּכָה.", ca: "La imatge és bonica? — Així així." }
   - id: adjectiu-quatre-formes
     titol: L'adjectiu en quatre formes
@@ -295,8 +295,8 @@ gramatica:
     exemples:
       - { n: "הוּא הַבַּעַל שֶׁל שָׂרָה.", ca: "És el marit de la Sara." }
       - { n: "הִיא הַבַּת שֶׁל שָׂרָה וְיִצְחָק.", ca: "És la filla de la Sara i l'Itshak." }
-      - { n: "הוּא אַבָּא שֶׁל רוֹבֶּרְטוֹ.", ca: "És el pare del Roberto." }
-      - { n: "הֵם הַהוֹרִים שֶׁל רוֹבֶּרְטוֹ וְשֶׁל אֶסְתֵּר.", ca: "Són els pares del Roberto i de l'Ester." }
+      - { n: "הוּא אַבָּא שֶׁל רוֹבֶּרְטוֹ.", ca: "És el pare d'en Roberto." }
+      - { n: "הֵם הַהוֹרִים שֶׁל רוֹבֶּרְטוֹ וְשֶׁל אֶסְתֵּר.", ca: "Són els pares d'en Roberto i de l'Ester." }
       - { n: "יִצְחָק לֵוִי - בַּעַל.", ca: "L'Itshak Leví és marit (el guió fa de «ser»)." }
   - id: mishpakhat
     titol: מִשְׁפַּחַת i la presentació
@@ -392,7 +392,7 @@ exercicis:
       pregunta: "La imatge és bonica?", opcions: ["Sí, molt", "Així així", "No, gens"], correcta: 1 }
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-13-b0-l0, pag-13-b0-l1, pag-13-b0-l2],
       text: "הֵם רוֹבֶּרְטוֹ וְאֶסְתֵּר. אֵלֶּה הַיְּלָדִים שֶׁל שָׂרָה וְיִצְחָק. אֶסְתֵּר - בַּת. הִיא הַבַּת שֶׁל שָׂרָה וְיִצְחָק. רוֹבֶּרְטוֹ - בֵּן. הוּא הַבֵּן שֶׁל שָׂרָה וְיִצְחָק.",
-      pregunta: "Qui és l'Ester?", opcions: ["La mare del Roberto", "La filla de la Sara i l'Itshak", "La dona de l'Itshak"], correcta: 1 }
+      pregunta: "Qui és l'Ester?", opcions: ["La mare d'en Roberto", "La filla de la Sara i l'Itshak", "La dona de l'Itshak"], correcta: 1 }
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-13-b1-l0, pag-13-b1-l1, pag-13-b1-l2],
       text: "שָׂרָה, יִצְחָק, אֶסְתֵּר וְרוֹבֶּרְטוֹ - מִשְׁפָּחָה. זֹאת מִשְׁפַּחַת לֵוִי. זֹאת מִשְׁפָּחָה שֶׁל עוֹלִים. זֹאת מִשְׁפָּחָה שֶׁל עוֹלִים חֲדָשִׁים מִבְּרָזִיל.",
       pregunta: "D'on és la família Leví?", opcions: ["De Rússia", "D'Anglaterra", "Del Brasil"], correcta: 2 }

@@ -931,7 +931,7 @@
             "n": "שֶׁל מִי הַחֶדֶר? - הַחֶדֶר שֶׁל רוֹבֶּרְטוֹ וְשֶׁל עִמָּנוּאֵל.",
             "extraVocals": true
           },
-          "ca": "De qui és l'habitació? — L'habitació és del Roberto i de l'Emanuel.",
+          "ca": "De qui és l'habitació? — L'habitació és d'en Roberto i de l'Emanuel.",
           "perComprovar": false,
           "audio": {
             "normal": "1f826cc2aa69.m4a",
@@ -1466,7 +1466,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "De qui és l'habitació? — L'habitació és del Roberto i de l'Emanuel.",
+          "ca": "De qui és l'habitació? — L'habitació és d'en Roberto i de l'Emanuel.",
           "audio": {
             "normal": "1f826cc2aa69.m4a",
             "lent": "1f826cc2aa69.m4a"
@@ -1930,7 +1930,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "6. L'habitació del Roberto és bonica? — No, ____ no és bonica."
+          "ca": "6. L'habitació d'en Roberto és bonica? — No, ____ no és bonica."
         },
         {
           "id": "pag-21-b3-l6",
@@ -4574,7 +4574,7 @@
         "בְּ־"
       ],
       "correcta": 0,
-      "retro": "L'habitació és del Roberto: בַּחֶדֶר שֶׁל רוֹבֶּרְטוֹ.",
+      "retro": "L'habitació és d'en Roberto: בַּחֶדֶר שֶׁל רוֹבֶּרְטוֹ.",
       "id": "u04-ex-47",
       "audio": {
         "normal": "67dee51d81c3.m4a",

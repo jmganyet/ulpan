@@ -24,7 +24,7 @@ textos:
       1: "On sou ara? — Ara som a Israel."
       2: "En un centre d'acollida, a Kiryat Shmona."
       3: "On és Kiryat Shmona? — Kiryat Shmona és a Galilea."
-      4: "I on és el Roberto? — El Roberto és a l'ulpan, al quibuts Dan."
+      4: "I on és en Roberto? — En Roberto és a l'ulpan, al quibuts Dan."
       5: "El quibuts Dan també és a Galilea? — Sí, el quibuts Dan també és a Galilea."
       6: "L'Ester també és en un quibuts? — No, l'Ester és a Haifa."
       7: "És estudiant a la universitat"
@@ -59,7 +59,7 @@ textos:
       3: "4. ____ és Eilat? — A Israel."
       4: "5. ____ és Johannesburg? — A Sud-àfrica."
       5: "6. ____ és el Sam? — De Sud-àfrica."
-      6: "7. ____ és del Brasil? — El Roberto és del Brasil."
+      6: "7. ____ és del Brasil? — En Roberto és del Brasil."
       7: "8. ____ és l'Emanuel? — L'Emanuel és del Brasil."
       8: "9. ____ és això? — És un llibre."
       9: "10. ____ és la mestra de l'Itshak? — La Tsiporà."
@@ -79,10 +79,10 @@ textos:
       4: "5. סְטִיב ____דּוֹרִיס תַּייָּרִים ____אַנְגְלִיָּה. עַכְשָׁיו הֵם ____יִשְׂרָאֵל."
       5: "6. ____יְלָדִים שֶׁל צִפּוֹרָה גְּדוֹלִים ____יָפִים."
     ca:
-      0: "1. El Roberto ____ l'Ester són germà ____ germana. Són immigrants nous ____ Brasil."
+      0: "1. En Roberto ____ l'Ester són germà ____ germana. Són immigrants nous ____ Brasil."
       1: "2. Jerusalem no és ____ Anglaterra. Jerusalem és ____ Israel."
       2: "3. Això no és ____ l'Argentina, és de Rússia."
-      3: "4. ____ pares del Roberto són alumnes ____ ulpan ____ Kiryat Shmona."
+      3: "4. ____ pares d'en Roberto són alumnes ____ ulpan ____ Kiryat Shmona."
       4: "5. L'Steve ____ la Doris són turistes ____ Anglaterra. Ara són ____ Israel."
       5: "6. ____ fills de la Tsiporà són grans ____ macos."
   pag-17-b0:
@@ -113,7 +113,7 @@ textos:
       2: "I on estudies? — Estudio a l'ulpan del centre d'acollida."
       3: "La Sara també hi estudia? — Sí, ella també hi estudia."
       4: "Què estudieu? — Estudiem hebreu."
-      5: "I on estudia el Roberto? — Estudia en un ulpan de treball"
+      5: "I on estudia en Roberto? — Estudia en un ulpan de treball"
       6: "al quibuts Dan. Treballa i estudia."
       7: "Els alumnes d'un ulpan de treball"
       8: "treballen i estudien."
@@ -139,7 +139,7 @@ textos:
       5: "מָה עוֹשׂוֹת אֶסְתֵּר וְתָמָר? — הֵן לוֹמְדוֹת"
       6: "בָּאוּנִיבֶרְסִיטָה בְּחֵיפָה."
     ca:
-      0: "Què fa el Roberto? — El Roberto treballa i estudia al quibuts."
+      0: "Què fa en Roberto? — En Roberto treballa i estudia al quibuts."
       1: "Què fa l'Ester? — L'Ester estudia psicologia"
       2: "a la universitat de Haifa."
       3: "Què fan la Sara i l'Itshak? — Estudien hebreu"
@@ -277,16 +277,16 @@ gramatica:
     explicacio: "עוֹשֶׂה fa el femení en ‑ָה, com מוֹרֶה. Sense vocals, עושה serveix per als dos gèneres i el context decideix."
     exemples:
       - { n: "עוֹשֶׂה, עוֹשָׂה, עוֹשִׂים, עוֹשׂוֹת", ca: "fa, fa, fan, fan (m. sg., f. sg., m. pl., f. pl.)" }
-      - { n: "מָה עוֹשֶׂה רוֹבֶּרְטוֹ?", ca: "Què fa el Roberto?" }
+      - { n: "מָה עוֹשֶׂה רוֹבֶּרְטוֹ?", ca: "Què fa en Roberto?" }
       - { n: "מָה עוֹשָׂה אֶסְתֵּר?", ca: "Què fa l'Ester?" }
       - { n: "מָה אַתְּ עוֹשָׂה?", ca: "Què fas? (a una dona)", extra: true }
   - id: ordre-pregunta
     titol: L'ordre a la pregunta
     explicacio: "Després de la partícula interrogativa, el verb sovint passa davant del subjecte, però no si el subjecte és un pronom; a la resposta torna l'ordre de sempre. Dos verbs seguits s'uneixen amb וְ־."
     exemples:
-      - { n: "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ?", ca: "I on estudia el Roberto?" }
+      - { n: "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ?", ca: "I on estudia en Roberto?" }
       - { n: "מָה עוֹשִׂים שָׂרָה וְיִצְחָק?", ca: "Què fan la Sara i l'Itshak?" }
-      - { n: "רוֹבֶּרְטוֹ עוֹבֵד וְלוֹמֵד בַּקִּיבּוּץ.", ca: "El Roberto treballa i estudia al quibuts." }
+      - { n: "רוֹבֶּרְטוֹ עוֹבֵד וְלוֹמֵד בַּקִּיבּוּץ.", ca: "En Roberto treballa i estudia al quibuts." }
       - { n: "אֵיפֹה אַתָּה גָּר?", ca: "On vius?" }
   - id: nombres
     titol: Els nombres del 0 al 10
@@ -414,7 +414,7 @@ exercicis:
   # Extra: comprensió i producció a partir dels textos
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-17-b0-l5, pag-17-b0-l6, pag-17-b0-l7, pag-17-b0-l8],
       text: "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ? — הוּא לוֹמֵד בְּאוּלְפַּן-עֲבוֹדָה בְּקִיבּוּץ דָּן. הוּא עוֹבֵד וְלוֹמֵד. הַתַּלְמִידִים בְּאוּלְפַּן-עֲבוֹדָה עוֹבְדִים וְלוֹמְדִים.",
-      pregunta: "On estudia el Roberto?", opcions: ["A l'ulpan del centre d'acollida", "En un ulpan de treball del quibuts Dan", "A la universitat de Haifa"], correcta: 1 }
+      pregunta: "On estudia en Roberto?", opcions: ["A l'ulpan del centre d'acollida", "En un ulpan de treball del quibuts Dan", "A la universitat de Haifa"], correcta: 1 }
   - { tipus: comprensio, origen: extra, extra: true, linies: [pag-17-b0-l9, pag-17-b0-l10, pag-17-b0-l11, pag-17-b0-l12],
       text: "גַּם אֶסְתֵּר גָּרָה בְּקִיבּוּץ? — לֹא, הִיא גָּרָה בְּחֵיפָה עִם חֲבֵרָה. אֶסְתֵּר עוֹבֶדֶת? — לֹא, הִיא לֹא עוֹבֶדֶת, הִיא לוֹמֶדֶת. הִיא סְטוּדֶנְטִית.",
       pregunta: "Què fa l'Ester a Haifa?", opcions: ["Treballa", "Estudia", "Treballa i estudia"], correcta: 1 }

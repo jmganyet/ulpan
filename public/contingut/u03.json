@@ -1172,7 +1172,7 @@
             "n": "מָה עוֹשֶׂה רוֹבֶּרְטוֹ?",
             "extraVocals": true
           },
-          "ca": "Què fa el Roberto?",
+          "ca": "Què fa en Roberto?",
           "perComprovar": false,
           "audio": {
             "normal": "40ef07fb1168.m4a",
@@ -1223,7 +1223,7 @@
             "n": "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ?",
             "extraVocals": true
           },
-          "ca": "I on estudia el Roberto?",
+          "ca": "I on estudia en Roberto?",
           "perComprovar": false,
           "audio": {
             "normal": "47080ee34e44.m4a",
@@ -1251,7 +1251,7 @@
             "n": "רוֹבֶּרְטוֹ עוֹבֵד וְלוֹמֵד בַּקִּיבּוּץ.",
             "extraVocals": true
           },
-          "ca": "El Roberto treballa i estudia al quibuts.",
+          "ca": "En Roberto treballa i estudia al quibuts.",
           "perComprovar": false,
           "audio": {
             "normal": "e3e9191f0eb3.m4a",
@@ -1562,7 +1562,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "I on és el Roberto? — El Roberto és a l'ulpan, al quibuts Dan.",
+          "ca": "I on és en Roberto? — En Roberto és a l'ulpan, al quibuts Dan.",
           "audio": {
             "normal": "aa8992dfcdc1.m4a",
             "lent": "aa8992dfcdc1.m4a"
@@ -1754,7 +1754,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "7. ____ és del Brasil? — El Roberto és del Brasil."
+          "ca": "7. ____ és del Brasil? — En Roberto és del Brasil."
         },
         {
           "id": "pag-16-b1-l7",
@@ -1852,7 +1852,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "1. El Roberto ____ l'Ester són germà ____ germana. Són immigrants nous ____ Brasil."
+          "ca": "1. En Roberto ____ l'Ester són germà ____ germana. Són immigrants nous ____ Brasil."
         },
         {
           "id": "pag-16-b3-l1",
@@ -1882,7 +1882,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "4. ____ pares del Roberto són alumnes ____ ulpan ____ Kiryat Shmona."
+          "ca": "4. ____ pares d'en Roberto són alumnes ____ ulpan ____ Kiryat Shmona."
         },
         {
           "id": "pag-16-b3-l4",
@@ -1994,7 +1994,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "I on estudia el Roberto? — Estudia en un ulpan de treball",
+          "ca": "I on estudia en Roberto? — Estudia en un ulpan de treball",
           "audio": {
             "normal": "e022b4818a63.m4a",
             "lent": "e022b4818a63.m4a"
@@ -2228,7 +2228,7 @@
             "extraVocals": true
           },
           "perComprovar": false,
-          "ca": "Què fa el Roberto? — El Roberto treballa i estudia al quibuts.",
+          "ca": "Què fa en Roberto? — En Roberto treballa i estudia al quibuts.",
           "audio": {
             "normal": "6c431d729cdf.m4a",
             "lent": "6c431d729cdf.m4a"
@@ -3464,7 +3464,7 @@
         "pag-17-b0-l8"
       ],
       "text": "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ? — הוּא לוֹמֵד בְּאוּלְפַּן-עֲבוֹדָה בְּקִיבּוּץ דָּן. הוּא עוֹבֵד וְלוֹמֵד. הַתַּלְמִידִים בְּאוּלְפַּן-עֲבוֹדָה עוֹבְדִים וְלוֹמְדִים.",
-      "pregunta": "On estudia el Roberto?",
+      "pregunta": "On estudia en Roberto?",
       "opcions": [
         "A l'ulpan del centre d'acollida",
         "En un ulpan de treball del quibuts Dan",

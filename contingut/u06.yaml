@@ -319,8 +319,8 @@ textos:
       0: "מָה אוֹמֵר רוֹבֶּרְטוֹ לְבּוֹרִיס?"
       1: "רוֹבֶּרְטוֹ אוֹמֵר לְבּוֹרִיס שֶׁרָחֵל אוֹמֶרֶת שֶׁסְּטִיב בַּמִּשְׂרָד."
     ca:
-      0: "Què li diu el Roberto al Boris?"
-      1: "El Roberto li diu al Boris que la Rakhel diu que l'Steve és a l'oficina."
+      0: "Què li diu en Roberto al Boris?"
+      1: "En Roberto li diu al Boris que la Rakhel diu que l'Steve és a l'oficina."
   pag-38-b9:
     vocals:
       0: "אֵיךְ אוֹמְרִים בְּעִבְרִית.....?"
@@ -434,7 +434,7 @@ gramatica:
       - { n: "הַמּוֹרָה אוֹמֶרֶת לְיִצְחָק בּוֹקֶר-טוֹב.", ca: "La mestra diu bon dia a l'Itshak." }
       - { n: "שְׁמִי דָּנִי. — הוּא אוֹמֵר שֶׁשְּׁמוֹ דָּנִי.", ca: "Em dic Dani. — Diu que es diu Dani." }
       - { n: "אֲנִי גָּרָה בְּחֵיפָה. — הִיא אוֹמֶרֶת שֶׁהִיא גָּרָה בְּחֵיפָה.", ca: "Visc a Haifa. — Diu que viu a Haifa." }
-      - { n: "רוֹבֶּרְטוֹ אוֹמֵר לְבּוֹרִיס שֶׁרָחֵל אוֹמֶרֶת שֶׁסְּטִיב בַּמִּשְׂרָד.", ca: "El Roberto li diu al Boris que la Rakhel diu que l'Steve és a l'oficina." }
+      - { n: "רוֹבֶּרְטוֹ אוֹמֵר לְבּוֹרִיס שֶׁרָחֵל אוֹמֶרֶת שֶׁסְּטִיב בַּמִּשְׂרָד.", ca: "En Roberto li diu al Boris que la Rakhel diu que l'Steve és a l'oficina." }
       - { n: '"בּוֹקֶר טוֹב" אוֹמֵר יִצְחָק וְיוֹשֵׁב.', ca: "«Bon dia», diu l'Itshak, i s'asseu." }
   - id: omrim
     titol: "אוֹמְרִים: «es diu»"

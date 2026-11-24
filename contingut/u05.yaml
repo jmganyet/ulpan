@@ -115,14 +115,14 @@ textos:
       0: "רוֹבֶּרְטוֹ בָּא מִבְּרָזִיל לְקִיבּוּץ דָּן."
       1: "הוּא בָּא לַקִּיבּוּץ בְּפֶבְּרוּאָר."
     ca:
-      0: "El Roberto va venir del Brasil al quibuts Dan."
+      0: "En Roberto va venir del Brasil al quibuts Dan."
       1: "Va arribar al quibuts al febrer."
   pag-30-b3:
     vocals:
       0: "רוֹבֶּרְטוֹ גָּר עַכְשָׁיו בְּקִיבּוּץ דָּן."
       1: "בַּקִּיבּוּץ הוּא עוֹבֵד וְלוֹמֵד."
     ca:
-      0: "Ara el Roberto viu al quibuts Dan."
+      0: "Ara en Roberto viu al quibuts Dan."
       1: "Al quibuts treballa i estudia."
   pag-31-b0:
     vocals:
@@ -142,8 +142,8 @@ textos:
       0: "Aquesta és la casa de la Rakhel i el Iaakov."
       1: "On és la Rakhel?"
       2: "La Rakhel és a casa."
-      3: "On van el Roberto i el Iaakov?"
-      4: "El Roberto va a casa de la Rakhel i el Iaakov."
+      3: "On van en Roberto i el Iaakov?"
+      4: "En Roberto va a casa de la Rakhel i el Iaakov."
       5: "El Iaakov va cap a casa."
   pag-31-b2:
     vocals:
@@ -204,13 +204,13 @@ textos:
       6: "7. סְטִיב הוֹלֵךְ ____חֶדֶר שֶׁל רוֹבֶּרְטוֹ."
       7: "8. יֵשׁ הַרְבֵּה אוּלְפָּנִים ____קִיבּוּצִים."
     ca:
-      0: "1. El Roberto viu ____ quibuts Dan. ____ quibuts hi ha un ulpan."
-      1: "2. El Roberto va venir ____ quibuts Dan al febrer."
+      0: "1. En Roberto viu ____ quibuts Dan. ____ quibuts hi ha un ulpan."
+      1: "2. En Roberto va venir ____ quibuts Dan al febrer."
       2: "3. Estudien hebreu ____ ulpan de treball ____ quibuts."
       3: "4. Molts turistes venen ____ Israel ____ abril."
       4: "5. Ara nosaltres anem ____ classe i ells van ____ feina."
       5: "6. L'Itshak no és ____ casa, però la Sara és ____ casa."
-      6: "7. L'Steve va ____ habitació del Roberto."
+      6: "7. L'Steve va ____ habitació d'en Roberto."
       7: "8. Hi ha molts ulpans ____ quibutsos."
 
 icones:
@@ -263,14 +263,14 @@ gramatica:
       - { n: "אֵיפֹה רָחֵל? — רָחֵל בַּבַּיִת.", ca: "On és la Rakhel? — La Rakhel és a casa." }
       - { n: "יוֹסִי, לְאָן אַתָּה הוֹלֵךְ?", ca: "Iossi, on vas?" }
       - { n: "מֵאַיִן אַתָּה בָּא וּלְאָן אַתָּה הוֹלֵךְ?", ca: "D'on vens i on vas?" }
-      - { n: "לְאָן הוֹלְכִים רוֹבֶּרְטוֹ וְיַעֲקֹב?", ca: "On van el Roberto i el Iaakov? (el verb davant del subjecte)" }
+      - { n: "לְאָן הוֹלְכִים רוֹבֶּרְטוֹ וְיַעֲקֹב?", ca: "On van en Roberto i el Iaakov? (el verb davant del subjecte)" }
   - id: le-la-be-ba
     titol: "L'article dins de בְּ i לְ"
     explicacio: "בְּ + הַ fa בַּ i לְ + הַ fa לַ: la ה cau i la preposició en pren la vocal (בָּ, לָ davant de הָ: בָּאוּלְפָּן, לָעֲבוֹדָה). Els noms propis no porten article (לְקִיבּוּץ דָּן). Sense vocals no es veu: לקיבוץ pot ser לְ o לַ."
     exemples:
-      - { n: "רוֹבֶּרְטוֹ בָּא מִבְּרָזִיל לְקִיבּוּץ דָּן.", ca: "El Roberto va venir del Brasil al quibuts Dan." }
+      - { n: "רוֹבֶּרְטוֹ בָּא מִבְּרָזִיל לְקִיבּוּץ דָּן.", ca: "En Roberto va venir del Brasil al quibuts Dan." }
       - { n: "הוּא בָּא לַקִּיבּוּץ בְּפֶבְּרוּאָר.", ca: "Va arribar al quibuts al febrer." }
-      - { n: "רוֹבֶּרְטוֹ גָּר עַכְשָׁיו בְּקִיבּוּץ דָּן.", ca: "Ara el Roberto viu al quibuts Dan." }
+      - { n: "רוֹבֶּרְטוֹ גָּר עַכְשָׁיו בְּקִיבּוּץ דָּן.", ca: "Ara en Roberto viu al quibuts Dan." }
       - { n: "בַּקִּיבּוּץ הוּא עוֹבֵד וְלוֹמֵד.", ca: "Al quibuts treballa i estudia." }
       - { n: "לְ + הַקִּיבּוּץ = לַקִּיבּוּץ · בְּ + הַקִּיבּוּץ = בַּקִּיבּוּץ", ca: "a + el quibuts = al quibuts (cap a i dins)", extra: true }
   - id: bi-li
@@ -284,7 +284,7 @@ gramatica:
     explicacio: "בַּבַּיִת és a casa, sense moviment; לַבַּיִת שֶׁל… és cap a la casa d'algú; הַבַּיְתָה és cap a casa (la pròpia). הַבַּיְתָה va sola, mai «לְהַבַּיְתָה», i només amb verbs de moviment."
     exemples:
       - { n: "רָחֵל בַּבַּיִת.", ca: "La Rakhel és a casa." }
-      - { n: "רוֹבֶּרְטוֹ הוֹלֵךְ לַבַּיִת שֶׁל רָחֵל וְיַעֲקֹב.", ca: "El Roberto va a casa de la Rakhel i el Iaakov." }
+      - { n: "רוֹבֶּרְטוֹ הוֹלֵךְ לַבַּיִת שֶׁל רָחֵל וְיַעֲקֹב.", ca: "En Roberto va a casa de la Rakhel i el Iaakov." }
       - { n: "יַעֲקֹב הוֹלֵךְ הַבַּיְתָה.", ca: "El Iaakov va cap a casa." }
       - { n: "אֲנִי הוֹלֵךְ הַבַּיְתָה. לְהִתְרָאוֹת!", ca: "Vaig cap a casa. A reveure!" }
   - id: shiur-kita
