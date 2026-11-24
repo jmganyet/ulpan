@@ -88,7 +88,7 @@
 
 <style>
   /* Opcions de lectura: botó Aa i full que s'obre des de baix (triat a referencia/dialeg.html el 2026-11-04) */
-  .boto-aa { position: relative; border: 1px solid var(--filet); background: var(--blanc); color: var(--tinta); border-radius: 12px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+  .boto-aa { position: relative; border: 1px solid var(--filet); background: var(--blanc); color: var(--accent); border-radius: 12px; width: 44px; height: 44px; flex: none; font-size: var(--ic); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
   .boto-aa.petit { width: 40px; height: 40px; border: 0; }
   @media (hover: hover) { .boto-aa:hover { background: var(--gris-clar); } }
   .punt { position: absolute; top: 7px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--color-unitat, var(--tinta)); }
@@ -97,7 +97,7 @@
   .ansa { width: 36px; height: 4px; border-radius: 4px; background: var(--filet); margin: 0 auto 8px; }
   .full-cap { display: flex; align-items: center; justify-content: space-between; }
   .full-cap h2 { font-size: var(--t-m); margin: 0; }
-  .tanca-full { border: 0; background: none; color: var(--tinta); font-size: var(--t-m); font-weight: 600; padding: 10px 4px; cursor: pointer; }
+  .tanca-full { border: 0; background: none; color: var(--accent); font-size: var(--t-m); font-weight: 600; padding: 10px 4px; cursor: pointer; }
   .opcio-full { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--gris-clar); font-size: var(--t-m); }
   .full-opcions > .petit { margin: 12px 0 0; }
 </style>

@@ -12,7 +12,7 @@
   small { display: block; color: var(--gris); font-size: var(--t-xs); }
   .commutador { position: relative; width: 50px; height: 30px; flex: none; border-radius: 99px; border: 0; background: var(--filet); cursor: pointer; }
   .commutador::after { content: ''; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--blanc); box-shadow: 0 1px 2px var(--ombra); }
-  .commutador[aria-checked='true'] { background: var(--tinta); }
+  .commutador[aria-checked='true'] { background: var(--be); }
   .commutador[aria-checked='true']::after { transform: translateX(20px); }
   @media (hover: hover) { .commutador[aria-checked='false']:hover { background: var(--gris); } }
   @media (prefers-reduced-motion: no-preference) { .commutador::after { transition: transform .15s; } }

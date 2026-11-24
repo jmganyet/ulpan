@@ -56,7 +56,7 @@
 
 <style>
   .so-grup { display: inline-flex; gap: 6px; align-items: center; }
-  .so { border: 0; background: var(--gris-clar); border-radius: 99px; min-width: 44px; height: 44px; font-size: var(--ic); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; color: var(--tinta); }
+  .so { border: 0; background: var(--accent-suau); border-radius: 99px; min-width: 44px; height: 44px; font-size: var(--ic); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; color: var(--accent); }
   .so.lent { font-size: var(--t-xs); padding: 0 12px; }
   .so:disabled { opacity: .4; cursor: default; }
   @media (hover: hover) { .so:not(:disabled):hover { background: var(--filet); } }
