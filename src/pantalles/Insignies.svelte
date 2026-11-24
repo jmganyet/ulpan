@@ -8,7 +8,7 @@
 <script lang="ts">
   import { tick } from 'svelte'
   import type { Progres } from '../progres/srs'
-  import { estatInsignies, type Context, type EstatInsignia } from '../progres/insignies'
+  import { estatInsignies, textProgres, type Context, type EstatInsignia } from '../progres/insignies'
   import Capcalera from '../peces/Capcalera.svelte'
   import Medalla from '../peces/Medalla.svelte'
   import Celebracio from '../peces/Celebracio.svelte'
@@ -17,7 +17,7 @@
   const totes = $derived(estatInsignies(progres, ara, context))
   const guanyades = $derived(totes.filter((e) => e.guanyada))
   const tancades = $derived(totes.filter((e) => !e.guanyada))
-  const prog = (e: EstatInsignia) => `${e.v} de ${e.max} ${e.insignia.unitat}`
+  const prog = (e: EstatInsignia) => textProgres(e.v, e.max, e.insignia.unitat)
 
   // Full de detall: s'obre en tocar una insígnia; Escape, el vel o «D'acord» el tanquen i el focus torna on era.
   let obert = $state<EstatInsignia | null>(null)

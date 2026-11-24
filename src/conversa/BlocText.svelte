@@ -76,6 +76,10 @@
         </button>
       {/each}
     </div>
+    <!-- Quan fas d'un personatge, es diu ben clar: les seves línies no sonen perquè les diguis tu -->
+    {#if jo >= 0}
+      <p class="fas-avis" role="status"><span dir="rtl" lang={esHebreu(persones[jo]) ? 'he' : undefined}>{persones[jo]}</span> ets tu: les seves línies no sonen, les dius tu. <button type="button" class="enllac-avis" onclick={() => fesDe(-1)}>Escolta-ho tot</button></p>
+    {/if}
   {/if}
   <div class="xat" bind:this={xat}>
     {#each text.linies as l, i (l.id)}
@@ -128,6 +132,9 @@
   .titol-bloc { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: var(--t-l); margin: 0 0 8px; text-wrap: balance; }
   .xip { border: 0; background: var(--gris-clar); color: var(--tinta); border-radius: 99px; padding: 7px 11px; font-size: var(--t-s); cursor: pointer; flex: none; }
   .xip[aria-pressed='true'] { background: var(--accent); color: var(--sobre-color); }
+  .fas-avis { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin: 0 0 8px; padding: 8px 12px; border-radius: 12px; background: var(--accent-suau); color: var(--tinta); font-size: var(--t-s); }
+  .fas-avis [lang='he'] { font-family: 'FrankRuehl', serif; font-size: var(--h-s); font-weight: 600; }
+  .enllac-avis { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; margin-left: auto; min-height: 32px; }
   /* Qui fas tu: tots els personatges a la vista, en una línia */
   .fas-de { flex: none; margin-right: 4px; }
   .personatges { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; margin: 0 0 6px; min-width: 0; }
@@ -142,7 +149,7 @@
   .pc2 { --pf: var(--pc2-fons); --pt: var(--pc2-tinta); } .pc3 { --pf: var(--pc3-fons); --pt: var(--pc3-tinta); }
   .pc4 { --pf: var(--pc4-fons); --pt: var(--pc4-tinta); }
   .xip.pc { background: var(--pf); color: var(--pt); box-shadow: inset 0 0 0 1px var(--vora-suau); }
-  .xip.pc[aria-pressed='true'] { background: var(--pt); color: var(--sobre-color); }
+  .xip.pc[aria-pressed='true'] { background: var(--pt); color: var(--pf); }
   .bomb.actual { box-shadow: 0 0 0 3px var(--accent); }
   .bomb { animation: puja .35s var(--suau) both; transition: box-shadow .3s ease; }
   .qui { display: block; font-size: var(--t-xs); font-weight: 600; color: var(--pt); }

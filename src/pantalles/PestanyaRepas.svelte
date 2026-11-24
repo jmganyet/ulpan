@@ -58,7 +58,7 @@
   <div class="buit">
     <span class="ic-buit" aria-hidden="true"><Icona nom="ui/check" mida="36px" /></span>
     <h2>Ho tens tot al dia</h2>
-    <p>{dema > 0 ? `Demà tornaran ${dema} ${dema === 1 ? 'paraula' : 'paraules'}. ` : ''}Mentrestant, pots aprendre'n de noves.</p>
+    <p>{dema > 0 ? (dema === 1 ? 'Demà en tornarà una. ' : `Demà en tornaran ${dema}. `) : ''}Mentrestant, pots aprendre'n de noves.</p>
     <a class="btn sec pr" href="#/repas/sessio">Aprèn paraules noves</a>
   </div>
 {:else}

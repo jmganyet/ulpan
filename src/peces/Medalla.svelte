@@ -31,7 +31,7 @@
   .glif.cursiva { font-family: 'Gveret', cursive; font-size: calc(var(--w) * .46); }
   .mini .glif.llarg { font-size: calc(var(--w) * .27); }
   .med.tancada { background: var(--filet); color: var(--gris); }
-  .med.tancada .cara { background: var(--fons); }
+  .med.tancada .cara { background: var(--gris-clar); }
   .med.tancada .cara::before { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: var(--p); background: var(--accent-suau); transform-origin: bottom; animation: nivell 1s var(--suau) .3s both; }
   .med.tancada .glif { text-shadow: none; }
   @keyframes apareix { from { transform: scale(.5); opacity: 0; } }

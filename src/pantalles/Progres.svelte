@@ -2,7 +2,7 @@
   import { idConegut, type EntradaIndex } from '../contingut/index'
   import type { Progres } from '../progres/srs'
   import { activitat, dominiUnitat, encertsSetmana, objectiuAvui, paraulesApreses, previsio, ratxa } from '../progres/diari'
-  import { estatInsignies, propera, type Context } from '../progres/insignies'
+  import { estatInsignies, propera, textProgres, type Context } from '../progres/insignies'
   import { pref } from '../preferencies.svelte'
   import Compta from '../peces/Compta.svelte'
   import GranCap from '../peces/GranCap.svelte'
@@ -59,7 +59,7 @@
   {#if guanyades.length}
     <span class="mms">{#each guanyades.slice(0, 5) as g, i (g.insignia.id)}<Medalla insignia={g.insignia} mida="mini" {i} />{/each}</span>
   {/if}
-  {#if seguent}<span class="t-sub">Pròxima: {seguent.insignia.nom} · {seguent.v} de {seguent.max} {seguent.insignia.unitat}</span>{/if}
+  {#if seguent}<span class="t-sub">Pròxima: {seguent.insignia.nom} · {textProgres(seguent.v, seguent.max, seguent.insignia.unitat)}</span>{/if}
 </a>
 
 <section class="bloc">

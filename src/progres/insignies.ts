@@ -91,3 +91,10 @@ export function actualitzaInsignies(p: Progres, ara: number, c: Context): { prog
 export function propera(estat: EstatInsignia[]): EstatInsignia | undefined {
   return estat.filter((e) => !e.guanyada).sort((a, b) => b.pct - a.pct)[0]
 }
+
+const SINGULAR: Record<string, string> = { sessions: 'sessió', paraules: 'paraula', dies: 'dia', encerts: 'encert', exercicis: 'exercici', minuts: 'minut', setmanes: 'setmana' }
+/** «3 de 7 dies», «0 d'1 sessió», «2 d'11 paraules»: apostrofa davant d'1 i d'11, i el singular quan el total és 1. */
+export function textProgres(v: number, max: number, unitat: string): string {
+  const de = /^(1|11)$/.test(String(max)) ? "d'" : 'de '
+  return `${v} ${de}${max} ${max === 1 ? (SINGULAR[unitat] ?? unitat) : unitat}`
+}
