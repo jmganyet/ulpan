@@ -23,7 +23,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "hand-waving",
+      "icona": "fluent:waving-hand",
       "audio": {
         "normal": "22dc4427dd00.m4a",
         "lent": "22dc4427dd00.m4a"
@@ -38,6 +38,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:person-raising-hand",
       "audio": {
         "normal": "01f3ec14ab95.m4a",
         "lent": "01f3ec14ab95.m4a"
@@ -52,7 +53,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "handshake",
+      "icona": "fluent:handshake",
       "audio": {
         "normal": "f5315e730eef.m4a",
         "lent": "f5315e730eef.m4a"
@@ -67,6 +68,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:index-pointing-at-the-viewer+man",
       "audio": {
         "normal": "01d05327bb2f.m4a",
         "lent": "01d05327bb2f.m4a"
@@ -81,6 +83,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:index-pointing-at-the-viewer+woman",
       "audio": {
         "normal": "9bd359334feb.m4a",
         "lent": "9bd359334feb.m4a"
@@ -95,7 +98,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "student",
+      "icona": "fluent:man-student",
       "audio": {
         "normal": "2604d2f7ba16.m4a",
         "lent": "2604d2f7ba16.m4a"
@@ -110,7 +113,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "student",
+      "icona": "fluent:woman-student",
       "audio": {
         "normal": "5f8e0c84bbca.m4a",
         "lent": "5f8e0c84bbca.m4a"
@@ -125,7 +128,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "check-circle",
+      "icona": "fluent:check-mark-button",
       "audio": {
         "normal": "fa40cade6edc.m4a",
         "lent": "fa40cade6edc.m4a"
@@ -140,7 +143,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "airplane-landing",
+      "icona": "fluent:airplane-arrival",
       "audio": {
         "normal": "73a33aa18f54.m4a",
         "lent": "73a33aa18f54.m4a"
@@ -155,7 +158,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "airplane-landing",
+      "icona": "fluent:airplane-arrival",
       "audio": {
         "normal": "d31279b9c2c3.m4a",
         "lent": "d31279b9c2c3.m4a"
@@ -170,7 +173,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "sparkle",
+      "icona": "fluent:sparkles",
       "audio": {
         "normal": "1f370e9fff76.m4a",
         "lent": "1f370e9fff76.m4a"
@@ -185,7 +188,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "sparkle",
+      "icona": "fluent:sparkles",
       "audio": {
         "normal": "1fa50eef2f12.m4a",
         "lent": "1fa50eef2f12.m4a"
@@ -200,7 +203,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "x-circle",
+      "icona": "fluent:cross-mark",
       "audio": {
         "normal": "2219a9f695ac.m4a",
         "lent": "2219a9f695ac.m4a"
@@ -215,7 +218,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "suitcase-rolling",
+      "icona": "fluent:luggage",
       "audio": {
         "normal": "4a84833583fe.m4a",
         "lent": "4a84833583fe.m4a"
@@ -230,7 +233,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "suitcase-rolling",
+      "icona": "fluent:luggage",
       "audio": {
         "normal": "1c0f48c19917.m4a",
         "lent": "1c0f48c19917.m4a"
@@ -245,6 +248,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:backhand-index-pointing-right+man",
       "audio": {
         "normal": "6431d6ff95a5.m4a",
         "lent": "6431d6ff95a5.m4a"
@@ -259,6 +263,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:backhand-index-pointing-right+woman",
       "audio": {
         "normal": "01fca937d0e8.m4a",
         "lent": "01fca937d0e8.m4a"
@@ -329,7 +334,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "question",
       "audio": {
         "normal": "573f77f07d69.m4a",
         "lent": "573f77f07d69.m4a"
@@ -344,7 +348,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyor.svg",
+      "icona": "fluent:man-in-tuxedo",
       "audio": {
         "normal": "4cd3f6c5d30e.m4a",
         "lent": "4cd3f6c5d30e.m4a"
@@ -359,7 +363,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyora.svg",
+      "icona": "fluent:woman",
       "audio": {
         "normal": "2e21e1669825.m4a",
         "lent": "2e21e1669825.m4a"
@@ -374,7 +378,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "chalkboard-teacher",
+      "icona": "fluent:man-teacher",
       "audio": {
         "normal": "f8ecef7ea0b5.m4a",
         "lent": "f8ecef7ea0b5.m4a"
@@ -389,7 +393,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "chalkboard-teacher",
+      "icona": "fluent:woman-teacher",
       "audio": {
         "normal": "26391dbca530.m4a",
         "lent": "26391dbca530.m4a"
@@ -404,7 +408,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "thumbs-up",
+      "icona": "fluent:thumbs-up",
       "audio": {
         "normal": "c0ab3fa05059.m4a",
         "lent": "c0ab3fa05059.m4a"
@@ -419,7 +423,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "thumbs-up",
+      "icona": "fluent:thumbs-up",
       "audio": {
         "normal": "1eb74a846b11.m4a",
         "lent": "1eb74a846b11.m4a"
@@ -434,7 +438,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users",
+      "icona": "fluent:people-hugging",
       "audio": {
         "normal": "635c7e3754a7.m4a",
         "lent": "635c7e3754a7.m4a"
@@ -449,7 +453,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users",
+      "icona": "fluent:people-hugging",
       "audio": {
         "normal": "f97e0c9e2e61.m4a",
         "lent": "f97e0c9e2e61.m4a"
@@ -506,6 +510,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:raised-hand+people-hugging",
       "audio": {
         "normal": "181eef4ffc7d.m4a",
         "lent": "181eef4ffc7d.m4a"
@@ -520,6 +525,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:index-pointing-at-the-viewer+man*2",
       "audio": {
         "normal": "95dc38bd1bfe.m4a",
         "lent": "95dc38bd1bfe.m4a"
@@ -534,6 +540,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:index-pointing-at-the-viewer+woman*2",
       "audio": {
         "normal": "79722e679d72.m4a",
         "lent": "79722e679d72.m4a"
@@ -548,6 +555,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:backhand-index-pointing-right+man*2",
       "audio": {
         "normal": "77eb2815243f.m4a",
         "lent": "77eb2815243f.m4a"
@@ -562,6 +570,7 @@
       "funcio": true,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:backhand-index-pointing-right+woman*2",
       "audio": {
         "normal": "ade6050603ba.m4a",
         "lent": "ade6050603ba.m4a"
@@ -590,7 +599,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "gender-male",
+      "icona": "fluent:male-sign",
       "audio": {
         "normal": "5b5cf3e0fdd6.m4a",
         "lent": "5b5cf3e0fdd6.m4a"
@@ -605,7 +614,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "gender-female",
+      "icona": "fluent:female-sign",
       "audio": {
         "normal": "a40622972ee5.m4a",
         "lent": "a40622972ee5.m4a"
@@ -620,7 +629,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "square",
       "audio": {
         "normal": "d56a911fa7e4.m4a",
         "lent": "d56a911fa7e4.m4a"
@@ -635,7 +643,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "squares-four",
       "audio": {
         "normal": "e3526d61f176.m4a",
         "lent": "e3526d61f176.m4a"
@@ -650,7 +657,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "squares-four",
       "audio": {
         "normal": "99910c305c86.m4a",
         "lent": "99910c305c86.m4a"
@@ -665,7 +671,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "map-pin",
       "audio": {
         "normal": "e5f5675048e7.m4a",
         "lent": "e5f5675048e7.m4a"
@@ -680,7 +685,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "compass",
+      "icona": "fluent:compass",
       "audio": {
         "normal": "9b9c52b3a954.m4a",
         "lent": "9b9c52b3a954.m4a"
@@ -709,7 +714,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "exam",
+      "icona": "fluent:memo",
       "audio": {
         "normal": "bd8d298f1202.m4a",
         "lent": "bd8d298f1202.m4a"
@@ -724,7 +729,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "exam",
+      "icona": "fluent:memo",
       "audio": {
         "normal": "24b3db2b5d0c.m4a",
         "lent": "24b3db2b5d0c.m4a"
@@ -739,7 +744,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "pencil-simple",
+      "icona": "fluent:writing-hand",
       "audio": {
         "normal": "f61e22dc74dd.m4a",
         "lent": "f61e22dc74dd.m4a"
@@ -754,7 +759,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "text-aa",
       "audio": {
         "normal": "79aead88154b.m4a",
         "lent": "79aead88154b.m4a"
@@ -769,7 +773,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "text-aa",
       "audio": {
         "normal": "47c2e1678519.m4a",
         "lent": "47c2e1678519.m4a"
@@ -784,7 +787,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "text-align-left",
       "audio": {
         "normal": "209122daf70d.m4a",
         "lent": "209122daf70d.m4a"
@@ -799,7 +801,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "text-align-left",
       "audio": {
         "normal": "5bd73d68507a.m4a",
         "lent": "5bd73d68507a.m4a"

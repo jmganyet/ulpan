@@ -2,7 +2,7 @@ import type { Exercici, Paraula, Unitat } from '../contingut/tipus'
 
 export const par = (id: string, ca: string, o: Partial<Paraula> = {}): Paraula => ({
   id, hebreu: `ה${id}`, translit: id, ca, pagina: 'pag-01', funcio: false, extra: false, perComprovar: false,
-  icona: 'house', audio: { normal: `${id}.m4a`, lent: `${id}-l.m4a` }, ...o,
+  icona: 'fluent:house', audio: { normal: `${id}.m4a`, lent: `${id}-l.m4a` }, ...o,
 })
 
 export const forat = (id: string, o: Partial<Exercici> = {}): Exercici => ({

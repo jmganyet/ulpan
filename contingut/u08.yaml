@@ -1,2 +1,17 @@
 # Capa curada de la unitat 8: icones, textos, gramatica, exercicis, extres.
 # Format: vegeu scripts/genera-contingut.ts (tipus Curat).
+
+icones:
+  u08-1: "fluent:door"                                       # בָּא – לָבוֹא
+  u08-2: "fluent:writing-hand"                               # כּוֹתֵב – לִכְתּוֹב
+  u08-3: "fluent:person-standing"                            # עוֹמֵד – לַעֲמוֹד
+  u08-4: "fluent:person-walking"                             # הוֹלֵךְ – לָלֶכֶת
+  u08-5: "fluent:chair"                                      # יוֹשֵׁב – לָשֶׁבֶת
+  u08-6: "fluent:speaking-head"                              # אוֹמֵר – לוֹמַר
+  u08-7: "fluent:books"                                      # לְמַד!
+  u08-15: "fluent:map-of-japan"                              # יַפָּן
+  u08-25: "fluent:red-heart"                                 # אוֹהֵב – לֶאֱהוֹב
+  u08-29: "fluent:flexed-biceps"                             # יָכוֹל
+  u08-30: "fluent:face-with-thermometer"                     # חוֹלֶה
+  u08-30-2: "fluent:face-with-thermometer"                   # חוֹלָה
+  u08-31: "fluent:tear-off-calendar"                         # הַיּוֹם

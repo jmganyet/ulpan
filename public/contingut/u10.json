@@ -33,6 +33,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:tear-off-calendar",
       "audio": {
         "normal": "d7e7d16dc592.m4a",
         "lent": "d7e7d16dc592.m4a"
@@ -92,6 +93,7 @@
       "formes": [
         "זְמַנִּים"
       ],
+      "icona": "fluent:hourglass-done",
       "audio": {
         "normal": "79d689ebfaa1.m4a",
         "lent": "79d689ebfaa1.m4a"
@@ -106,6 +108,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:speech-balloon",
       "audio": {
         "normal": "3ac057465e57.m4a",
         "lent": "3ac057465e57.m4a"
@@ -120,6 +123,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:hospital",
       "audio": {
         "normal": "1ce8ed6ea733.m4a",
         "lent": "1ce8ed6ea733.m4a"
@@ -137,6 +141,7 @@
       "formes": [
         "יָמִים"
       ],
+      "icona": "fluent:sun",
       "audio": {
         "normal": "5b095c7d9a64.m4a",
         "lent": "5b095c7d9a64.m4a"
@@ -221,6 +226,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:candle",
       "audio": {
         "normal": "7d32bd1b7afd.m4a",
         "lent": "7d32bd1b7afd.m4a"

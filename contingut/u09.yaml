@@ -1,2 +1,15 @@
 # Capa curada de la unitat 9: icones, textos, gramatica, exercicis, extres.
 # Format: vegeu scripts/genera-contingut.ts (tipus Curat).
+
+icones:
+  u09-3: "fluent:shushing-face"                              # שֶׁקֶט
+  u09-6: "fluent:speaking-head"                              # לְהַגִּיד
+  u09-7: "fluent:repeat-button"                              # עוֹד פַּעַם
+  u09-10: "fluent:door"                                      # נִכְנָס – לְהִיכָּנֵס
+  u09-11: "fluent:chair"                                     # מָקוֹם
+  u09-13: "fluent:red-question-mark"                         # שׁוֹאֵל – לִשְׁאוֹל
+  u09-15: "fluent:pause-button"                              # הַפְסָקָה
+  u09-16: "fluent:owl"                                       # חָכָם
+  u09-16-2: "fluent:owl"                                     # חֲכָמָה
+  u09-23: "fluent:puzzle-piece"                              # חַבֵּר!
+  u09-24: "fluent:check-mark-button"                         # נָכוֹן

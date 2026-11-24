@@ -62,7 +62,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:nen.svg",
+      "icona": "fluent:boy",
       "audio": {
         "normal": "534ca3241b19.m4a",
         "lent": "534ca3241b19.m4a"
@@ -77,7 +77,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:nen.svg",
+      "icona": "fluent:boy",
       "audio": {
         "normal": "d4bd6c71d67b.m4a",
         "lent": "d4bd6c71d67b.m4a"
@@ -92,7 +92,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:nena.svg",
+      "icona": "fluent:girl",
       "audio": {
         "normal": "e26272e8784d.m4a",
         "lent": "e26272e8784d.m4a"
@@ -107,7 +107,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:nena.svg",
+      "icona": "fluent:girl",
       "audio": {
         "normal": "c6a24927712c.m4a",
         "lent": "c6a24927712c.m4a"
@@ -122,7 +122,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyor.svg",
+      "icona": "fluent:man",
       "audio": {
         "normal": "f7b55dc2cb79.m4a",
         "lent": "f7b55dc2cb79.m4a"
@@ -137,7 +137,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyor.svg",
+      "icona": "fluent:man",
       "audio": {
         "normal": "0a311adcf4e5.m4a",
         "lent": "0a311adcf4e5.m4a"
@@ -152,7 +152,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyora.svg",
+      "icona": "fluent:woman",
       "audio": {
         "normal": "452befaaea37.m4a",
         "lent": "452befaaea37.m4a"
@@ -167,7 +167,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "propia:senyora.svg",
+      "icona": "fluent:woman",
       "audio": {
         "normal": "ea40980d52a0.m4a",
         "lent": "ea40980d52a0.m4a"
@@ -182,7 +182,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "arrows-out-simple",
       "audio": {
         "normal": "bfae632cd9b5.m4a",
         "lent": "bfae632cd9b5.m4a"
@@ -197,7 +196,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "arrows-out-simple",
       "audio": {
         "normal": "af1771ee9ace.m4a",
         "lent": "af1771ee9ace.m4a"
@@ -212,7 +210,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "arrows-in-simple",
       "audio": {
         "normal": "43e2741b1c2c.m4a",
         "lent": "43e2741b1c2c.m4a"
@@ -227,7 +224,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "arrows-in-simple",
       "audio": {
         "normal": "1517ca4d6819.m4a",
         "lent": "1517ca4d6819.m4a"
@@ -256,7 +252,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "book-open",
+      "icona": "fluent:closed-book",
       "audio": {
         "normal": "59537c2caf5c.m4a",
         "lent": "59537c2caf5c.m4a"
@@ -271,7 +267,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "book-open",
+      "icona": "fluent:closed-book",
       "audio": {
         "normal": "9646bb3fe5a9.m4a",
         "lent": "9646bb3fe5a9.m4a"
@@ -286,7 +282,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "lightbulb",
+      "icona": "fluent:light-bulb",
       "audio": {
         "normal": "979ff54a6963.m4a",
         "lent": "979ff54a6963.m4a"
@@ -301,7 +297,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "lightbulb",
+      "icona": "fluent:light-bulb",
       "audio": {
         "normal": "51e796764467.m4a",
         "lent": "51e796764467.m4a"
@@ -316,7 +312,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "image",
+      "icona": "fluent:framed-picture",
       "audio": {
         "normal": "c20efd31a805.m4a",
         "lent": "c20efd31a805.m4a"
@@ -331,7 +327,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "image",
+      "icona": "fluent:framed-picture",
       "audio": {
         "normal": "6f86ed359e6a.m4a",
         "lent": "6f86ed359e6a.m4a"
@@ -346,7 +342,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "flower",
+      "icona": "fluent:smiling-face-with-heart-eyes",
       "audio": {
         "normal": "44b76b371cb8.m4a",
         "lent": "44b76b371cb8.m4a"
@@ -361,7 +357,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "flower",
+      "icona": "fluent:smiling-face-with-heart-eyes",
       "audio": {
         "normal": "eb7e2d86465f.m4a",
         "lent": "eb7e2d86465f.m4a"
@@ -376,7 +372,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "smiley-meh",
+      "icona": "fluent:neutral-face",
       "audio": {
         "normal": "aec58838b360.m4a",
         "lent": "aec58838b360.m4a"
@@ -391,6 +387,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:man-in-tuxedo",
       "audio": {
         "normal": "2b1d923d2506.m4a",
         "lent": "2b1d923d2506.m4a"
@@ -405,6 +402,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:man-feeding-baby",
       "audio": {
         "normal": "882886aee5b4.m4a",
         "lent": "882886aee5b4.m4a"
@@ -419,6 +417,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:woman-feeding-baby",
       "audio": {
         "normal": "48bfd4fd9c6e.m4a",
         "lent": "48bfd4fd9c6e.m4a"
@@ -433,7 +432,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users-three",
       "audio": {
         "normal": "60afa3546966.m4a",
         "lent": "60afa3546966.m4a"
@@ -560,7 +558,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users-four",
+      "icona": "fluent:busts-in-silhouette",
       "audio": {
         "normal": "7b3470b9aa96.m4a",
         "lent": "7b3470b9aa96.m4a"
@@ -575,7 +573,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users-four",
+      "icona": "fluent:busts-in-silhouette",
       "audio": {
         "normal": "ae867d12daa0.m4a",
         "lent": "ae867d12daa0.m4a"
@@ -590,7 +588,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "users-four",
       "audio": {
         "normal": "90fbecdb2879.m4a",
         "lent": "90fbecdb2879.m4a"
@@ -605,7 +602,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "hands-praying",
+      "icona": "fluent:folded-hands",
       "audio": {
         "normal": "e5c5a6b6d0fb.m4a",
         "lent": "e5c5a6b6d0fb.m4a"
@@ -620,7 +617,6 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "user-plus",
       "audio": {
         "normal": "2b41a01e5a57.m4a",
         "lent": "2b41a01e5a57.m4a"

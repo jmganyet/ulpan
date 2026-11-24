@@ -1,2 +1,9 @@
 # Capa curada de la unitat 7: icones, textos, gramatica, exercicis, extres.
 # Format: vegeu scripts/genera-contingut.ts (tipus Curat).
+
+icones:
+  u07-3: "fluent:brain"                                      # יוֹדֵעַ - לָדַעַת
+  u07-5: "fluent:speaking-head"                              # מְדַבֵּר - לְדַבֵּר
+  u07-6: "fluent:open-book"                                  # קוֹרֵא - לִקְרוֹא
+  u07-7: "fluent:light-bulb"                                 # מֵבִין - לְהָבִין
+  u07-26: "fluent:hot-beverage"                              # קָפֶה

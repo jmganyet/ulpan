@@ -331,29 +331,57 @@ textos:
       13: "14. Treballes? (a un home · a una dona)"
 
 icones:
-  u04-0: bed                        # חֶדֶר
-  u04-2: money                      # כֶּסֶף
-  u04-3: house-simple               # בַּיִת
-  u04-4: car                        # מְכוֹנִית
-  u04-5: dog                        # כֶּלֶב
-  u04-6: cigarette                  # סִיגַרְיָה
-  u04-7: sun-horizon                # בּוֹקֶר
-  u04-8: coffee                     # בּוֹקֶר טוֹב
-  u04-9: hand-palm                  # סְלִיחָה
-  u04-14: door-open                 # לְהִתְרָאוֹת
-  u04-15: identification-card       # שֵׁם
-  u04-16: star-of-david             # עִבְרִי
-  u04-18: scroll                    # תַּנַ"ךְ
-  u04-19: chat-circle-dots          # אוֹמְרִים
-  u04-26: heart                     # תּוֹדָה
-  u04-28: medal                     # מְצוּיָן
-  u04-30: thumbs-down               # רַע
-  u04-32: arrows-counter-clockwise  # חֲזָרָה
-  u04-33: puzzle-piece              # הַשְׁלֵם!
-  u04-35: rows                      # שׁוּרָה
-  u04-36: hand-tap                  # הִשְׁתַּמֵּשׁ בְּ...!
-  u04-38: barbell                   # תִּרְגּוּל
-  u04-39: circles-three             # קְבוּצָה
+  u04-0: "fluent:bed"                                        # חֶדֶר
+  u04-0-2: "fluent:bed"                                      # חֲדָרִים
+  u04-2: "fluent:money-bag"                                  # כֶּסֶף
+  u04-3: "fluent:house"                                      # בַּיִת
+  u04-3-2: "fluent:house"                                    # בָּתִּים
+  u04-4: "fluent:automobile"                                 # מְכוֹנִית
+  u04-4-2: "fluent:automobile"                               # מְכוֹנִיּוֹת
+  u04-5: "fluent:dog"                                        # כֶּלֶב
+  u04-5-2: "fluent:dog"                                      # כְּלָבִים
+  u04-6: "fluent:cigarette"                                  # סִיגַרְיָה
+  u04-6-2: "fluent:cigarette"                                # סִיגַרְיּוֹת
+  u04-7: "fluent:sunrise"                                    # בּוֹקֶר
+  u04-8: "fluent:hot-beverage"                               # בּוֹקֶר טוֹב
+  u04-9: "fluent:person-bowing"                              # סְלִיחָה
+  u04-10: "fluent:person-raising-hand"                       # שְׁמִי
+  u04-11: "fluent:index-pointing-at-the-viewer+woman"        # מַה שְּׁמֵךְ?
+  u04-12: "fluent:index-pointing-at-the-viewer+man"          # מַה שִּׁמְךָ?
+  u04-13: "fluent:backhand-index-pointing-right+man"         # שְׁמוֹ
+  u04-13-2: "fluent:backhand-index-pointing-right+woman"     # שְׁמָהּ
+  u04-15: "fluent:name-badge"                                # שֵׁם
+  u04-15-2: "fluent:name-badge"                              # שֵׁמוֹת
+  u04-16: "fluent:star-of-david"                             # עִבְרִי
+  u04-16-2: "fluent:star-of-david"                           # עִבְרִית
+  u04-17: "fluent:star-of-david"                             # עִבְרִיִּים
+  u04-17-2: "fluent:star-of-david"                           # עִבְרִיּוֹת
+  u04-18: "fluent:scroll"                                    # תַּנַ"ךְ
+  u04-19: "fluent:speech-balloon"                            # אוֹמְרִים
+  u04-21: "fluent:index-pointing-at-the-viewer+woman"        # מַה שְּׁלוֹמֵךְ?
+  u04-22: "fluent:index-pointing-at-the-viewer+man"          # מַה שְּׁלוֹמְךָ?
+  u04-23: "fluent:person-raising-hand"                       # שְׁלוֹמִי
+  u04-23-2: "fluent:backhand-index-pointing-right+man"       # שְׁלוֹמוֹ
+  u04-23-3: "fluent:backhand-index-pointing-right+woman"     # שְׁלוֹמָהּ
+  u04-24: "fluent:raised-hand+people-hugging"                # שְׁלוֹמֵנוּ
+  u04-24-2: "fluent:index-pointing-at-the-viewer+man*2"      # שְׁלוֹמְכֶם
+  u04-24-3: "fluent:index-pointing-at-the-viewer+woman*2"    # שְׁלוֹמְכֶן
+  u04-25: "fluent:backhand-index-pointing-right+man*2"       # שְׁלוֹמָם
+  u04-25-2: "fluent:backhand-index-pointing-right+woman*2"   # שְׁלוֹמָן
+  u04-26: "fluent:red-heart"                                 # תּוֹדָה
+  u04-28: "fluent:1st-place-medal"                           # מְצוּיָן
+  u04-28-2: "fluent:1st-place-medal"                         # מְצוּיֶנֶת
+  u04-29: "fluent:1st-place-medal"                           # מְצוּיָנִים
+  u04-29-2: "fluent:1st-place-medal"                         # מְצוּיָנוֹת
+  u04-30: "fluent:thumbs-down"                               # רַע
+  u04-30-2: "fluent:thumbs-down"                             # רָעָה
+  u04-31: "fluent:thumbs-down"                               # רָעִים
+  u04-31-2: "fluent:thumbs-down"                             # רָעוֹת
+  u04-32: "fluent:repeat-button"                             # חֲזָרָה
+  u04-33: "fluent:puzzle-piece"                              # הַשְׁלֵם!
+  u04-38: "fluent:person-lifting-weights"                    # תִּרְגּוּל
+  u04-39: "fluent:busts-in-silhouette"                       # קְבוּצָה
+  u04-39-2: "fluent:busts-in-silhouette"                     # קְבוּצוֹת
 
 gramatica:
   - id: shel-mi

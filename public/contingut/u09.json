@@ -65,6 +65,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:shushing-face",
       "audio": {
         "normal": "a4c0c5e3cb4d.m4a",
         "lent": "a4c0c5e3cb4d.m4a"
@@ -107,6 +108,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:speaking-head",
       "audio": {
         "normal": "e1d09caf0f60.m4a",
         "lent": "e1d09caf0f60.m4a"
@@ -121,6 +123,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:repeat-button",
       "audio": {
         "normal": "2bbfc4a4f513.m4a",
         "lent": "2bbfc4a4f513.m4a"
@@ -163,6 +166,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:door",
       "audio": {
         "normal": "5f83c178df1f.m4a",
         "lent": "5f83c178df1f.m4a"
@@ -180,6 +184,7 @@
       "formes": [
         "מְקוֹמוֹת"
       ],
+      "icona": "fluent:chair",
       "audio": {
         "normal": "430ed9aaea7d.m4a",
         "lent": "430ed9aaea7d.m4a"
@@ -208,6 +213,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:red-question-mark",
       "audio": {
         "normal": "e3fdde81485b.m4a",
         "lent": "e3fdde81485b.m4a"
@@ -239,6 +245,7 @@
       "formes": [
         "הַפְסָקוֹת"
       ],
+      "icona": "fluent:pause-button",
       "audio": {
         "normal": "76c2b05bed0f.m4a",
         "lent": "76c2b05bed0f.m4a"
@@ -253,6 +260,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:owl",
       "audio": {
         "normal": "2ca6a0346582.m4a",
         "lent": "2ca6a0346582.m4a"
@@ -267,6 +275,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:owl",
       "audio": {
         "normal": "b4922f6f0f8e.m4a",
         "lent": "b4922f6f0f8e.m4a"
@@ -365,6 +374,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:puzzle-piece",
       "audio": {
         "normal": "3534e7557d72.m4a",
         "lent": "3534e7557d72.m4a"
@@ -382,6 +392,7 @@
       "formes": [
         "נְכוֹנָה"
       ],
+      "icona": "fluent:check-mark-button",
       "audio": {
         "normal": "95dd09ee2841.m4a",
         "lent": "95dd09ee2841.m4a"

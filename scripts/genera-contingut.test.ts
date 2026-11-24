@@ -51,11 +51,11 @@ describe('combina', () => {
   })
   it('icones, extres i exercicis amb id', () => {
     const u = combina(base, [], vocab, {
-      icones: { 'u05-0': 'house' },
+      icones: { 'u05-0': 'fluent:house' },
       extres: { vocabulari: [{ id: 'u05-x0', hebreu: 'בַּיִת', translit: 'bayit', ca: 'casa', pagina: 'extra', funcio: false, extra: true, perComprovar: false }] },
       exercicis: [{ tipus: 'autocorreccio', origen: 'extra', extra: true, enunciat: { u: 'x' }, model: { u: 'y' } }],
     })
-    expect(u.vocabulari[0].icona).toBe('house')
+    expect(u.vocabulari[0].icona).toBe('fluent:house')
     expect(u.vocabulari.at(-1)?.extra).toBe(true)
     expect(u.exercicis[0].id).toBe('u05-ex-0')
   })

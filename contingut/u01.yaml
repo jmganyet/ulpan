@@ -275,30 +275,42 @@ textos:
       16: "(la Sara, el Mario i l'Emanuel, la Tamar i l'Ester)"
 
 icones:
-  u01-0: hand-waving        # שָׁלוֹם
-  u01-2: handshake          # נָעִים מְאוֹד
-  u01-5: student            # תַּלְמִיד
-  u01-7: airplane-landing   # עוֹלֶה
-  u01-8: sparkle            # חָדָשׁ
-  u01-10: suitcase-rolling  # תַּייָּר
-  u01-15: "propia:senyor.svg"   # אָדוֹן
-  u01-16: "propia:senyora.svg"  # גְּבֶרֶת
-  u01-17: chalkboard-teacher    # מוֹרֶה
-  u01-18: thumbs-up         # טוֹב
-  u01-19: users             # חָבֵר
-  u01-27: gender-male       # זָכָר
-  u01-28: gender-female     # נְקֵבָה
-  u01-29: square            # יָחִיד
-  u01-30: squares-four      # רַבִּים
-  u01-32: compass           # דָּרוֹם
-  u01-34: exam              # תַּרְגִּיל
-  u01-35: pencil-simple     # כְּתֹב!
-  u01-36: text-aa           # מִלָּה
-  u01-37: text-align-left   # מִשְׁפָּט
-  u01-6: check-circle       # כֵּן
-  u01-9: x-circle           # לֹא
-  u01-14: question          # מִי?
-  u01-31: map-pin           # מֵאַיִן?
+  u01-0: "fluent:waving-hand"                                # שָׁלוֹם
+  u01-1: "fluent:person-raising-hand"                        # אֲנִי
+  u01-2: "fluent:handshake"                                  # נָעִים מְאוֹד
+  u01-3: "fluent:index-pointing-at-the-viewer+man"           # אַתָּה
+  u01-4: "fluent:index-pointing-at-the-viewer+woman"         # אַתְּ
+  u01-5: "fluent:man-student"                                # תַּלְמִיד
+  u01-5-2: "fluent:woman-student"                            # תַּלְמִידָה
+  u01-6: "fluent:check-mark-button"                          # כֵּן
+  u01-7: "fluent:airplane-arrival"                           # עוֹלֶה
+  u01-7-2: "fluent:airplane-arrival"                         # עוֹלָה
+  u01-8: "fluent:sparkles"                                   # חָדָשׁ
+  u01-8-2: "fluent:sparkles"                                 # חֲדָשָׁה
+  u01-9: "fluent:cross-mark"                                 # לֹא
+  u01-10: "fluent:luggage"                                   # תַּיָּר
+  u01-10-2: "fluent:luggage"                                 # תַּיֶּרֶת
+  u01-11: "fluent:backhand-index-pointing-right+man"         # הוּא
+  u01-11-2: "fluent:backhand-index-pointing-right+woman"     # הִיא
+  u01-15: "fluent:man-in-tuxedo"                             # אָדוֹן
+  u01-16: "fluent:woman"                                     # גְּבֶרֶת
+  u01-17: "fluent:man-teacher"                               # מוֹרֶה
+  u01-17-2: "fluent:woman-teacher"                           # מוֹרָה
+  u01-18: "fluent:thumbs-up"                                 # טוֹב
+  u01-18-2: "fluent:thumbs-up"                               # טוֹבָה
+  u01-19: "fluent:people-hugging"                            # חָבֵר
+  u01-19-2: "fluent:people-hugging"                          # חֲבֵרָה
+  u01-23: "fluent:raised-hand+people-hugging"                # אֲנַחְנוּ
+  u01-24: "fluent:index-pointing-at-the-viewer+man*2"        # אַתֶּם
+  u01-24-2: "fluent:index-pointing-at-the-viewer+woman*2"    # אַתֶּן
+  u01-25: "fluent:backhand-index-pointing-right+man*2"       # הֵם
+  u01-25-2: "fluent:backhand-index-pointing-right+woman*2"   # הֵן
+  u01-27: "fluent:male-sign"                                 # זָכָר
+  u01-28: "fluent:female-sign"                               # נְקֵבָה
+  u01-32: "fluent:compass"                                   # דָּרוֹם
+  u01-34: "fluent:memo"                                      # תַּרְגִּיל
+  u01-34-2: "fluent:memo"                                    # תַּרְגִּילִים
+  u01-35: "fluent:writing-hand"                              # כְּתֹב!
 
 gramatica:
   - id: pronoms

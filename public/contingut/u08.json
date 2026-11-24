@@ -35,6 +35,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:door",
       "audio": {
         "normal": "24568c9e6bd0.m4a",
         "lent": "24568c9e6bd0.m4a"
@@ -49,6 +50,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:writing-hand",
       "audio": {
         "normal": "a22b8f1ed918.m4a",
         "lent": "a22b8f1ed918.m4a"
@@ -63,6 +65,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:person-standing",
       "audio": {
         "normal": "5c8c3da8b0f5.m4a",
         "lent": "5c8c3da8b0f5.m4a"
@@ -77,6 +80,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:person-walking",
       "audio": {
         "normal": "939a79e87d91.m4a",
         "lent": "939a79e87d91.m4a"
@@ -91,6 +95,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:chair",
       "audio": {
         "normal": "9355673d573e.m4a",
         "lent": "9355673d573e.m4a"
@@ -108,6 +113,7 @@
       "formes": [
         "לֶאֱמוֹר"
       ],
+      "icona": "fluent:speaking-head",
       "audio": {
         "normal": "fa2285b32f05.m4a",
         "lent": "fa2285b32f05.m4a"
@@ -122,6 +128,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:books",
       "audio": {
         "normal": "bc3c9516b18c.m4a",
         "lent": "bc3c9516b18c.m4a"
@@ -262,6 +269,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:map-of-japan",
       "audio": {
         "normal": "f243fc674cff.m4a",
         "lent": "f243fc674cff.m4a"
@@ -528,6 +536,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:red-heart",
       "audio": {
         "normal": "581c1b5fddbd.m4a",
         "lent": "581c1b5fddbd.m4a"
@@ -593,6 +602,7 @@
       "formes": [
         "יְכוֹלָה"
       ],
+      "icona": "fluent:flexed-biceps",
       "audio": {
         "normal": "b4a4ea53ffcd.m4a",
         "lent": "b4a4ea53ffcd.m4a"
@@ -607,6 +617,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:face-with-thermometer",
       "audio": {
         "normal": "4f4be18dee2f.m4a",
         "lent": "4f4be18dee2f.m4a"
@@ -621,6 +632,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:face-with-thermometer",
       "audio": {
         "normal": "8a897ea85f80.m4a",
         "lent": "8a897ea85f80.m4a"
@@ -635,6 +647,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:tear-off-calendar",
       "audio": {
         "normal": "876003eb87d6.m4a",
         "lent": "876003eb87d6.m4a"

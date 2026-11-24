@@ -214,19 +214,19 @@ textos:
       7: "8. Hi ha molts ulpans ____ quibutsos."
 
 icones:
-  u05-0: check-square            # יֵשׁ
-  u05-1: stack                   # הַרְבֵּה
-  u05-2: prohibit                # אֵין
-  u05-3: desk                    # כִּיתָּה
-  u05-5: flag                    # אַרְצוֹת־הַבְּרִית
-  u05-6: drop                    # מְעַט
-  u05-8: presentation            # שִׁיעוּר
-  u05-9: person-simple-walk      # הוֹלֵךְ
-  u05-11: sign-in                # בָּא
-  u05-13: house-line             # הַבַּיְתָה
-  u05-15: lightning              # פּוֹעַל
-  u05-16: seal-question          # שְׁאֵלָה
-  u05-17: arrow-bend-up-left     # תְּשׁוּבָה
+  u05-3: "fluent:school"                                     # כִּיתָּה
+  u05-3-2: "fluent:school"                                   # כִּיתּוֹת
+  u05-5: "fluent:statue-of-liberty"                          # אַרְצוֹת־הַבְּרִית
+  u05-8: "fluent:teacher"                                    # שִׁיעוּר
+  u05-8-2: "fluent:teacher"                                  # שִׁיעוּרִים
+  u05-9: "fluent:person-walking"                             # הוֹלֵךְ
+  u05-9-2: "fluent:person-walking"                           # לָלֶכֶת
+  u05-9-3: "fluent:person-walking"                           # הָלַךְ
+  u05-11: "fluent:door"                                      # בָּא
+  u05-11-2: "fluent:door"                                    # לָבוֹא
+  u05-13: "fluent:house"                                     # הַבַּיְתָה
+  u05-16: "fluent:red-question-mark"                         # שְׁאֵלָה
+  u05-16-2: "fluent:red-question-mark"                       # שְׁאֵלוֹת
 
 gramatica:
   - id: yesh-en
@@ -466,9 +466,9 @@ formes:
 
 extres:
   vocabulari:
-    - { hebreu: "הוֹלֶכֶת", translit: "holékhet", ca: "anar, caminar — present, fem. sing.", pagina: pag-29, extra: false, icona: person-simple-walk }
-    - { hebreu: "הוֹלְכִים", translit: "holkhim", ca: "anar, caminar — present, masc. pl.", pagina: pag-29, extra: false, icona: person-simple-walk }
-    - { hebreu: "הוֹלְכוֹת", translit: "holkhot", ca: "anar, caminar — present, fem. pl.", pagina: pag-29, extra: false, icona: person-simple-walk }
-    - { hebreu: "בָּאָה", translit: "baá", ca: "venir, arribar — present, fem. sing.", pagina: pag-29, extra: false, icona: sign-in }
-    - { hebreu: "בָּאִים", translit: "baím", ca: "venir, arribar — present, masc. pl.", pagina: pag-29, extra: false, icona: sign-in }
-    - { hebreu: "בָּאוֹת", translit: "baót", ca: "venir, arribar — present, fem. pl.", pagina: pag-29, extra: false, icona: sign-in }
+    - { hebreu: "הוֹלֶכֶת", translit: "holékhet", ca: "anar, caminar — present, fem. sing.", pagina: pag-29, extra: false, icona: "fluent:person-walking" }
+    - { hebreu: "הוֹלְכִים", translit: "holkhim", ca: "anar, caminar — present, masc. pl.", pagina: pag-29, extra: false, icona: "fluent:person-walking" }
+    - { hebreu: "הוֹלְכוֹת", translit: "holkhot", ca: "anar, caminar — present, fem. pl.", pagina: pag-29, extra: false, icona: "fluent:person-walking" }
+    - { hebreu: "בָּאָה", translit: "baá", ca: "venir, arribar — present, fem. sing.", pagina: pag-29, extra: false, icona: "fluent:door" }
+    - { hebreu: "בָּאִים", translit: "baím", ca: "venir, arribar — present, masc. pl.", pagina: pag-29, extra: false, icona: "fluent:door" }
+    - { hebreu: "בָּאוֹת", translit: "baót", ca: "venir, arribar — present, fem. pl.", pagina: pag-29, extra: false, icona: "fluent:door" }

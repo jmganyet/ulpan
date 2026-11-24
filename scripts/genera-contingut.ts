@@ -31,7 +31,7 @@ const hebreu = (u: string, n: string | undefined): Hebreu =>
 /** Combina el dossier (pàgines, vocabulari) amb la capa curada. Pura: sense IO. */
 export function combina(base: UnitatBase, pagines: Pagina[], vocab: Paraula[], curat: Curat): Unitat {
   const icones = curat.icones ?? {}
-  // Cada forma amb significat propi és una paraula a part (הוּא «ell», הִיא «ella»); la icona val per a totes.
+  // Cada forma amb significat propi és una paraula a part (הוּא «ell», הִיא «ella»), amb la seva icona.
   const separa = (p: Paraula): Paraula[] => {
     const f = curat.formes?.[p.id]
     if (!f) return separaFormes(p)
@@ -49,7 +49,7 @@ export function combina(base: UnitatBase, pagines: Pagina[], vocab: Paraula[], c
     })
   }
   const vocabulari: Paraula[] = vocab.flatMap(separa).map((p) => {
-    const icona = icones[p.id] ?? icones[p.id.replace(/-\d+$/, '')]
+    const icona = icones[p.id]
     return icona ? { ...p, icona } : { ...p }
   })
   ;(curat.extres?.vocabulari ?? []).forEach((e, i) => {

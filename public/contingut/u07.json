@@ -67,6 +67,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:brain",
       "audio": {
         "normal": "c34c2243be6f.m4a",
         "lent": "c34c2243be6f.m4a"
@@ -95,6 +96,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:speaking-head",
       "audio": {
         "normal": "693f2717ba95.m4a",
         "lent": "693f2717ba95.m4a"
@@ -109,6 +111,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:open-book",
       "audio": {
         "normal": "6839fa8baf58.m4a",
         "lent": "6839fa8baf58.m4a"
@@ -123,6 +126,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:light-bulb",
       "audio": {
         "normal": "5deec926686e.m4a",
         "lent": "5deec926686e.m4a"
@@ -415,6 +419,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
+      "icona": "fluent:hot-beverage",
       "audio": {
         "normal": "cefc4f13f817.m4a",
         "lent": "cefc4f13f817.m4a"

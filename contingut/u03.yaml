@@ -214,38 +214,45 @@ textos:
       4: "5. És l'autobús número 9."
 
 icones:
-  u03-1: clock                  # עַכְשָׁיו
-  u03-3: buildings              # מֶרְכַּז-קְלִיטָה
-  u03-4: chalkboard             # אוּלְפָּן
-  u03-5: farm                   # קִיבּוּץ
-  u03-6: map-trifold            # אֶרֶץ
-  u03-7: map-trifold            # בָּאָרֶץ
-  u03-8: house                  # גָּר
-  u03-9: road-horizon           # רְחוֹב
-  u03-10: notebook              # לוֹמֵד
-  u03-11: hand-pointing         # שָׁם
-  u03-12: translate             # עִבְרִית
-  u03-13: briefcase             # עֲבוֹדָה
-  u03-14: tractor               # אוּלְפַּן-עֲבוֹדָה
-  u03-15: hammer                # עוֹבֵד
-  u03-17: graduation-cap        # סְטוּדֶנְטִית
-  u03-18: hash                  # מִסְפָּר
-  u03-19: hand-grabbing         # עוֹשֶׂה
-  u03-20: number-circle-zero    # אֶפֶס
-  u03-21: number-circle-one     # אַחַת
-  u03-22: number-circle-two     # שְׁתַּיִם
-  u03-23: number-circle-three   # שָׁלוֹשׁ
-  u03-24: number-circle-four    # אַרְבַּע
-  u03-25: number-circle-five    # חָמֵשׁ
-  u03-26: number-circle-six     # שֵׁשׁ
-  u03-27: number-circle-seven   # שֶׁבַע
-  u03-28: number-circle-eight   # שְׁמוֹנֶה
-  u03-29: number-circle-nine    # תֵּשַׁע
-  u03-30: "propia:deu.svg"      # עֶשֶׂר
-  u03-32: book-open-text        # קְרָא!
-  u03-33: fire-truck            # מְכַבֵּי-אֵשׁ
-  u03-34: ambulance             # מָגֵן דָּוִד אָדוֹם
-  u03-35: police-car            # מִשְׁטָרָה
+  u03-1: "fluent:alarm-clock"                                # עַכְשָׁיו
+  u03-3: "fluent:hotel"                                      # מֶרְכַּז-קְלִיטָה
+  u03-4: "fluent:school"                                     # אוּלְפָּן
+  u03-4-2: "fluent:school"                                   # אוּלְפָּנִים
+  u03-5: "fluent:sheaf-of-rice"                              # קִיבּוּץ
+  u03-5-2: "fluent:sheaf-of-rice"                            # קִיבּוּצִים
+  u03-6: "fluent:world-map"                                  # אֶרֶץ
+  u03-6-2: "fluent:world-map"                                # אֲרָצוֹת
+  u03-8: "fluent:house"                                      # גָּר
+  u03-8-2: "fluent:house"                                    # לָגוּר
+  u03-9: "fluent:motorway"                                   # רְחוֹב
+  u03-9-2: "fluent:motorway"                                 # רְחוֹבוֹת
+  u03-10: "fluent:notebook"                                  # לוֹמֵד
+  u03-10-2: "fluent:notebook"                                # לִלְמוֹד
+  u03-11: "fluent:backhand-index-pointing-right"             # שָׁם
+  u03-13: "fluent:briefcase"                                 # עֲבוֹדָה
+  u03-13-2: "fluent:briefcase"                               # עֲבוֹדוֹת
+  u03-14: "fluent:tractor"                                   # אוּלְפַּן-עֲבוֹדָה
+  u03-15: "fluent:hammer-and-wrench"                         # עוֹבֵד
+  u03-15-2: "fluent:hammer-and-wrench"                       # לַעֲבוֹד
+  u03-17: "fluent:graduation-cap"                            # סְטוּדֶנְטִית
+  u03-17-2: "fluent:graduation-cap"                          # סְטוּדֶנְטִיּוֹת
+  u03-18: "fluent:input-numbers"                             # מִסְפָּר
+  u03-18-2: "fluent:input-numbers"                           # מִסְפָּרִים
+  u03-20: "fluent:keycap-0"                                  # אֶפֶס
+  u03-21: "fluent:keycap-1"                                  # אַחַת
+  u03-22: "fluent:keycap-2"                                  # שְׁתַּיִם
+  u03-23: "fluent:keycap-3"                                  # שָׁלוֹשׁ
+  u03-24: "fluent:keycap-4"                                  # אַרְבַּע
+  u03-25: "fluent:keycap-5"                                  # חָמֵשׁ
+  u03-26: "fluent:keycap-6"                                  # שֵׁשׁ
+  u03-27: "fluent:keycap-7"                                  # שֶׁבַע
+  u03-28: "fluent:keycap-8"                                  # שְׁמוֹנֶה
+  u03-29: "fluent:keycap-9"                                  # תֵּשַׁע
+  u03-30: "fluent:keycap-10"                                 # עֶשֶׂר
+  u03-32: "fluent:open-book"                                 # קְרָא!
+  u03-33: "fluent:fire-engine"                               # מְכַבֵּי-אֵשׁ
+  u03-34: "fluent:ambulance"                                 # מָגֵן דָּוִד אָדוֹם
+  u03-35: "fluent:police-car"                                # מִשְׁטָרָה
 
 gramatica:
   - id: eifo-meayin
@@ -475,18 +482,18 @@ formes:
 
 extres:
   vocabulari:
-    - { hebreu: "גָּרָה", translit: "gara", ca: "viure — present, fem. sing.", pagina: pag-18, extra: false, icona: house }
-    - { hebreu: "גָּרִים", translit: "garim", ca: "viure — present, masc. pl.", pagina: pag-18, extra: false, icona: house }
-    - { hebreu: "גָּרוֹת", translit: "garot", ca: "viure — present, fem. pl.", pagina: pag-18, extra: false, icona: house }
-    - { hebreu: "לוֹמֶדֶת", translit: "lomedet", ca: "estudiar, aprendre — present, fem. sing.", pagina: pag-18, extra: false, icona: notebook }
-    - { hebreu: "לוֹמְדִים", translit: "lomdim", ca: "estudiar, aprendre — present, masc. pl.", pagina: pag-18, extra: false, icona: notebook }
-    - { hebreu: "לוֹמְדוֹת", translit: "lomdot", ca: "estudiar, aprendre — present, fem. pl.", pagina: pag-18, extra: false, icona: notebook }
-    - { hebreu: "לָמַד", translit: "lamad", ca: "estudiar, aprendre — passat, ell", pagina: pag-17, extra: false, icona: notebook }
-    - { hebreu: "עוֹבֶדֶת", translit: "ovedet", ca: "treballar — present, fem. sing.", pagina: pag-18, extra: false, icona: hammer }
-    - { hebreu: "עוֹבְדִים", translit: "ovdim", ca: "treballar — present, masc. pl.", pagina: pag-18, extra: false, icona: hammer }
-    - { hebreu: "עוֹבְדוֹת", translit: "ovdot", ca: "treballar — present, fem. pl.", pagina: pag-18, extra: false, icona: hammer }
-    - { hebreu: "עָבַד", translit: "avad", ca: "treballar — passat, ell", pagina: pag-17, extra: false, icona: hammer }
-    - { hebreu: "עוֹשָׂה", translit: "osa", ca: "fer — present, fem. sing.", pagina: pag-18, extra: false, icona: hand-grabbing }
-    - { hebreu: "עוֹשִׂים", translit: "osim", ca: "fer — present, masc. pl.", pagina: pag-18, extra: false, icona: hand-grabbing }
-    - { hebreu: "עוֹשׂוֹת", translit: "osot", ca: "fer — present, fem. pl.", pagina: pag-18, extra: false, icona: hand-grabbing }
-    - { hebreu: "עָשָׂה", translit: "asa", ca: "fer — passat, ell", pagina: pag-18, extra: false, icona: hand-grabbing }
+    - { hebreu: "גָּרָה", translit: "gara", ca: "viure — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:house" }
+    - { hebreu: "גָּרִים", translit: "garim", ca: "viure — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:house" }
+    - { hebreu: "גָּרוֹת", translit: "garot", ca: "viure — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:house" }
+    - { hebreu: "לוֹמֶדֶת", translit: "lomedet", ca: "estudiar, aprendre — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:notebook" }
+    - { hebreu: "לוֹמְדִים", translit: "lomdim", ca: "estudiar, aprendre — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:notebook" }
+    - { hebreu: "לוֹמְדוֹת", translit: "lomdot", ca: "estudiar, aprendre — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:notebook" }
+    - { hebreu: "לָמַד", translit: "lamad", ca: "estudiar, aprendre — passat, ell", pagina: pag-17, extra: false, icona: "fluent:notebook" }
+    - { hebreu: "עוֹבֶדֶת", translit: "ovedet", ca: "treballar — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench" }
+    - { hebreu: "עוֹבְדִים", translit: "ovdim", ca: "treballar — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench" }
+    - { hebreu: "עוֹבְדוֹת", translit: "ovdot", ca: "treballar — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench" }
+    - { hebreu: "עָבַד", translit: "avad", ca: "treballar — passat, ell", pagina: pag-17, extra: false, icona: "fluent:hammer-and-wrench" }
+    - { hebreu: "עוֹשָׂה", translit: "osa", ca: "fer — present, fem. sing.", pagina: pag-18, extra: false }
+    - { hebreu: "עוֹשִׂים", translit: "osim", ca: "fer — present, masc. pl.", pagina: pag-18, extra: false }
+    - { hebreu: "עוֹשׂוֹת", translit: "osot", ca: "fer — present, fem. pl.", pagina: pag-18, extra: false }
+    - { hebreu: "עָשָׂה", translit: "asa", ca: "fer — passat, ell", pagina: pag-18, extra: false }
