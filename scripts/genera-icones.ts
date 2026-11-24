@@ -24,7 +24,7 @@ function lletra(costat: number, alcada: number): string {
 function svg(costat: number, { arrodonida, proporcio }: { arrodonida: boolean; proporcio: number }): string {
   const r = arrodonida ? ` rx="${Math.round(costat * 0.225)}"` : ''
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${costat}" height="${costat}" viewBox="0 0 ${costat} ${costat}">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a95ff"/><stop offset=".55" stop-color="#0a6cf0"/><stop offset="1" stop-color="#0057d1"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d7bf0"/><stop offset=".55" stop-color="#5856d6"/><stop offset="1" stop-color="#4442b8"/></linearGradient></defs>
 <rect width="${costat}" height="${costat}"${r} fill="url(#g)"/>
 <path d="${lletra(costat, costat * proporcio)}" fill="#fff"/>
 </svg>`

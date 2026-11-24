@@ -5,7 +5,7 @@
    L'estil de cada component és al seu fitxer .svelte. */
 :root {
   /* Paleta d'Apple (colors del sistema d'iOS, mode clar). L'accent és l'únic color de marca: canviant-lo canvia l'app. */
-  --accent: #007aff; --accent-fosc: #0062cc; --accent-suau: rgb(0 122 255 / .12);
+  --accent: #5856d6; --accent-fosc: #4644b0; --accent-suau: rgb(88 86 214 / .12);
   --tinta: #000; --tinta-clara: #3a3a3c; --gris: #6c6c70; --fons: #f2f2f7; --blanc: #fff; --filet: #d1d1d6; --gris-clar: #e5e5ea;
   --extra-fons: #fff4e0; --extra-text: #a05a00; --comprova-fons: #ffebee; --comprova-text: #d70015;
   --avis-fons: #fff4d6; --avis-text: #8a5a00; --error-fons: #ffebee;
@@ -29,7 +29,7 @@
 html { -webkit-tap-highlight-color: transparent; scroll-padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 @media (pointer: fine) { html { overscroll-behavior: none; } }
 button, a, input, select { touch-action: manipulation; }
-:focus-visible { outline: 3px solid rgb(0 122 255 / .5); outline-offset: 2px; border-radius: 6px; }
+:focus-visible { outline: 3px solid rgb(88 86 214 / .5); outline-offset: 2px; border-radius: 6px; }
 body { font-size: var(--t-m); margin: 0; background: var(--fons); color: var(--tinta); font-family: -apple-system, system-ui, sans-serif; line-height: 1.4; }
 a { color: inherit; }
 h1 { font-size: var(--t-l); margin: 0; }
