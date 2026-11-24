@@ -239,8 +239,9 @@ export function creaReproductor(deps: DepsEscolta = depsReals()) {
     get temps() { return pod ? t : (actual()?.inici ?? 0) },
     /** Carrega un episodi (si és un altre, atura el que sonava i torna al principi). */
     carrega(e: Episodi) {
-      // El mateix episodi no es torna a carregar, llevat que ara arribi el seu pòdcast.
-      if (ep?.id === e.id && (!!ep.podcast || !e.podcast)) return
+      // El mateix episodi no es torna a carregar, llevat que canviï de mode: arriba el seu pòdcast,
+      // o sense connexió i sense baixar-lo es passa a les línies encadenades.
+      if (ep?.id === e.id && !!ep.podcast === !!e.podcast) return
       pause()
       ep = e
       i = 0

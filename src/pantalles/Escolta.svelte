@@ -6,6 +6,8 @@
   import { episodiDeUnitat, mmss } from '../escolta/episodi'
   import { escolta as r, type Pausa } from '../escolta/reproductor.svelte'
   import { carregaPodcast, episodiDePodcast, type Podcast } from '../escolta/podcast'
+  import { baixa, esborra, estatDe, mida, percentatge, potBaixar, type EstatBaixada } from '../escolta/baixada'
+  import { avisos } from '../avisos.svelte'
   import GranCap from '../peces/GranCap.svelte'
   import Icona from '../peces/Icona.svelte'
   import Segments from '../peces/Segments.svelte'
@@ -18,21 +20,54 @@
   let triat = $state(r.episodi?.id ?? progres.darrera?.unitat ?? index[0]?.id ?? 'u01')
   let error = $state('')
   let llista = $state(false)
+  /** El pòdcast de l'episodi triat (si en té) i si és baixat per escoltar-lo sense connexió. */
+  let pod = $state.raw<Podcast | null>(null)
+  let baixada = $state<EstatBaixada>({ fase: 'cap' })
+  const urlPod = (p: Podcast) => `${BASE}podcasts/${p.fitxer}`
+  // Sense connexió i sense l'episodi baixat, el fitxer no sonaria: sonen les línies encadenades.
+  const senseFitxer = $derived(!!pod && !avisos.enLinia && baixada.fase !== 'baixat')
   $effect(() => {
     const id = triat
+    const senseAra = senseFitxer
     let viu = true
-    // Si la unitat té pòdcast generat, sona el fitxer; si no, les línies encadenades.
+    // Si la unitat té pòdcast generat (i es pot sentir), sona el fitxer; si no, les línies encadenades.
     untrack(() => Promise.all([carrega(id), podcast(id)])).then(
-      ([u, pod]) => {
+      async ([u, pd]) => {
         if (!viu) return
+        let sense = senseAra
+        if (pd && pd !== untrack(() => pod)) {
+          const b = untrack(() => baixada.fase) === 'baixant' ? null : await estatDe(urlPod(pd))
+          if (!viu) return
+          if (b) baixada = b
+          pod = pd
+          sense = !avisos.enLinia && untrack(() => baixada.fase) !== 'baixat'
+        }
+        if (!pd) { pod = null; baixada = { fase: 'cap' } }
         const ep = episodiDeUnitat(u)
-        r.carrega(pod ? episodiDePodcast(u, pod, ep.portada) : ep)
+        r.carrega(pd && !sense ? episodiDePodcast(u, pd, ep.portada) : ep)
         error = ''
       },
       (e: Error) => { if (viu) error = e.message },
     )
     return () => { viu = false }
   })
+
+  async function baixaEpisodi() {
+    if (!pod) return
+    const url = urlPod(pod)
+    baixada = { fase: 'baixant', fet: 0, total: 0 }
+    try {
+      const bytes = await baixa(url, (fet, total) => { baixada = { fase: 'baixant', fet, total } })
+      baixada = { fase: 'baixat', bytes }
+    } catch {
+      baixada = { fase: 'error', missatge: avisos.enLinia ? 'No s’ha pogut baixar. Torna-ho a provar.' : 'Cal connexió per baixar l’episodi.' }
+    }
+  }
+  async function treuEpisodi() {
+    if (!pod) return
+    await esborra(urlPod(pod))
+    baixada = { fase: 'cap' }
+  }
 
   const ep = $derived(r.episodi?.id === triat ? r.episodi : null)
   const p = $derived(r.pista)
@@ -88,6 +123,24 @@
     <strong>{ep.titol}</strong>
   </div>
   <div class="ep-t"><b>Episodi {ep.num} · {ep.titol}</b><span>{r.esPodcast ? 'Diàlegs, vocabulari, preguntes i repàs' : 'Diàlegs, vocabulari i repàs'} · {Math.round(p.durada / 60)} min</span></div>
+  {#if pod && potBaixar()}
+    <div class="baixada" aria-live="polite">
+      {#if baixada.fase === 'baixat'}
+        <span class="b-estat"><Icona nom="ui/check" mida="18px" />Baixat · {mida(baixada.bytes)}</span>
+        <button type="button" class="b-treu pr" onclick={treuEpisodi}><Icona nom="ui/trash" mida="18px" />Treu</button>
+      {:else if baixada.fase === 'baixant'}
+        {@const pc = percentatge(baixada.fet, baixada.total)}
+        <span class="b-estat">Baixant… {pc} %</span>
+        <span class="b-barra" role="progressbar" aria-label="Baixada de l'episodi" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pc}><b style:width="{pc}%"></b></span>
+      {:else}
+        <button type="button" class="b-baixa pr" onclick={baixaEpisodi} disabled={!avisos.enLinia}><Icona nom="ui/download-simple" mida="18px" />Baixa per escoltar sense connexió</button>
+        {#if baixada.fase === 'error'}<span class="b-error" role="alert">{baixada.missatge}</span>{/if}
+      {/if}
+    </div>
+    {#if senseFitxer}
+      <p class="avis"><Icona nom="ui/wifi-slash" mida="16px" /> Aquest episodi no és baixat i ara no hi ha connexió. Mentrestant, sonen les frases una per una.</p>
+    {/if}
+  {/if}
   <div class="linia" class:amagat={!r.text} aria-live="polite">
     {#key r.i}
       <span class="he" class:tapat={r.amagaHe} lang="he" dir="rtl">{r.linia?.he}</span>
@@ -141,6 +194,15 @@
   .ep-t { display: flex; flex-direction: column; min-width: 0; }
   .ep-t b { font-size: var(--t-l); font-weight: 700; letter-spacing: -.2px; }
   .ep-t span { font-size: var(--t-s); color: var(--gris); }
+  .baixada { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 34px; font-size: var(--t-s); }
+  .baixada :global(.icona) { color: inherit; }
+  .b-baixa, .b-treu { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 99px; border: 0; background: var(--accent-suau); color: var(--accent); font-size: var(--t-s); font-weight: 600; cursor: pointer; }
+  .b-baixa:disabled { background: var(--gris-clar); color: var(--inactiu); cursor: default; }
+  .b-treu { background: none; color: var(--mal-text); padding: 0 6px; }
+  .b-estat { display: inline-flex; align-items: center; gap: 6px; color: var(--gris); font-variant-numeric: tabular-nums; }
+  .b-barra { flex: 1 1 120px; height: 4px; border-radius: 4px; background: var(--gris-clar); overflow: hidden; }
+  .b-barra b { display: block; height: 100%; background: var(--accent); transition: width .2s linear; }
+  .b-error { width: 100%; color: var(--mal-text); font-size: var(--t-xs); }
   .linia { background: var(--blanc); border-radius: 14px; padding: 14px 16px; min-height: 96px; display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; }
   .linia .he { font-family: 'FrankRuehl', serif; font-size: var(--h-m); line-height: 1.35; animation: puja .4s var(--suau) both; transition: filter .35s ease, opacity .35s ease; }
   .linia .ca { color: var(--gris); animation: puja .4s var(--suau) .08s both; }

@@ -17,16 +17,29 @@ export default defineConfig({
       // L'àudio (milers de fitxers petits) no es precarrega: es desa a mesura que es fa servir.
       includeAssets: ['contingut/*.json', 'fonts/*', 'imatges/*', 'icona.svg', 'apple-touch-icon.png'],
       workbox: {
-        globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*'],
-        globIgnores: ['audio/**', 'podcasts/**'],
+        // El JSON del pòdcast (capítols i transcripció, uns 30 kB) va precarregat: sense connexió també cal.
+        globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*', 'podcasts/*.json'],
+        globIgnores: ['audio/**', 'podcasts/*.m4a'],
         runtimeCaching: [
           {
-            // El pòdcast (un fitxer gran que l'<audio> demana a trossos, amb Range) va directe a la xarxa.
+            // L'àudio per línies: es desa a mesura que sona. El pòdcast té la seva regla, a sota.
             urlPattern: ({ url }) => url.pathname.endsWith('.m4a') && !url.pathname.includes('/podcasts/'),
             handler: 'CacheFirst',
             options: {
               cacheName: 'ulpan-audio',
               expiration: { maxEntries: 3000 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
+          {
+            // El pòdcast: l'<audio> el demana a trossos (Range). Si l'episodi és baixat (src/escolta/baixada.ts),
+            // la resposta sencera de la memòria cau es talla en un 206 amb el tros demanat (també a l'iPhone);
+            // si no, va a la xarxa. Les respostes 206 de la xarxa no es desen (només les 200).
+            urlPattern: ({ url }) => url.pathname.endsWith('.m4a') && url.pathname.includes('/podcasts/'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'ulpan-podcast',
+              rangeRequests: true,
               cacheableResponse: { statuses: [200] },
             },
           },
