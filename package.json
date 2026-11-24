@@ -11,7 +11,8 @@
     "test": "vitest run",
     "contingut": "tsx scripts/contingut-cli.ts",
     "audio": "tsx scripts/audio-cli.ts",
-    "icones": "tsx scripts/genera-icones.ts && tsx scripts/genera-arrencada.ts"
+    "icones": "tsx scripts/genera-icones.ts && tsx scripts/genera-arrencada.ts",
+    "podcast": "tsx scripts/genera-podcast.ts"
   },
   "dependencies": {
     "svelte": "5.59.1",

@@ -1,6 +1,7 @@
 import type { Unitat } from '../contingut/tipus'
 import { textParaula } from '../contingut/formes'
 import { reproduible } from '../conversa/reproductor'
+import type { Podcast } from './podcast'
 
 // Model de l'«Escolta» (mode pòdcast): un episodi per unitat, en capítols. Encara no hi ha àudio de pòdcast:
 // cada capítol encadena l'àudio per línies que ja té l'app (les rèpliques dels diàlegs i les paraules).
@@ -8,7 +9,9 @@ import { reproduible } from '../conversa/reproductor'
 /** Una línia de l'episodi. `primer`: el català es mostra abans que soni l'hebreu (repàs del català a l'hebreu). */
 export type LiniaEp = { he: string; ca: string; audio: string; primer?: 'ca' }
 export type Capitol = { titol: string; desc: string; linies: LiniaEp[]; /** Pausa per repetir després de cada línia. */ repeteix?: boolean }
-export type Episodi = { id: string; num: number; titol: string; color: string; /** La paraula de la portada. */ portada: string; capitols: Capitol[] }
+export type Episodi = { id: string; num: number; titol: string; color: string; /** La paraula de la portada. */ portada: string; capitols: Capitol[]
+  /** Si la unitat té pòdcast generat, l'episodi sona d'aquest fitxer i no encadenant línies. */
+  podcast?: Podcast }
 
 /** Segons que es compten per línia (l'àudio d'una línia en fa entre 1 i 4) i de pausa per repetir. */
 export const SEGONS_LINIA = 3
