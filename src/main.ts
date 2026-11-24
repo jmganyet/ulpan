@@ -1,10 +1,8 @@
-import { render } from 'preact'
-import '@phosphor-icons/web/duotone'
+import { mount } from 'svelte'
 import './estil/base.css'
-import './estil/components.css'
-import { App } from './app'
+import App from './App.svelte'
 
-render(<App />, document.getElementById('app')!)
+mount(App, { target: document.getElementById('app')! })
 
 // Quan una versió nova de l'app pren el control (després d'una actualització, no a la primera
 // instal·lació), es recarrega la pàgina perquè no quedi la versió antiga en pantalla.

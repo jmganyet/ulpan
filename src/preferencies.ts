@@ -1,5 +1,3 @@
-import { useEffect, useState } from 'preact/hooks'
-
 /** Lletra de l'hebreu: quadrada, cursiva o totes dues (la quadrada i, a sota, la cursiva). */
 export type Lletra = 'quadrada' | 'cursiva' | 'dues'
 export type Preferencies = {
@@ -54,24 +52,4 @@ export function desaPreferencies(p: Preferencies): void {
     // no es poden desar: només valen en aquesta sessió
   }
   oients.forEach((f) => f())
-}
-
-export function usePreferencies() {
-  const [p, setP] = useState(actual)
-  useEffect(() => {
-    const f = () => setP(actual)
-    oients.add(f)
-    f()
-    return () => { oients.delete(f) }
-  }, [])
-  return {
-    ...p,
-    setVocals: (vocals: boolean) => desaPreferencies({ ...actual, vocals }),
-    setLletra: (lletra: Lletra) => desaPreferencies({ ...actual, lletra }),
-    setSons: (sons: boolean) => desaPreferencies({ ...actual, sons }),
-    setTranslit: (translit: boolean) => desaPreferencies({ ...actual, translit }),
-    setDialegLent: (dialegLent: boolean) => desaPreferencies({ ...actual, dialegLent }),
-    setTraduccio: (traduccio: boolean) => desaPreferencies({ ...actual, traduccio }),
-    setRepetir: (repetir: boolean) => desaPreferencies({ ...actual, repetir }),
-  }
 }

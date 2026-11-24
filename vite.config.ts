@@ -1,7 +1,7 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
-import preact from '@preact/preset-vite'
 import { svelte } from '@sveltejs/vite-plugin-svelte'
+import { svelteTesting } from '@testing-library/svelte/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
@@ -9,8 +9,9 @@ export default defineConfig({
   // Que funcioni també en mòbils amb un navegador de fa uns anys (iPhone amb iOS 14).
   build: { target: ['es2019', 'safari14', 'chrome87'] },
   plugins: [
-    preact(),
     svelte(),
+    // Proves: Svelte en mode navegador i neteja automàtica del DOM entre proves
+    process.env.VITEST ? svelteTesting() : null,
     VitePWA({
       registerType: 'autoUpdate',
       // L'àudio (milers de fitxers petits) no es precarrega: es desa a mesura que es fa servir.

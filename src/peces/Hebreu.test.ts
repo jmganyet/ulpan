@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { render, screen, cleanup } from '@testing-library/preact'
-import { Hebreu } from './Hebreu'
+import { render, screen, cleanup } from '@testing-library/svelte'
+import Hebreu from './Hebreu.svelte'
 import { desaPreferencies } from '../preferencies'
 
 beforeEach(() => {
@@ -9,42 +9,42 @@ beforeEach(() => {
 })
 
 describe('Hebreu', () => {
-  it('sense vocals mostra u, amb dir=rtl i lang=he', () => {
-    render(<Hebreu valor={{ u: 'שלום', n: 'שָׁלוֹם' }} />)
+  it('sense vocals mostra u, amb dir=rtl i lang=he', async () => {
+    render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם' } })
     const e = screen.getByText('שלום')
     expect(e.getAttribute('dir')).toBe('rtl')
     expect(e.getAttribute('lang')).toBe('he')
   })
-  it('amb vocals mostra n, o u si no n\'hi ha', () => {
+  it('amb vocals mostra n, o u si no n\'hi ha', async () => {
     desaPreferencies({ vocals: true, lletra: 'quadrada', sons: true, translit: true, dialegLent: false, traduccio: false, repetir: false })
-    const { unmount } = render(<Hebreu valor={{ u: 'שלום', n: 'שָׁלוֹם' }} />)
+    const { unmount } = render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם' } })
     expect(screen.getByText('שָׁלוֹם')).toBeTruthy()
     unmount()
-    render(<Hebreu valor={{ u: 'אני' }} />)
+    render(Hebreu, { valor: { u: 'אני' } })
     expect(screen.getByText('אני')).toBeTruthy()
   })
-  it('amb extraVocals i vocals visibles porta la marca extra', () => {
+  it('amb extraVocals i vocals visibles porta la marca extra', async () => {
     desaPreferencies({ vocals: true, lletra: 'quadrada', sons: true, translit: true, dialegLent: false, traduccio: false, repetir: false })
-    render(<Hebreu valor={{ u: 'שלום', n: 'שָׁלוֹם', extraVocals: true }} />)
+    render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם', extraVocals: true } })
     expect(screen.getByText('extra')).toBeTruthy()
   })
-  it('sense vocals visibles no hi ha marca extra', () => {
-    render(<Hebreu valor={{ u: 'שלום', n: 'שָׁלוֹם', extraVocals: true }} />)
+  it('sense vocals visibles no hi ha marca extra', async () => {
+    render(Hebreu, { valor: { u: 'שלום', n: 'שָׁלוֹם', extraVocals: true } })
     expect(screen.queryByText('extra')).toBeNull()
   })
-  it('la preferència de lletra tria la classe', () => {
+  it('la preferència de lletra tria la classe', async () => {
     desaPreferencies({ vocals: false, lletra: 'cursiva', sons: true, translit: true, dialegLent: false, traduccio: false, repetir: false })
-    render(<Hebreu valor={{ u: 'שלום' }} />)
+    render(Hebreu, { valor: { u: 'שלום' } })
     expect(screen.getByText('שלום').className).toContain('cursiva')
   })
-  it('subratlla els mots indicats, amb vocals i sense', () => {
+  it('subratlla els mots indicats, amb vocals i sense', async () => {
     const valor = { u: '3. מאין אתה? אני מרוסיה.', n: '3. מֵאַיִן אַתָּה? אֲנִי מֵרוּסְיָה.' }
-    const { container, unmount } = render(<Hebreu valor={valor} subratllat={['אתה']} />)
+    const { container, unmount } = render(Hebreu, { valor, subratllat: ['אתה'] })
     expect([...container.querySelectorAll('u')].map((e) => e.textContent)).toEqual(['אתה'])
     expect(container.textContent).toBe('3. מאין אתה? אני מרוסיה.')
     unmount()
     desaPreferencies({ vocals: true, lletra: 'quadrada', sons: true, translit: true, dialegLent: false, traduccio: false, repetir: false })
-    const r = render(<Hebreu valor={valor} subratllat={['אתה']} />)
+    const r = render(Hebreu, { valor, subratllat: ['אתה'] })
     expect([...r.container.querySelectorAll('u')].map((e) => e.textContent)).toEqual(['אַתָּה'])
   })
 })

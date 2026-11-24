@@ -1,5 +1,3 @@
-import { useEffect, useState } from 'preact/hooks'
-
 export type Ruta =
   | { pantalla: 'inici' }
   | { pantalla: 'unitat'; id: string }
@@ -27,16 +25,6 @@ export function parseRuta(hash: string): Ruta {
     if (t[2] === 'text' && t[3] && t.length === 4) return { pantalla: 'text', id, pag: t[3] }
   }
   return { pantalla: 'desconeguda' }
-}
-
-export function useRuta(): Ruta {
-  const [hash, setHash] = useState(() => window.location.hash)
-  useEffect(() => {
-    const al = () => { setHash(window.location.hash) }
-    window.addEventListener('hashchange', al)
-    return () => window.removeEventListener('hashchange', al)
-  }, [])
-  return parseRuta(hash)
 }
 
 /** Camí d'una subpantalla d'unitat (p. ex. «text/pag-28»), o null si no n'és cap. */

@@ -1,6 +1,6 @@
 import { describe, it, expect, afterEach } from 'vitest'
-import { render, screen, cleanup } from '@testing-library/preact'
-import { Unitat } from './Unitat'
+import { render, screen, cleanup } from '@testing-library/svelte'
+import Unitat from './Unitat.svelte'
 import type { Unitat as U, Text } from '../contingut/tipus'
 
 const t = (id: string, pagina: string, u: string, ca: string, perComprovar = false): Text => ({
@@ -14,8 +14,8 @@ const unitat: U = {
 afterEach(cleanup)
 
 describe('Unitat', () => {
-  it('llista un text per pàgina amb el títol, no «Pàgina N»', () => {
-    const { container } = render(<Unitat unitat={unitat} />)
+  it('llista un text per pàgina amb el títol, no «Pàgina N»', async () => {
+    const { container } = render(Unitat, { unitat })
     const e = container.querySelectorAll('a.text-enllac')
     expect(e.length).toBe(2)
     expect(e[0].getAttribute('href')).toBe('#/u/u05/text/pag-28')
