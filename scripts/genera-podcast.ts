@@ -25,7 +25,7 @@ const cache = join(arrel, '.cache/podcast')
 const dirCa = join(cache, 'ca'), dirHe = join(cache, 'he'), dirWav = join(cache, 'wav')
 for (const d of [dirSortida, dirCa, dirHe, dirWav]) mkdirSync(d, { recursive: true })
 /** Ritme de la narració catalana: una mica més pausat que el normal. */
-const RITME_CA = '-6%'
+const RITME_CA = '+8%' // la narració, una mica més viva (l'autor la trobava lenta)
 
 const u = JSON.parse(readFileSync(join(arrel, 'public/contingut', `${id}.json`), 'utf8')) as Unitat
 const { pla, descartats } = plaEpisodi(u)

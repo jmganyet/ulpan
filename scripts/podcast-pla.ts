@@ -178,8 +178,8 @@ export function plaEpisodi(u: Unitat): { pla: PlaEpisodi; descartats: Descartat[
   }
   const intro: SegmentPla = {
     he: '', ca: `Bereixit · Unitat ${u.num} · ${u.titol}`,
-    clips: [silenci(0.6), ca(`Bereixit. Unitat ${u.num}: ${u.titol}.`), silenci(0.6),
-      ca('Avui escoltarem els diàlegs de la unitat, repetirem les paraules noves, respondrem unes quantes preguntes i acabarem amb un repàs. Posa\'t còmode i comencem.'), silenci(1.2)],
+    // Curta: el nom de la lliçó i què hi ha, i a dins de seguida (l'autor, 2026-11-24).
+    clips: [silenci(0.3), ca(`Bereixit. Unitat ${u.num}: ${u.titol}. Diàlegs, paraules, preguntes i repàs.`), silenci(0.6)],
   }
   const cap = (titol: string, desc: string, entrada: string, segs: SegmentPla[]): CapitolPla => ({
     titol, desc, segments: [{ he: '', ca: titol, clips: [ca(entrada), silenci(1)] }, ...segs],
