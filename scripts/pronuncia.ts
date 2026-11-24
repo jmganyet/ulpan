@@ -18,7 +18,16 @@ export function pronunciaParaula(text: string): string {
   return text.split(/(,\s*)/).map((tros) => PRONOMS[tros.trim()] ?? tros).join('')
 }
 
-/** Text que diu la veu per a una línia de diàleg, text o exemple: sense niqqud. */
+/** Formes separades per comes (p. ex. «מוֹרֶה, מוֹרָה») on n'hi ha dues que sense vocals s'escriuen igual:
+ *  sense niqqud la veu les llegiria igual («moré, moré» per «moré, morà»). */
+export function formesHomografes(text: string): boolean {
+  const formes = text.split(/,\s*/).map((f) => f.trim()).filter(Boolean)
+  if (formes.length < 2) return false
+  return new Set(formes.map(treuVocals)).size < new Set(formes).size
+}
+
+/** Text que diu la veu per a una línia de diàleg, text o exemple: sense niqqud, llevat d'una llista de formes
+ *  homògrafes (masculí i femení d'un exemple de gramàtica), que es diu amb niqqud com una paraula del vocabulari. */
 export function pronunciaFrase(text: string): string {
-  return treuVocals(text)
+  return formesHomografes(text) ? pronunciaParaula(text) : treuVocals(text)
 }
