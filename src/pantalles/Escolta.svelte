@@ -1,16 +1,17 @@
 <script lang="ts">
   import { untrack } from 'svelte'
-  import { carregaUnitat, type EntradaIndex } from '../contingut/index'
+  import { BASE, carregaUnitat, type EntradaIndex } from '../contingut/index'
   import type { Unitat } from '../contingut/tipus'
   import type { Progres } from '../progres/srs'
   import { episodiDeUnitat, mmss } from '../escolta/episodi'
   import { escolta as r, type Pausa } from '../escolta/reproductor.svelte'
+  import { carregaPodcast, episodiDePodcast, type Podcast } from '../escolta/podcast'
   import GranCap from '../peces/GranCap.svelte'
   import Icona from '../peces/Icona.svelte'
   import Segments from '../peces/Segments.svelte'
 
-  type Props = { index: EntradaIndex[]; progres: Progres; carrega?: (id: string) => Promise<Unitat> }
-  let { index, progres, carrega = carregaUnitat }: Props = $props()
+  type Props = { index: EntradaIndex[]; progres: Progres; carrega?: (id: string) => Promise<Unitat>; podcast?: (id: string) => Promise<Podcast | null> }
+  let { index, progres, carrega = carregaUnitat, podcast = (id: string) => carregaPodcast(BASE, id) }: Props = $props()
 
   // L'episodi: el que ja sona o, si no n'hi ha cap, el de la unitat on ho vas deixar.
   // svelte-ignore state_referenced_locally
@@ -20,8 +21,14 @@
   $effect(() => {
     const id = triat
     let viu = true
-    untrack(() => carrega(id)).then(
-      (u) => { if (viu) { r.carrega(episodiDeUnitat(u)); error = '' } },
+    // Si la unitat té pòdcast generat, sona el fitxer; si no, les línies encadenades.
+    untrack(() => Promise.all([carrega(id), podcast(id)])).then(
+      ([u, pod]) => {
+        if (!viu) return
+        const ep = episodiDeUnitat(u)
+        r.carrega(pod ? episodiDePodcast(u, pod, ep.portada) : ep)
+        error = ''
+      },
       (e: Error) => { if (viu) error = e.message },
     )
     return () => { viu = false }
@@ -80,7 +87,7 @@
     <span class="he" lang="he" dir="rtl">{ep.portada}</span>
     <strong>{ep.titol}</strong>
   </div>
-  <div class="ep-t"><b>Episodi {ep.num} · {ep.titol}</b><span>Diàlegs, vocabulari i repàs · {Math.round(p.durada / 60)} min</span></div>
+  <div class="ep-t"><b>Episodi {ep.num} · {ep.titol}</b><span>{r.esPodcast ? 'Diàlegs, vocabulari, preguntes i repàs' : 'Diàlegs, vocabulari i repàs'} · {Math.round(p.durada / 60)} min</span></div>
   <div class="linia" class:amagat={!r.text} aria-live="polite">
     {#key r.i}
       <span class="he" class:tapat={r.amagaHe} lang="he" dir="rtl">{r.linia?.he}</span>
@@ -120,7 +127,7 @@
       </button>
     {/each}
   </div>
-  <p class="nota-airpods">Amb els AirPods: un toc, pausa; dos tocs, frase següent. També des de la pantalla bloquejada.</p>
+  <p class="nota-airpods">Amb els AirPods: un toc, pausa; dos tocs, {r.esPodcast ? 'capítol' : 'frase'} següent. També des de la pantalla bloquejada.</p>
 {/if}
 
 <style>

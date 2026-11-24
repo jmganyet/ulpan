@@ -18,10 +18,11 @@ export default defineConfig({
       includeAssets: ['contingut/*.json', 'fonts/*', 'imatges/*', 'icona.svg', 'apple-touch-icon.png'],
       workbox: {
         globPatterns: ['**/*.{js,css,html}', 'contingut/*.json', 'fonts/*', 'imatges/*'],
-        globIgnores: ['audio/**'],
+        globIgnores: ['audio/**', 'podcasts/**'],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.endsWith('.m4a'),
+            // El pòdcast (un fitxer gran que l'<audio> demana a trossos, amb Range) va directe a la xarxa.
+            urlPattern: ({ url }) => url.pathname.endsWith('.m4a') && !url.pathname.includes('/podcasts/'),
             handler: 'CacheFirst',
             options: {
               cacheName: 'ulpan-audio',
