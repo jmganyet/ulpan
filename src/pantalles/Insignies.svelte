@@ -11,6 +11,7 @@
   import { estatInsignies, type Context, type EstatInsignia } from '../progres/insignies'
   import Capcalera from '../peces/Capcalera.svelte'
   import Medalla from '../peces/Medalla.svelte'
+  import Celebracio from '../peces/Celebracio.svelte'
 
   let { progres, context, ara = Date.now() }: { progres: Progres; context: Context; ara?: number } = $props()
   const totes = $derived(estatInsignies(progres, ara, context))
@@ -22,8 +23,12 @@
   let obert = $state<EstatInsignia | null>(null)
   let origen: HTMLElement | null = null
   let dacord: HTMLButtonElement | undefined = $state()
+  // Una insígnia guanyada es mostra en gran amb la mateixa animació de quan la vas guanyar.
+  let celebrada = $state<EstatInsignia | null>(null)
+  const tancaCelebracio = () => { celebrada = null; origen?.focus() }
   async function obre(e: EstatInsignia, ev: MouseEvent) {
     origen = ev.currentTarget as HTMLElement
+    if (e.guanyada) { celebrada = e; return }
     obert = e
     await tick()
     dacord?.focus()
@@ -33,6 +38,12 @@
     if (tancant) return
     tancaAmbSortida((b) => { tancant = b }, () => { obert = null; origen?.focus() })
   }
+  $effect(() => {
+    if (!celebrada) return
+    const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') tancaCelebracio() }
+    document.addEventListener('keydown', tecla)
+    return () => document.removeEventListener('keydown', tecla)
+  })
   $effect(() => {
     if (!obert) return
     const tecla = (e: KeyboardEvent) => { if (e.key === 'Escape') tanca() }
@@ -65,6 +76,8 @@
     {/each}
   </div>
 {/if}
+
+{#if celebrada}<Celebracio insignia={celebrada.insignia} etiqueta="Guanyada el {dataCurta(celebrada.guanyada!)}" alAcabar={tancaCelebracio} />{/if}
 
 {#if obert}
   <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions (el vel és per al ratolí: Escape i «D'acord» tanquen) -->

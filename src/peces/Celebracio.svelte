@@ -4,7 +4,8 @@
   import Medalla from './Medalla.svelte'
 
   /** Celebració d'una insígnia nova: raigs que giren, confeti i la medalla que entra amb molla. */
-  let { insignia, alAcabar }: { insignia: Insignia; alAcabar: () => void } = $props()
+  /** `etiqueta`: «Insígnia nova» quan la guanyes; «Guanyada el …» quan la tornes a mirar des de les insígnies. */
+  let { insignia, alAcabar, etiqueta = 'Insígnia nova' }: { insignia: Insignia; alAcabar: () => void; etiqueta?: string } = $props()
 
   const COLORS = ['var(--accent)', 'var(--be)', 'var(--taronja)', 'var(--rosa)', 'var(--cel)', 'var(--lila)']
   const confeti = Array.from({ length: 18 }, (_, k) => {
@@ -26,7 +27,7 @@
       <span class="conf" aria-hidden="true" style:--x="{k.x}px" style:--y="{k.y}px" style:--r="{k.r}deg" style:background={k.col} style:animation-delay="{k.d}ms"></span>
     {/each}
     <Medalla {insignia} mida="celebra" />
-    <span class="nova">Insígnia nova</span>
+    <span class="nova">{etiqueta}</span>
     <h1 id="cel-titol">{insignia.nom}</h1>
     <p>{insignia.desc}</p>
   {/key}
