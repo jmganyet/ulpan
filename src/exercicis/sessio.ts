@@ -3,6 +3,7 @@ import type { Exercici, Paraula, Unitat } from '../contingut/tipus'
 import { pendents, type Progres } from '../progres/srs'
 import { textParaula } from '../contingut/formes'
 import { treuVocals } from '../hebreu'
+import { ilustrada } from '../contingut/imatge'
 
 export type TipusParaula = 'paraula-nova' | 'tria-imatge' | 'imatge-paraula' | 'so-paraula' | 'traduccio'
 export type TipusPregunta = Exclude<TipusParaula, 'paraula-nova'>
@@ -27,11 +28,13 @@ export function barreja<T>(xs: T[], rng: Rng = Math.random): T[] {
 
 const unitatDe = (id: string) => id.split('-')[0]
 
-export const teIcona = (p: Paraula) => !!p.icona && !p.funcio
+/** Té il·lustració (Fluent, composta o color): només aquestes van a les preguntes d'imatge,
+ *  també les de funció (els pronoms); la resta es pregunta amb opcions de text. */
+export const teIcona = (p: Paraula) => ilustrada(p.icona)
 
 const lletres = (p: Paraula) => treuVocals(textParaula(p))
 
-/** Filtre de distractors per a les preguntes d'imatge: amb icona i no la mateixa que la correcta
+/** Filtre de distractors per a les preguntes d'imatge: il·lustrats i no amb la mateixa imatge que la correcta
  *  (les formes d'una entrada, תַּיָּר i תַּיֶּרֶת, comparteixen icona). */
 export const ambIconaDistinta = (c: Paraula) => (p: Paraula) => teIcona(p) && p.icona !== c.icona
 
@@ -52,7 +55,7 @@ export function opcionsDistractores(
   return [...mateixa, ...altres].slice(0, n)
 }
 
-/** Tipus de pregunta possibles per a una paraula (R14: sense icona, mai d'imatge). */
+/** Tipus de pregunta possibles per a una paraula (R14: sense il·lustració, mai d'imatge; si no, traducció o so). */
 export function tipusPossibles(p: Paraula, totes: Paraula[]): TipusParaula[] {
   const t: TipusParaula[] = []
   const prou = (cal: (x: Paraula) => boolean) => opcionsDistractores(p, totes, 3, () => 0, cal).length === 3

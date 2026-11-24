@@ -7,6 +7,7 @@
   import Capcalera from '../peces/Capcalera.svelte'
   import Marques from '../peces/Marques.svelte'
   import OpcionsLectura from '../peces/OpcionsLectura.svelte'
+  import Plafo from '../peces/Plafo.svelte'
   import Segments from '../peces/Segments.svelte'
 
   let { unitat: u, alVeure, ara = Date.now() }: { unitat: Unitat; alVeure?: (ids: string[]) => void; ara?: number } = $props()
@@ -53,6 +54,8 @@
 <ul class="grup">
   {#each u.vocabulari as p (p.id)}
     <li class="par fila">
+      <!-- La il·lustració delata el català; la primera lletra, l'hebreu: es tapa amb el que delata. -->
+      <span class="tapa" class:tapat={p.icona ? tapatCa(p) : tapatHe(p)}><Plafo icona={p.icona} hebreu={p.hebreu} /></span>
       <button type="button" class="par-t" disabled={mode === 'tots'} onclick={() => { destapades = { ...destapades, [p.id]: !destapades[p.id] } }}
         aria-label={mode === 'tots' || destapades[p.id] ? `${p.translit}: ${p.ca}` : 'Destapa la paraula'}>
         <span class="par-he tapa {lletra}" class:tapat={tapatHe(p)} lang="he" dir="rtl">{textParaula(p)}</span>
@@ -70,13 +73,14 @@
   .dest .cursiva { font-size: var(--h-m); color: var(--gris); }
   .tr { font-size: var(--t-xs); font-style: italic; color: var(--gris); }
   .ca { font-size: var(--t-s); }
-  .par { display: flex; align-items: center; gap: 10px; padding: 0 12px 0 16px; min-height: 66px; position: relative; }
-  .par + .par::before { content: ''; position: absolute; top: 0; left: 16px; right: 0; height: .5px; background: var(--filet); }
+  .par { display: flex; align-items: center; gap: 12px; padding: 0 12px 0 12px; min-height: 66px; position: relative; }
+  .par + .par::before { content: ''; position: absolute; top: 0; left: 72px; right: 0; height: .5px; background: var(--filet); }
   .par-t { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 10px; text-align: left; min-height: 66px; border: 0; background: none; padding: 0; color: inherit; cursor: pointer; }
   .par-t:disabled { cursor: default; color: inherit; }
   .par-he { grid-row: 1 / 3; grid-column: 2; font-size: var(--h-m); }
   .par-ca { grid-column: 1; grid-row: 1; font-size: var(--t-m); }
   .par-tr { grid-column: 1; grid-row: 2; }
+  .par > .tapa { display: flex; flex: none; }
   .tapa { transition: filter .35s ease, opacity .35s ease; }
   .tapat { filter: blur(7px); opacity: .55; }
   .par :global(.so) { width: 40px; min-width: 40px; height: 40px; font-size: var(--h-s); }

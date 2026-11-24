@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { ambIconaDistinta, opcionsDistractores, sessioDificils, sessioRepas, sessioUnitat } from './sessio'
+import { ambIconaDistinta, opcionsDistractores, teIcona, tipusPossibles, sessioDificils, sessioRepas, sessioUnitat } from './sessio'
 import type { Paraula } from '../contingut/tipus'
 import { dues, llavor, par, forat } from './fixtures'
 import { progresBuit, respon } from '../progres/srs'
@@ -31,14 +31,15 @@ describe('opcionsDistractores', () => {
   it('mai una forma que sense vocals s\'escriu igual, ni la mateixa icona a les preguntes d\'imatge', () => {
     const w = (id: string, hebreu: string, ca: string, icona?: string): Paraula =>
       ({ id, hebreu, translit: '', ca, pagina: 'pag-18', funcio: false, extra: false, perComprovar: false, ...(icona ? { icona } : {}) })
-    const ose = w('u03-19', 'עוֹשֶׂה', 'fer, m.', 'hand')
-    const llista = [ose, w('u03-x0', 'עוֹשָׂה', 'fer, f.', 'hand'), w('u03-x1', 'עוֹשִׂים', 'fer, m. pl.', 'hand'),
-      w('u03-1', 'סֵפֶר', 'llibre', 'book'), w('u03-2', 'יֶלֶד', 'nen', 'kid'), w('u03-3', 'בַּיִת', 'casa', 'home')]
+    const ose = w('u03-19', 'עוֹשֶׂה', 'fer, m.', 'fluent:hand')
+    const llista = [ose, w('u03-x0', 'עוֹשָׂה', 'fer, f.', 'fluent:hand'), w('u03-x1', 'עוֹשִׂים', 'fer, m. pl.', 'fluent:hand'),
+      w('u03-1', 'סֵפֶר', 'llibre', 'fluent:books'), w('u03-2', 'יֶלֶד', 'nen', 'fluent:boy'), w('u03-3', 'בַּיִת', 'casa', 'color:#ffffff')]
     for (let s = 1; s < 20; s++) {
       const o = opcionsDistractores(ose, llista, 3, llavor(s))
       expect(o.some((p) => p.id === 'u03-x0')).toBe(false)
       const im = opcionsDistractores(ose, llista, 3, llavor(s), ambIconaDistinta(ose))
-      expect(im.some((p) => p.icona === 'hand')).toBe(false)
+      expect(im.some((p) => p.icona === 'fluent:hand')).toBe(false)
+      expect(im.length).toBe(3)
     }
   })
 })
@@ -61,17 +62,43 @@ describe('sessioUnitat', () => {
     const s = sessioUnitat(u, p, llavor())
     expect(s.filter((x) => x.tipus === 'paraula-nova').map((x) => x.ref)).not.toContain('u01-0')
   })
-  it('regla R14: sense icona no hi ha passos d\'imatge; funció mai d\'imatge', () => {
+  it('regla R14: sense il·lustració no hi ha passos d\'imatge', () => {
     const u = dues()[0]
     for (let k = 1; k < 20; k++) {
       const s = sessioUnitat(u, progresBuit(), llavor(k))
       for (const p of s.filter((x) => x.tipus === 'tria-imatge' || x.tipus === 'imatge-paraula')) {
         const w = u.vocabulari.find((v) => v.id === p.ref)!
-        expect(w.icona && !w.funcio).toBeTruthy()
+        expect(teIcona(w)).toBe(true)
       }
       const sense = s.filter((x) => x.ref === 'u01-7' && x.tipus !== 'paraula-nova')
       expect(sense.every((x) => x.tipus === 'traduccio')).toBe(true) // sense àudio ni icona
     }
+  })
+})
+
+describe('tipusPossibles', () => {
+  const w = (id: string, ca: string, icona?: string, funcio = false): Paraula =>
+    par(id, ca, { funcio, icona, hebreu: `ה${ca}` })
+  it('només les il·lustrades tenen preguntes d\'imatge; una icona de traç no compta', () => {
+    const totes = [w('u01-0', 'casa', 'fluent:house'), w('u01-1', 'llibre', 'fluent:books'), w('u01-2', 'negre', 'color:#000000'),
+      w('u01-3', 'nen', 'fluent:boy'), w('u01-4', 'vell', 'house'), w('u01-5', 'sense')]
+    expect(tipusPossibles(totes[0], totes)).toContain('tria-imatge')
+    expect(tipusPossibles(totes[2], totes)).toContain('imatge-paraula')
+    for (const p of [totes[4], totes[5]]) {
+      const t = tipusPossibles(p, totes)
+      expect(t).not.toContain('tria-imatge')
+      expect(t).not.toContain('imatge-paraula')
+      expect(t).toContain('traduccio')
+    }
+  })
+  it('els pronoms (de funció) amb rajola composta sí, amb distractors pronoms', () => {
+    const totes = [w('u01-1', 'jo', 'fluent:person-raising-hand', true), w('u01-3', 'tu', 'fluent:index-pointing-at-the-viewer+man', true),
+      w('u01-11', 'ell', 'fluent:backhand-index-pointing-right+man', true), w('u01-12', 'ella', 'fluent:backhand-index-pointing-right+woman', true),
+      w('u01-40', 'de', undefined, true), w('u01-0', 'casa', 'fluent:house')]
+    expect(tipusPossibles(totes[0], totes)).toContain('tria-imatge')
+    const o = opcionsDistractores(totes[0], totes, 3, llavor(1), ambIconaDistinta(totes[0]))
+    expect(o.every((p) => p.funcio && teIcona(p))).toBe(true)
+    expect(tipusPossibles(totes[4], totes)).not.toContain('tria-imatge')
   })
 })
 

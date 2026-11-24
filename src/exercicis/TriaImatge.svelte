@@ -2,6 +2,7 @@
   import type { Paraula } from '../contingut/tipus'
   import BotoSo from '../peces/BotoSo.svelte'
   import Icona from '../peces/Icona.svelte'
+  import Plafo from '../peces/Plafo.svelte'
   import ParaulaHeb from '../peces/ParaulaHeb.svelte'
   import { RETARD_ENCERT } from '../peces/sonsResposta'
   import { pref } from '../preferencies.svelte'
@@ -11,7 +12,7 @@
 
   type Props = { paraula: Paraula; totes: Paraula[]; color: string; tipus: TipusPregunta; onRespon: (encert: boolean) => void; rng?: Rng }
   /** Pregunta sobre una paraula: tria la imatge, tria la paraula (per imatge o per so) o tria la traducció. */
-  let { paraula: p, totes, color, tipus, onRespon, rng }: Props = $props()
+  let { paraula: p, totes, tipus, onRespon, rng }: Props = $props()
 
   const filtre = (c: Paraula) =>
     tipus === 'so-paraula' ? (x: Paraula) => !!x.audio
@@ -33,7 +34,7 @@
     <p class="enunciat"><ParaulaHeb paraula={p} /> <BotoSo audio={p.audio} etiqueta={p.hebreu} /></p>
   {:else if tipus === 'imatge-paraula'}
     <p class="petit">Quina paraula és?</p>
-    <div class="plafo gran-plafo" style:background={color}><Icona nom={p.icona!} /></div>
+    <div class="gran"><Plafo icona={p.icona} hebreu={p.hebreu} mida={120} /></div>
   {:else if tipus === 'so-paraula'}
     <p class="petit">Escolta i tria la paraula</p>
     <p class="enunciat"><BotoSo audio={p.audio} etiqueta={p.ca} autoplay /></p>
@@ -44,7 +45,7 @@
   <Opcions {opcions} {correcta} imatges={tipus === 'tria-imatge'} onRespon={(e) => { triada = e; onRespon(e) }}
     etiqueta={tipus === 'tria-imatge' ? (o) => o.ca : undefined}>
     {#snippet opcio(o)}
-      {#if tipus === 'tria-imatge'}<span class="plafo" style:background={color}><Icona nom={o.icona!} /></span>
+      {#if tipus === 'tria-imatge'}<Icona nom={o.icona!} mida="88px" /><span class="lab" class:vist={triada !== null}>{o.ca}</span>
       {:else if tipus === 'traduccio'}{o.ca}
       {:else}<ParaulaHeb paraula={o} ambTranslit={false} />{/if}
     {/snippet}
@@ -58,6 +59,8 @@
 </div>
 
 <style>
-  .plafo { display: flex; align-items: center; justify-content: center; color: var(--sobre-color); height: 60px; border-radius: 12px; font-size: 36px; }
-  .gran-plafo { height: 92px; border-radius: 18px; font-size: 52px; }
+  .gran { display: flex; justify-content: center; }
+  /* El nom ocupa el seu lloc des del principi (no mou la imatge) i es veu en respondre. */
+  .lab { font-size: var(--t-s); font-weight: 500; line-height: 1.2; visibility: hidden; }
+  .lab.vist { visibility: visible; }
 </style>

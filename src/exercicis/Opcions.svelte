@@ -22,7 +22,7 @@
   const llargues = $derived(!imatges && opcions.some((o) => String(o).length > 22))
 </script>
 
-<div class="opcions" class:una={llargues}>
+<div class="opcions" class:una={llargues} class:imatges>
   {#each opcions as o, i (i)}
     <button type="button" class="opcio pr {estat(i)}" style:--j={i} disabled={triada !== null && estat(i) !== 'bona' && estat(i) !== 'dolenta'}
       aria-label={etiqueta?.(o)} onclick={() => tria(i)}>
@@ -39,6 +39,8 @@
   .opcions.una { grid-template-columns: 1fr; }
   .opcio { position: relative; min-height: 66px; border: 0; border-radius: 14px; background: var(--blanc); box-shadow: 0 0 0 .5px var(--filet); padding: 8px 12px; font-size: var(--t-m); font-weight: 500; font-family: inherit; color: var(--tinta); cursor: pointer; display: flex; align-items: center; justify-content: center; text-align: center; animation: entra .4s var(--suau) both; animation-delay: calc(var(--j) * 45ms); }
   @media (hover: hover) { .opcio:not(:disabled):not(.bona):not(.dolenta):hover { box-shadow: 0 0 0 2px var(--filet); } }
+  /* Opcions d'imatge: rajoles quadrades, la il·lustració al centre i el nom a sota, que surt en respondre. */
+  .imatges .opcio { aspect-ratio: 1; border-radius: 20px; flex-direction: column; gap: 6px; padding: 8px; }
   .opcio.bona { background: var(--be-fons); color: var(--be-text); box-shadow: 0 0 0 2px var(--be); animation: pop-bona .5s var(--molla); }
   .opcio.dolenta { background: var(--error-fons); color: var(--mal-text); box-shadow: 0 0 0 2px var(--mal); animation: sacseja .4s ease; }
   .opcio.apagada { opacity: .4; cursor: default; }
