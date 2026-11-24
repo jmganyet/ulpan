@@ -24,9 +24,11 @@
     <ul class="grup taula">
       {#each punt.exemples as l (l.id)}
         <li class="tf">
-          {#if !l.perComprovar}<BotoSo audio={l.audio} etiqueta={l.text.u} />{:else}<span></span>{/if}
-          <span class="ca">{l.ca ?? ''}<Marques extra={l.extra} perComprovar={l.perComprovar} /></span>
+          <span class="ca">{l.ca ?? ''}<Marques perComprovar={l.perComprovar} /></span>
+          {#if l.extra}<span class="marca-heb"><Marques extra /></span>{/if}
           <span class="heb"><Hebreu valor={l.text} subratllat={l.subratllat} /></span>
+          <!-- El so a la dreta, al costat de l'hebreu: a l'abast del polze -->
+          <span class="so-c">{#if !l.perComprovar}<BotoSo audio={l.audio} etiqueta={l.text.u} />{/if}</span>
         </li>
       {/each}
     </ul>
@@ -43,7 +45,13 @@
   .titol-gran { font-size: var(--t-xl); margin-top: 4px; }
   .explica { background: var(--blanc); border-radius: 14px; padding: 14px 16px; font-size: var(--t-m); line-height: 1.45; white-space: pre-line; margin: 0; }
   .explica :global([lang='he']) { font-size: var(--h-s); }
-  .tf { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 56px; padding: 6px 12px 6px 12px; position: relative; }
+  .tf { display: grid; grid-template-columns: minmax(0, 1fr) auto 44px; grid-template-areas: 'ca marca so' 'ca heb so'; align-items: center; gap: 2px 12px; min-height: 56px; padding: 8px 12px 8px 16px; position: relative; }
+  .ca { grid-area: ca; }
+  .marca-heb { grid-area: marca; justify-self: end; align-self: end; line-height: 1; }
+  .marca-heb :global(.marca) { margin: 0; }
+  .heb { grid-area: heb; }
+  .tf:not(:has(.marca-heb)) .heb { grid-row: 1 / 3; }
+  .so-c { grid-area: so; }
   .tf + .tf::before { content: ''; position: absolute; top: 0; left: 16px; right: 0; height: .5px; background: var(--filet); }
   .ca { font-size: var(--t-m); }
   .heb { justify-self: end; font-size: var(--h-m); text-align: right; }
