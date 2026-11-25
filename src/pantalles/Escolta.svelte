@@ -10,6 +10,9 @@
   import { avisos } from '../avisos.svelte'
   import GranCap from '../peces/GranCap.svelte'
   import Icona from '../peces/Icona.svelte'
+  import EnLletra from '../peces/EnLletra.svelte'
+  import { pref } from '../preferencies.svelte'
+  import { treuVocals } from '../hebreu'
   import Segments from '../peces/Segments.svelte'
 
   type Props = { index: EntradaIndex[]; progres: Progres; carrega?: (id: string) => Promise<Unitat>; podcast?: (id: string) => Promise<Podcast | null> }
@@ -143,7 +146,7 @@
   {/if}
   <div class="linia" class:amagat={!r.text} aria-live="polite">
     {#key r.i}
-      <span class="he" class:tapat={r.amagaHe} lang="he" dir="rtl">{r.linia?.he}</span>
+      <EnLletra lletra={pref.lletra} classe="he{r.amagaHe ? ' tapat' : ''}">{pref.vocals ? r.linia?.he : treuVocals(r.linia?.he ?? '')}</EnLletra>
       <span class="ca">{r.linia?.ca}</span>
     {/key}
   </div>
@@ -204,9 +207,9 @@
   .b-barra b { display: block; height: 100%; background: var(--accent); transition: width .2s linear; }
   .b-error { width: 100%; color: var(--mal-text); font-size: var(--t-xs); }
   .linia { background: var(--blanc); border-radius: 14px; padding: 14px 16px; min-height: 96px; display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; }
-  .linia .he { font-family: 'FrankRuehl', serif; font-size: var(--h-m); line-height: 1.35; animation: puja .4s var(--suau) both; transition: filter .35s ease, opacity .35s ease; }
+  .linia :global(.he) { font-size: var(--h-m); line-height: 1.35; animation: puja .4s var(--suau) both; transition: filter .35s ease, opacity .35s ease; }
   .linia .ca { color: var(--gris); animation: puja .4s var(--suau) .08s both; }
-  .linia.amagat .he, .linia.amagat .ca, .tapat { filter: blur(8px); opacity: .5; }
+  .linia.amagat :global(.he), .linia.amagat .ca, .linia :global(.tapat) { filter: blur(8px); opacity: .5; }
   .temps { display: flex; flex-direction: column; gap: 6px; }
   .pista { position: relative; height: 6px; border-radius: 6px; background: var(--gris-clar); cursor: pointer; margin: 10px 0; }
   .pista::before { content: ''; position: absolute; inset: -12px 0; }
