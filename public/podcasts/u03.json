@@ -1,0 +1,1170 @@
+{
+ "id": "u03",
+ "num": 3,
+ "titol": "On vius i què fas",
+ "fitxer": "u03.m4a",
+ "durada": 1338.737,
+ "capitols": [
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 0
+  },
+  {
+   "titol": "Pregunta i resposta",
+   "desc": "Respon en veu alta abans de la solució",
+   "inici": 764.701
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 1180.661
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 10.14,
+   "he": "",
+   "ca": "Bereixit · Unitat 3 · On vius i què fas",
+   "capitol": 0
+  },
+  {
+   "inici": 10.14,
+   "fi": 19.732,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 0
+  },
+  {
+   "inici": 19.732,
+   "fi": 30.282,
+   "he": "אֵיפֹה?",
+   "ca": "on?",
+   "capitol": 0
+  },
+  {
+   "inici": 30.282,
+   "fi": 40.831,
+   "he": "עַכְשָׁיו",
+   "ca": "ara",
+   "capitol": 0
+  },
+  {
+   "inici": 40.831,
+   "fi": 51.381,
+   "he": "בְּ־",
+   "ca": "a, en",
+   "capitol": 0
+  },
+  {
+   "inici": 51.381,
+   "fi": 62.938,
+   "he": "בַּ־",
+   "ca": "al, a la (amb l'article)",
+   "capitol": 0
+  },
+  {
+   "inici": 62.938,
+   "fi": 74.758,
+   "he": "מֶרְכַּז-קְלִיטָה",
+   "ca": "centre d'acollida d'immigrants",
+   "capitol": 0
+  },
+  {
+   "inici": 74.758,
+   "fi": 86.843,
+   "he": "אוּלְפָּן",
+   "ca": "ulpan, escola d'hebreu intensiu",
+   "capitol": 0
+  },
+  {
+   "inici": 86.843,
+   "fi": 97.393,
+   "he": "אוּלְפָּנִים",
+   "ca": "ulpans",
+   "capitol": 0
+  },
+  {
+   "inici": 97.393,
+   "fi": 109.67,
+   "he": "קִיבּוּץ",
+   "ca": "quibuts, colònia agrícola col·lectiva",
+   "capitol": 0
+  },
+  {
+   "inici": 109.67,
+   "fi": 120.22,
+   "he": "קִיבּוּצִים",
+   "ca": "quibutsos",
+   "capitol": 0
+  },
+  {
+   "inici": 120.22,
+   "fi": 132.353,
+   "he": "אֶרֶץ",
+   "ca": "país, terra (femení en hebreu)",
+   "capitol": 0
+  },
+  {
+   "inici": 132.353,
+   "fi": 143.599,
+   "he": "אֲרָצוֹת",
+   "ca": "països, terres",
+   "capitol": 0
+  },
+  {
+   "inici": 143.599,
+   "fi": 154.965,
+   "he": "בָּאָרֶץ",
+   "ca": "al país, a Israel",
+   "capitol": 0
+  },
+  {
+   "inici": 154.965,
+   "fi": 169.69,
+   "he": "גָּר",
+   "ca": "viure — present, masc. sing.; passat, ell",
+   "capitol": 0
+  },
+  {
+   "inici": 169.69,
+   "fi": 181.656,
+   "he": "לָגוּר",
+   "ca": "viure — infinitiu",
+   "capitol": 0
+  },
+  {
+   "inici": 181.656,
+   "fi": 192.205,
+   "he": "רְחוֹב",
+   "ca": "carrer",
+   "capitol": 0
+  },
+  {
+   "inici": 192.205,
+   "fi": 202.755,
+   "he": "רְחוֹבוֹת",
+   "ca": "carrers (masculí, amb el plural en ־וֹת)",
+   "capitol": 0
+  },
+  {
+   "inici": 202.755,
+   "fi": 217.097,
+   "he": "לוֹמֵד",
+   "ca": "estudiar, aprendre — present, masc. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 217.097,
+   "fi": 230.382,
+   "he": "לִלְמוֹד",
+   "ca": "estudiar, aprendre — infinitiu",
+   "capitol": 0
+  },
+  {
+   "inici": 230.382,
+   "fi": 240.932,
+   "he": "שָׁם",
+   "ca": "allà",
+   "capitol": 0
+  },
+  {
+   "inici": 240.932,
+   "fi": 252.369,
+   "he": "עִבְרִית",
+   "ca": "hebreu, la llengua",
+   "capitol": 0
+  },
+  {
+   "inici": 252.369,
+   "fi": 263.639,
+   "he": "עֲבוֹדָה",
+   "ca": "feina, treball",
+   "capitol": 0
+  },
+  {
+   "inici": 263.639,
+   "fi": 274.98,
+   "he": "עֲבוֹדוֹת",
+   "ca": "feines, treballs",
+   "capitol": 0
+  },
+  {
+   "inici": 274.98,
+   "fi": 286.984,
+   "he": "אוּלְפַּן-עֲבוֹדָה",
+   "ca": "ulpan de treball, d'un quibuts",
+   "capitol": 0
+  },
+  {
+   "inici": 286.984,
+   "fi": 300.03,
+   "he": "עוֹבֵד",
+   "ca": "treballar — present, masc. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 300.03,
+   "fi": 312.044,
+   "he": "לַעֲבוֹד",
+   "ca": "treballar — infinitiu",
+   "capitol": 0
+  },
+  {
+   "inici": 312.044,
+   "fi": 322.593,
+   "he": "עִם",
+   "ca": "amb",
+   "capitol": 0
+  },
+  {
+   "inici": 322.593,
+   "fi": 334.196,
+   "he": "סְטוּדֶנְטִית",
+   "ca": "estudiant universitària",
+   "capitol": 0
+  },
+  {
+   "inici": 334.196,
+   "fi": 346.078,
+   "he": "סְטוּדֶנְטִיּוֹת",
+   "ca": "estudiants universitàries",
+   "capitol": 0
+  },
+  {
+   "inici": 346.078,
+   "fi": 357.372,
+   "he": "מִסְפָּר",
+   "ca": "número, nombre",
+   "capitol": 0
+  },
+  {
+   "inici": 357.372,
+   "fi": 368.689,
+   "he": "מִסְפָּרִים",
+   "ca": "números, nombres",
+   "capitol": 0
+  },
+  {
+   "inici": 368.689,
+   "fi": 381.471,
+   "he": "עוֹשֶׂה",
+   "ca": "fer — present, masc. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 381.471,
+   "fi": 393.196,
+   "he": "לַעֲשׂוֹת",
+   "ca": "fer — infinitiu",
+   "capitol": 0
+  },
+  {
+   "inici": 393.196,
+   "fi": 403.746,
+   "he": "אֶפֶס",
+   "ca": "zero",
+   "capitol": 0
+  },
+  {
+   "inici": 403.746,
+   "fi": 414.416,
+   "he": "אַחַת",
+   "ca": "u, una",
+   "capitol": 0
+  },
+  {
+   "inici": 414.416,
+   "fi": 426.765,
+   "he": "שְׁתַּיִם",
+   "ca": "dos (forma femenina, la de comptar)",
+   "capitol": 0
+  },
+  {
+   "inici": 426.765,
+   "fi": 437.315,
+   "he": "שָׁלוֹשׁ",
+   "ca": "tres",
+   "capitol": 0
+  },
+  {
+   "inici": 437.315,
+   "fi": 447.864,
+   "he": "אַרְבַּע",
+   "ca": "quatre",
+   "capitol": 0
+  },
+  {
+   "inici": 447.864,
+   "fi": 458.414,
+   "he": "חָמֵשׁ",
+   "ca": "cinc",
+   "capitol": 0
+  },
+  {
+   "inici": 458.414,
+   "fi": 468.963,
+   "he": "שֵׁשׁ",
+   "ca": "sis",
+   "capitol": 0
+  },
+  {
+   "inici": 468.963,
+   "fi": 479.513,
+   "he": "שֶׁבַע",
+   "ca": "set",
+   "capitol": 0
+  },
+  {
+   "inici": 479.513,
+   "fi": 490.063,
+   "he": "שְׁמוֹנֶה",
+   "ca": "vuit",
+   "capitol": 0
+  },
+  {
+   "inici": 490.063,
+   "fi": 500.612,
+   "he": "תֵּשַׁע",
+   "ca": "nou",
+   "capitol": 0
+  },
+  {
+   "inici": 500.612,
+   "fi": 511.162,
+   "he": "עֶשֶׂר",
+   "ca": "deu",
+   "capitol": 0
+  },
+  {
+   "inici": 511.162,
+   "fi": 521.711,
+   "he": "עַד",
+   "ca": "fins a",
+   "capitol": 0
+  },
+  {
+   "inici": 521.711,
+   "fi": 532.261,
+   "he": "קְרָא!",
+   "ca": "llegeix!",
+   "capitol": 0
+  },
+  {
+   "inici": 532.261,
+   "fi": 542.89,
+   "he": "מְכַבֵּי-אֵשׁ",
+   "ca": "bombers",
+   "capitol": 0
+  },
+  {
+   "inici": 542.89,
+   "fi": 556.955,
+   "he": "מָגֵן דָּוִד אָדוֹם",
+   "ca": "Maguen David Adom, el servei d'ambulàncies",
+   "capitol": 0
+  },
+  {
+   "inici": 556.955,
+   "fi": 567.505,
+   "he": "מִשְׁטָרָה",
+   "ca": "policia",
+   "capitol": 0
+  },
+  {
+   "inici": 567.505,
+   "fi": 580.382,
+   "he": "גָּרָה",
+   "ca": "viure — present, fem. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 580.382,
+   "fi": 593.38,
+   "he": "גָּרִים",
+   "ca": "viure — present, masc. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 593.38,
+   "fi": 606.306,
+   "he": "גָּרוֹת",
+   "ca": "viure — present, fem. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 606.306,
+   "fi": 620.551,
+   "he": "לוֹמֶדֶת",
+   "ca": "estudiar, aprendre — present, fem. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 620.551,
+   "fi": 634.917,
+   "he": "לוֹמְדִים",
+   "ca": "estudiar, aprendre — present, masc. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 634.917,
+   "fi": 649.234,
+   "he": "לוֹמְדוֹת",
+   "ca": "estudiar, aprendre — present, fem. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 649.234,
+   "fi": 662.976,
+   "he": "לָמַד",
+   "ca": "estudiar, aprendre — passat, ell",
+   "capitol": 0
+  },
+  {
+   "inici": 662.976,
+   "fi": 675.926,
+   "he": "עוֹבֶדֶת",
+   "ca": "treballar — present, fem. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 675.926,
+   "fi": 688.995,
+   "he": "עוֹבְדִים",
+   "ca": "treballar — present, masc. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 688.995,
+   "fi": 701.993,
+   "he": "עוֹבְדוֹת",
+   "ca": "treballar — present, fem. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 701.993,
+   "fi": 714.414,
+   "he": "עָבַד",
+   "ca": "treballar — passat, ell",
+   "capitol": 0
+  },
+  {
+   "inici": 714.414,
+   "fi": 727.076,
+   "he": "עוֹשָׂה",
+   "ca": "fer — present, fem. sing.",
+   "capitol": 0
+  },
+  {
+   "inici": 727.076,
+   "fi": 739.857,
+   "he": "עוֹשִׂים",
+   "ca": "fer — present, masc. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 739.857,
+   "fi": 752.567,
+   "he": "עוֹשׂוֹת",
+   "ca": "fer — present, fem. pl.",
+   "capitol": 0
+  },
+  {
+   "inici": 752.567,
+   "fi": 764.701,
+   "he": "עָשָׂה",
+   "ca": "fer — passat, ell",
+   "capitol": 0
+  },
+  {
+   "inici": 764.701,
+   "fi": 774.701,
+   "he": "",
+   "ca": "Pregunta i resposta",
+   "capitol": 1
+  },
+  {
+   "inici": 774.701,
+   "fi": 783.473,
+   "he": "אֲנִי סְטִיב.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 783.473,
+   "fi": 791.913,
+   "he": "מִי אַתָּה? — אֲנִי סְטִיב.",
+   "ca": "Ets? — Sóc l'Steve.",
+   "capitol": 1
+  },
+  {
+   "inici": 791.913,
+   "fi": 800.757,
+   "he": "אֲנִי מֵאַנְגְלִיָּה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 800.757,
+   "fi": 809.557,
+   "he": "מֵאַיִן אַתָּה? — אֲנִי מֵאַנְגְלִיָּה.",
+   "ca": "Ets? — Sóc d'Anglaterra.",
+   "capitol": 1
+  },
+  {
+   "inici": 809.557,
+   "fi": 818.305,
+   "he": "בְּיִשְׂרָאֵל.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 818.305,
+   "fi": 827.201,
+   "he": "אֵיפֹה אַתָּה עַכְשָׁיו? — בְּיִשְׂרָאֵל.",
+   "ca": "Ets ara? — A Israel.",
+   "capitol": 1
+  },
+  {
+   "inici": 827.201,
+   "fi": 835.949,
+   "he": "בְּיִשְׂרָאֵל.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 835.949,
+   "fi": 844.557,
+   "he": "אֵיפֹה אֵילַת? — בְּיִשְׂרָאֵל.",
+   "ca": "És Eilat? — A Israel.",
+   "capitol": 1
+  },
+  {
+   "inici": 844.557,
+   "fi": 853.473,
+   "he": "בדרום-אפריקה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 853.473,
+   "fi": 863.401,
+   "he": "אֵיפֹה יוהנסבורג? — בדרום-אפריקה.",
+   "ca": "És Johannesburg? — A Sud-àfrica.",
+   "capitol": 1
+  },
+  {
+   "inici": 863.401,
+   "fi": 872.317,
+   "he": "מִדְּרוֹם-אַפְרִיקָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 872.317,
+   "fi": 881.429,
+   "he": "מֵאַיִן סָם? — מִדְּרוֹם-אַפְרִיקָה.",
+   "ca": "És el Sam? — De Sud-àfrica.",
+   "capitol": 1
+  },
+  {
+   "inici": 881.429,
+   "fi": 890.441,
+   "he": "רוֹבֶּרְטוֹ מִבְּרָזִיל.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 890.441,
+   "fi": 900.729,
+   "he": "מִי מִבְּרָזִיל? — רוֹבֶּרְטוֹ מִבְּרָזִיל.",
+   "ca": "És del Brasil? — En Roberto és del Brasil.",
+   "capitol": 1
+  },
+  {
+   "inici": 900.729,
+   "fi": 909.813,
+   "he": "עִמָּנוּאֵל מִבְּרָזִיל.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 909.813,
+   "fi": 920.101,
+   "he": "מֵאַיִן עִמָּנוּאֵל? — עִמָּנוּאֵל מִבְּרָזִיל.",
+   "ca": "És l'Emanuel? — L'Emanuel és del Brasil.",
+   "capitol": 1
+  },
+  {
+   "inici": 920.101,
+   "fi": 928.849,
+   "he": "זֶה סֵפֶר.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 928.849,
+   "fi": 937.409,
+   "he": "מַה זֶה? — זֶה סֵפֶר.",
+   "ca": "És això? — És un llibre.",
+   "capitol": 1
+  },
+  {
+   "inici": 937.409,
+   "fi": 946.157,
+   "he": "צִפּוֹרָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 946.157,
+   "fi": 955.989,
+   "he": "מִי הַמּוֹרָה שֶׁל יִצְחָק? — צִפּוֹרָה.",
+   "ca": "És la mestra de l'Itshak? — La Tsiporà.",
+   "capitol": 1
+  },
+  {
+   "inici": 955.989,
+   "fi": 964.689,
+   "he": "מִיִּשְׂרָאֵל.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 964.689,
+   "fi": 974.593,
+   "he": "מֵאַיִן הַמּוֹרָה שֶׁל יִצְחָק? — מִיִּשְׂרָאֵל.",
+   "ca": "És la mestra de l'Itshak? — D'Israel.",
+   "capitol": 1
+  },
+  {
+   "inici": 974.593,
+   "fi": 983.341,
+   "he": "בָּאוּלְפָּן.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 1
+  },
+  {
+   "inici": 983.341,
+   "fi": 992.189,
+   "he": "אֵיפֹה הַמּוֹרָה? — בָּאוּלְפָּן.",
+   "ca": "És la mestra? — A l'ulpan.",
+   "capitol": 1
+  },
+  {
+   "inici": 992.189,
+   "fi": 1008.609,
+   "he": "הוּא גָּר בִּירוּשָׁלַיִם. הוּא לוֹמֵד. הוּא לֹא עוֹבֵד.",
+   "ca": "Canvia el subjecte",
+   "capitol": 1
+  },
+  {
+   "inici": 1008.609,
+   "fi": 1016.049,
+   "he": "רָחֵל גָּרָה בִּירוּשָׁלַיִם. הִיא לוֹמֶדֶת. הִיא לֹא עוֹבֶדֶת.",
+   "ca": "",
+   "capitol": 1
+  },
+  {
+   "inici": 1016.049,
+   "fi": 1032.469,
+   "he": "הוּא גָּר בִּירוּשָׁלַיִם. הוּא לוֹמֵד. הוּא לֹא עוֹבֵד.",
+   "ca": "Canvia el subjecte",
+   "capitol": 1
+  },
+  {
+   "inici": 1032.469,
+   "fi": 1039.765,
+   "he": "הֵם גָּרִים בִּירוּשָׁלַיִם. הֵם לוֹמְדִים. הֵם לֹא עוֹבְדִים.",
+   "ca": "",
+   "capitol": 1
+  },
+  {
+   "inici": 1039.765,
+   "fi": 1056.377,
+   "he": "הוּא גָּר בִּירוּשָׁלַיִם. הוּא לוֹמֵד. הוּא לֹא עוֹבֵד.",
+   "ca": "Canvia el subjecte",
+   "capitol": 1
+  },
+  {
+   "inici": 1056.377,
+   "fi": 1064.537,
+   "he": "חַנָּה וְרָחֵל גָּרוֹת בִּירוּשָׁלַיִם. הֵן לוֹמְדוֹת. הֵן לֹא עוֹבְדוֹת.",
+   "ca": "",
+   "capitol": 1
+  },
+  {
+   "inici": 1064.537,
+   "fi": 1074.077,
+   "he": "",
+   "ca": "L'estudiant (un noi) viu a Jerusalem.",
+   "capitol": 1
+  },
+  {
+   "inici": 1074.077,
+   "fi": 1077.989,
+   "he": "הַסְּטוּדֶנְט גָּר בִּירוּשָׁלַיִם",
+   "ca": "L'estudiant (un noi) viu a Jerusalem.",
+   "capitol": 1
+  },
+  {
+   "inici": 1077.989,
+   "fi": 1090.569,
+   "he": "מָה אַתָּה עוֹשֶׂה?",
+   "ca": "Canvia el subjecte",
+   "capitol": 1
+  },
+  {
+   "inici": 1090.569,
+   "fi": 1093.713,
+   "he": "מָה אַתֶּן עוֹשׂוֹת?",
+   "ca": "",
+   "capitol": 1
+  },
+  {
+   "inici": 1093.713,
+   "fi": 1106.293,
+   "he": "מָה אַתָּה עוֹשֶׂה?",
+   "ca": "Canvia el subjecte",
+   "capitol": 1
+  },
+  {
+   "inici": 1106.293,
+   "fi": 1109.437,
+   "he": "מָה אַתֶּם עוֹשִׂים?",
+   "ca": "",
+   "capitol": 1
+  },
+  {
+   "inici": 1109.437,
+   "fi": 1129.221,
+   "he": "וְאֵיפֹה לוֹמֵד רוֹבֶּרְטוֹ? — הוּא לוֹמֵד בְּאוּלְפַּן-עֲבוֹדָה בְּקִיבּוּץ דָּן. הוּא עוֹבֵד וְלוֹמֵד. הַתַּלְמִידִים בְּאוּלְפַּן-עֲבוֹדָה עוֹבְדִים וְלוֹמְדִים.",
+   "ca": "On estudia en Roberto?",
+   "capitol": 1
+  },
+  {
+   "inici": 1129.221,
+   "fi": 1133.781,
+   "he": "",
+   "ca": "On estudia en Roberto? En un ulpan de treball del quibuts Dan.",
+   "capitol": 1
+  },
+  {
+   "inici": 1133.781,
+   "fi": 1155.485,
+   "he": "גַּם אֶסְתֵּר גָּרָה בְּקִיבּוּץ? — לֹא, הִיא גָּרָה בְּחֵיפָה עִם חֲבֵרָה. אֶסְתֵּר עוֹבֶדֶת? — לֹא, הִיא לֹא עוֹבֶדֶת, הִיא לוֹמֶדֶת. הִיא סְטוּדֶנְטִית.",
+   "ca": "Què fa l'Ester a Haifa?",
+   "capitol": 1
+  },
+  {
+   "inici": 1155.485,
+   "fi": 1158.557,
+   "he": "",
+   "ca": "Què fa l'Ester a Haifa? Estudia.",
+   "capitol": 1
+  },
+  {
+   "inici": 1158.557,
+   "fi": 1166.465,
+   "he": "",
+   "ca": "Ella viu a Haifa.",
+   "capitol": 1
+  },
+  {
+   "inici": 1166.465,
+   "fi": 1169.753,
+   "he": "הִיא גָּרָה בְּחֵיפָה",
+   "ca": "Ella viu a Haifa.",
+   "capitol": 1
+  },
+  {
+   "inici": 1169.753,
+   "fi": 1177.421,
+   "he": "",
+   "ca": "quatre llibres",
+   "capitol": 1
+  },
+  {
+   "inici": 1177.421,
+   "fi": 1180.661,
+   "he": "אַרְבָּעָה סְפָרִים",
+   "ca": "quatre llibres",
+   "capitol": 1
+  },
+  {
+   "inici": 1180.661,
+   "fi": 1190.877,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 2
+  },
+  {
+   "inici": 1190.877,
+   "fi": 1195.749,
+   "he": "",
+   "ca": "on?",
+   "capitol": 2
+  },
+  {
+   "inici": 1195.749,
+   "fi": 1198.821,
+   "he": "אֵיפֹה?",
+   "ca": "on?",
+   "capitol": 2
+  },
+  {
+   "inici": 1198.821,
+   "fi": 1203.693,
+   "he": "",
+   "ca": "ulpans",
+   "capitol": 2
+  },
+  {
+   "inici": 1203.693,
+   "fi": 1206.765,
+   "he": "אוּלְפָּנִים",
+   "ca": "ulpans",
+   "capitol": 2
+  },
+  {
+   "inici": 1206.765,
+   "fi": 1212.333,
+   "he": "",
+   "ca": "països, terres",
+   "capitol": 2
+  },
+  {
+   "inici": 1212.333,
+   "fi": 1215.405,
+   "he": "אֲרָצוֹת",
+   "ca": "països, terres",
+   "capitol": 2
+  },
+  {
+   "inici": 1215.405,
+   "fi": 1220.277,
+   "he": "",
+   "ca": "carrer",
+   "capitol": 2
+  },
+  {
+   "inici": 1220.277,
+   "fi": 1223.349,
+   "he": "רְחוֹב",
+   "ca": "carrer",
+   "capitol": 2
+  },
+  {
+   "inici": 1223.349,
+   "fi": 1228.221,
+   "he": "",
+   "ca": "allà",
+   "capitol": 2
+  },
+  {
+   "inici": 1228.221,
+   "fi": 1231.293,
+   "he": "שָׁם",
+   "ca": "allà",
+   "capitol": 2
+  },
+  {
+   "inici": 1231.293,
+   "fi": 1237.461,
+   "he": "",
+   "ca": "ulpan de treball, d'un quibuts",
+   "capitol": 2
+  },
+  {
+   "inici": 1237.461,
+   "fi": 1240.581,
+   "he": "אוּלְפַּן-עֲבוֹדָה",
+   "ca": "ulpan de treball, d'un quibuts",
+   "capitol": 2
+  },
+  {
+   "inici": 1240.581,
+   "fi": 1246.269,
+   "he": "",
+   "ca": "estudiant universitària",
+   "capitol": 2
+  },
+  {
+   "inici": 1246.269,
+   "fi": 1249.413,
+   "he": "סְטוּדֶנְטִית",
+   "ca": "estudiant universitària",
+   "capitol": 2
+  },
+  {
+   "inici": 1249.413,
+   "fi": 1256.517,
+   "he": "",
+   "ca": "fer — present, masc. sing.",
+   "capitol": 2
+  },
+  {
+   "inici": 1256.517,
+   "fi": 1259.589,
+   "he": "עוֹשֶׂה",
+   "ca": "fer — present, masc. sing.",
+   "capitol": 2
+  },
+  {
+   "inici": 1259.589,
+   "fi": 1266.261,
+   "he": "",
+   "ca": "dos (forma femenina, la de comptar)",
+   "capitol": 2
+  },
+  {
+   "inici": 1266.261,
+   "fi": 1269.333,
+   "he": "שְׁתַּיִם",
+   "ca": "dos (forma femenina, la de comptar)",
+   "capitol": 2
+  },
+  {
+   "inici": 1269.333,
+   "fi": 1274.205,
+   "he": "",
+   "ca": "sis",
+   "capitol": 2
+  },
+  {
+   "inici": 1274.205,
+   "fi": 1277.277,
+   "he": "שֵׁשׁ",
+   "ca": "sis",
+   "capitol": 2
+  },
+  {
+   "inici": 1277.277,
+   "fi": 1282.149,
+   "he": "",
+   "ca": "deu",
+   "capitol": 2
+  },
+  {
+   "inici": 1282.149,
+   "fi": 1285.221,
+   "he": "עֶשֶׂר",
+   "ca": "deu",
+   "capitol": 2
+  },
+  {
+   "inici": 1285.221,
+   "fi": 1292.421,
+   "he": "",
+   "ca": "Maguen David Adom, el servei d'ambulàncies",
+   "capitol": 2
+  },
+  {
+   "inici": 1292.421,
+   "fi": 1295.853,
+   "he": "מָגֵן דָּוִד אָדוֹם",
+   "ca": "Maguen David Adom, el servei d'ambulàncies",
+   "capitol": 2
+  },
+  {
+   "inici": 1295.853,
+   "fi": 1303.101,
+   "he": "",
+   "ca": "viure — present, fem. pl.",
+   "capitol": 2
+  },
+  {
+   "inici": 1303.101,
+   "fi": 1306.173,
+   "he": "גָּרוֹת",
+   "ca": "viure — present, fem. pl.",
+   "capitol": 2
+  },
+  {
+   "inici": 1306.173,
+   "fi": 1314.237,
+   "he": "",
+   "ca": "estudiar, aprendre — passat, ell",
+   "capitol": 2
+  },
+  {
+   "inici": 1314.237,
+   "fi": 1317.309,
+   "he": "לָמַד",
+   "ca": "estudiar, aprendre — passat, ell",
+   "capitol": 2
+  },
+  {
+   "inici": 1317.309,
+   "fi": 1324.053,
+   "he": "",
+   "ca": "treballar — passat, ell",
+   "capitol": 2
+  },
+  {
+   "inici": 1324.053,
+   "fi": 1327.125,
+   "he": "עָבַד",
+   "ca": "treballar — passat, ell",
+   "capitol": 2
+  },
+  {
+   "inici": 1327.125,
+   "fi": 1338.737,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 2
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 780.473,
+   "fi": 783.473
+  },
+  {
+   "inici": 797.757,
+   "fi": 800.757
+  },
+  {
+   "inici": 815.305,
+   "fi": 818.305
+  },
+  {
+   "inici": 832.949,
+   "fi": 835.949
+  },
+  {
+   "inici": 850.473,
+   "fi": 853.473
+  },
+  {
+   "inici": 869.317,
+   "fi": 872.317
+  },
+  {
+   "inici": 887.441,
+   "fi": 890.441
+  },
+  {
+   "inici": 906.813,
+   "fi": 909.813
+  },
+  {
+   "inici": 925.849,
+   "fi": 928.849
+  },
+  {
+   "inici": 943.157,
+   "fi": 946.157
+  },
+  {
+   "inici": 961.689,
+   "fi": 964.689
+  },
+  {
+   "inici": 980.341,
+   "fi": 983.341
+  },
+  {
+   "inici": 1005.609,
+   "fi": 1008.609
+  },
+  {
+   "inici": 1029.469,
+   "fi": 1032.469
+  },
+  {
+   "inici": 1053.377,
+   "fi": 1056.377
+  },
+  {
+   "inici": 1071.077,
+   "fi": 1074.077
+  },
+  {
+   "inici": 1087.569,
+   "fi": 1090.569
+  },
+  {
+   "inici": 1103.293,
+   "fi": 1106.293
+  },
+  {
+   "inici": 1126.221,
+   "fi": 1129.221
+  },
+  {
+   "inici": 1152.485,
+   "fi": 1155.485
+  },
+  {
+   "inici": 1163.465,
+   "fi": 1166.465
+  },
+  {
+   "inici": 1174.421,
+   "fi": 1177.421
+  },
+  {
+   "inici": 1192.749,
+   "fi": 1195.749
+  },
+  {
+   "inici": 1200.693,
+   "fi": 1203.693
+  },
+  {
+   "inici": 1209.333,
+   "fi": 1212.333
+  },
+  {
+   "inici": 1217.277,
+   "fi": 1220.277
+  },
+  {
+   "inici": 1225.221,
+   "fi": 1228.221
+  },
+  {
+   "inici": 1234.461,
+   "fi": 1237.461
+  },
+  {
+   "inici": 1243.269,
+   "fi": 1246.269
+  },
+  {
+   "inici": 1253.517,
+   "fi": 1256.517
+  },
+  {
+   "inici": 1263.261,
+   "fi": 1266.261
+  },
+  {
+   "inici": 1271.205,
+   "fi": 1274.205
+  },
+  {
+   "inici": 1279.149,
+   "fi": 1282.149
+  },
+  {
+   "inici": 1289.421,
+   "fi": 1292.421
+  },
+  {
+   "inici": 1300.101,
+   "fi": 1303.101
+  },
+  {
+   "inici": 1311.237,
+   "fi": 1314.237
+  },
+  {
+   "inici": 1321.053,
+   "fi": 1324.053
+  }
+ ]
+}

@@ -1,0 +1,1442 @@
+{
+ "id": "u06",
+ "num": 6,
+ "titol": "A la classe",
+ "fitxer": "u06.m4a",
+ "durada": 1539.027,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 100.348
+  },
+  {
+   "titol": "Pregunta i resposta",
+   "desc": "Respon en veu alta abans de la solució",
+   "inici": 992.427
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 1384.695
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 9.636,
+   "he": "",
+   "ca": "Bereixit · Unitat 6 · A la classe",
+   "capitol": 0
+  },
+  {
+   "inici": 9.636,
+   "fi": 16.612,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 16.612,
+   "fi": 21.564,
+   "he": "אומֵר: \\\"...\\\" / אומֵר ל... / אומֵר שֶ...",
+   "ca": "Diàleg: Dir: estil directe i indirecte",
+   "capitol": 0
+  },
+  {
+   "inici": 21.564,
+   "fi": 24.704,
+   "he": "יֶלֶד, מַה שִּׁמְךָ?",
+   "ca": "Nen, com et dius?",
+   "capitol": 0
+  },
+  {
+   "inici": 24.704,
+   "fi": 27.076,
+   "he": "שְׁמִי דָּנִי.",
+   "ca": "Em dic Dani.",
+   "capitol": 0
+  },
+  {
+   "inici": 27.076,
+   "fi": 32.956,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 32.956,
+   "fi": 39.176,
+   "he": "יֶלֶד, מַה שִּׁמְךָ?",
+   "ca": "Nen, com et dius?",
+   "capitol": 0
+  },
+  {
+   "inici": 39.176,
+   "fi": 44.268,
+   "he": "שְׁמִי דָּנִי.",
+   "ca": "Em dic Dani.",
+   "capitol": 0
+  },
+  {
+   "inici": 44.268,
+   "fi": 49.22,
+   "he": "אומֵר: \\\"...\\\" / אומֵר ל... / אומֵר שֶ...",
+   "ca": "Diàleg: Dir: estil directe i indirecte",
+   "capitol": 0
+  },
+  {
+   "inici": 49.22,
+   "fi": 51.808,
+   "he": "אֵיפֹה אַתְּ גָּרָה?",
+   "ca": "On vius?",
+   "capitol": 0
+  },
+  {
+   "inici": 51.808,
+   "fi": 54.564,
+   "he": "אֲנִי גָּרָה בְּחֵיפָה.",
+   "ca": "Visc a Haifa.",
+   "capitol": 0
+  },
+  {
+   "inici": 54.564,
+   "fi": 60.444,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 60.444,
+   "fi": 65.704,
+   "he": "אֵיפֹה אַתְּ גָּרָה?",
+   "ca": "On vius?",
+   "capitol": 0
+  },
+  {
+   "inici": 65.704,
+   "fi": 71.276,
+   "he": "אֲנִי גָּרָה בְּחֵיפָה.",
+   "ca": "Visc a Haifa.",
+   "capitol": 0
+  },
+  {
+   "inici": 71.276,
+   "fi": 76.228,
+   "he": "אומֵר: \\\"...\\\" / אומֵר ל... / אומֵר שֶ...",
+   "ca": "Diàleg: Dir: estil directe i indirecte",
+   "capitol": 0
+  },
+  {
+   "inici": 76.228,
+   "fi": 78.696,
+   "he": "אֵיפֹה סְטִיב?",
+   "ca": "On és l'Steve?",
+   "capitol": 0
+  },
+  {
+   "inici": 78.696,
+   "fi": 82.028,
+   "he": "רָחֵל אוֹמֶרֶת שֶׁהוּא בַּמִּשְׂרָד.",
+   "ca": "La Rakhel diu que és a l'oficina.",
+   "capitol": 0
+  },
+  {
+   "inici": 82.028,
+   "fi": 87.908,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 87.908,
+   "fi": 93.12,
+   "he": "אֵיפֹה סְטִיב?",
+   "ca": "On és l'Steve?",
+   "capitol": 0
+  },
+  {
+   "inici": 93.12,
+   "fi": 100.348,
+   "he": "רָחֵל אוֹמֶרֶת שֶׁהוּא בַּמִּשְׂרָד.",
+   "ca": "La Rakhel diu que és a l'oficina.",
+   "capitol": 0
+  },
+  {
+   "inici": 100.348,
+   "fi": 109.94,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 109.94,
+   "fi": 121.882,
+   "he": "כְּנֶסֶת",
+   "ca": "Kenésset, el parlament d'Israel",
+   "capitol": 1
+  },
+  {
+   "inici": 121.882,
+   "fi": 134.56,
+   "he": "חֲבֵר כְּנֶסֶת",
+   "ca": "diputat, membre de la Kenésset",
+   "capitol": 1
+  },
+  {
+   "inici": 134.56,
+   "fi": 147.627,
+   "he": "חַבְרֵי כְּנֶסֶת",
+   "ca": "diputats, membres de la Kenésset",
+   "capitol": 1
+  },
+  {
+   "inici": 147.627,
+   "fi": 158.513,
+   "he": "עֲרָבִי",
+   "ca": "àrab (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 158.513,
+   "fi": 169.518,
+   "he": "עֲרָבִים",
+   "ca": "àrabs (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 169.518,
+   "fi": 180.068,
+   "he": "נֵפְט",
+   "ca": "petroli",
+   "capitol": 1
+  },
+  {
+   "inici": 180.068,
+   "fi": 190.618,
+   "he": "יְהוּדִי",
+   "ca": "jueu",
+   "capitol": 1
+  },
+  {
+   "inici": 190.618,
+   "fi": 201.167,
+   "he": "יְהוּדִים",
+   "ca": "jueus",
+   "capitol": 1
+  },
+  {
+   "inici": 201.167,
+   "fi": 211.717,
+   "he": "שׁוּלְחָן",
+   "ca": "taula",
+   "capitol": 1
+  },
+  {
+   "inici": 211.717,
+   "fi": 222.425,
+   "he": "שׁוּלְחָנוֹת",
+   "ca": "taules",
+   "capitol": 1
+  },
+  {
+   "inici": 222.425,
+   "fi": 232.974,
+   "he": "כִּיסֵּא",
+   "ca": "cadira",
+   "capitol": 1
+  },
+  {
+   "inici": 232.974,
+   "fi": 243.524,
+   "he": "כִּיסְאוֹת",
+   "ca": "cadires",
+   "capitol": 1
+  },
+  {
+   "inici": 243.524,
+   "fi": 254.073,
+   "he": "אָרוֹן",
+   "ca": "armari",
+   "capitol": 1
+  },
+  {
+   "inici": 254.073,
+   "fi": 264.623,
+   "he": "אֲרוֹנוֹת",
+   "ca": "armaris",
+   "capitol": 1
+  },
+  {
+   "inici": 264.623,
+   "fi": 275.173,
+   "he": "חַלּוֹן",
+   "ca": "finestra",
+   "capitol": 1
+  },
+  {
+   "inici": 275.173,
+   "fi": 285.722,
+   "he": "חַלּוֹנוֹת",
+   "ca": "finestres",
+   "capitol": 1
+  },
+  {
+   "inici": 285.722,
+   "fi": 296.272,
+   "he": "לוּחַ",
+   "ca": "pissarra",
+   "capitol": 1
+  },
+  {
+   "inici": 296.272,
+   "fi": 306.821,
+   "he": "לוּחוֹת",
+   "ca": "pissarres",
+   "capitol": 1
+  },
+  {
+   "inici": 306.821,
+   "fi": 317.371,
+   "he": "מַחְבֶּרֶת",
+   "ca": "llibreta",
+   "capitol": 1
+  },
+  {
+   "inici": 317.371,
+   "fi": 327.921,
+   "he": "מַחְבָּרוֹת",
+   "ca": "llibretes",
+   "capitol": 1
+  },
+  {
+   "inici": 327.921,
+   "fi": 339.358,
+   "he": "עֵט",
+   "ca": "ploma, bolígraf",
+   "capitol": 1
+  },
+  {
+   "inici": 339.358,
+   "fi": 350.772,
+   "he": "עֵטִים",
+   "ca": "plomes, bolígrafs",
+   "capitol": 1
+  },
+  {
+   "inici": 350.772,
+   "fi": 361.321,
+   "he": "עִיפָּרוֹן",
+   "ca": "llapis",
+   "capitol": 1
+  },
+  {
+   "inici": 361.321,
+   "fi": 372.351,
+   "he": "עֶפְרוֹנוֹת",
+   "ca": "llapis (plural)",
+   "capitol": 1
+  },
+  {
+   "inici": 372.351,
+   "fi": 382.9,
+   "he": "חָתוּל",
+   "ca": "gat",
+   "capitol": 1
+  },
+  {
+   "inici": 382.9,
+   "fi": 394.05,
+   "he": "עַל",
+   "ca": "sobre, damunt de",
+   "capitol": 1
+  },
+  {
+   "inici": 394.05,
+   "fi": 404.696,
+   "he": "עַל-יַד",
+   "ca": "al costat de",
+   "capitol": 1
+  },
+  {
+   "inici": 404.696,
+   "fi": 419.428,
+   "he": "בֵּין... וְ...",
+   "ca": "entre... i...",
+   "capitol": 1
+  },
+  {
+   "inici": 419.428,
+   "fi": 429.978,
+   "he": "תַּחַת",
+   "ca": "sota",
+   "capitol": 1
+  },
+  {
+   "inici": 429.978,
+   "fi": 440.528,
+   "he": "שָׁטִיחַ",
+   "ca": "catifa",
+   "capitol": 1
+  },
+  {
+   "inici": 440.528,
+   "fi": 451.077,
+   "he": "שְׁטִיחִים",
+   "ca": "catifes",
+   "capitol": 1
+  },
+  {
+   "inici": 451.077,
+   "fi": 461.627,
+   "he": "מִיטָּה",
+   "ca": "llit",
+   "capitol": 1
+  },
+  {
+   "inici": 461.627,
+   "fi": 472.176,
+   "he": "מִיטּוֹת",
+   "ca": "llits",
+   "capitol": 1
+  },
+  {
+   "inici": 472.176,
+   "fi": 482.726,
+   "he": "שָׁחוֹר",
+   "ca": "negre",
+   "capitol": 1
+  },
+  {
+   "inici": 482.726,
+   "fi": 493.276,
+   "he": "שְׁחוֹרָה",
+   "ca": "negra",
+   "capitol": 1
+  },
+  {
+   "inici": 493.276,
+   "fi": 504.528,
+   "he": "שְׁחוֹרִים",
+   "ca": "negres (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 504.528,
+   "fi": 515.606,
+   "he": "שְׁחוֹרוֹת",
+   "ca": "negres (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 515.606,
+   "fi": 526.155,
+   "he": "דֶּלֶת",
+   "ca": "porta",
+   "capitol": 1
+  },
+  {
+   "inici": 526.155,
+   "fi": 536.705,
+   "he": "דְּלָתוֹת",
+   "ca": "portes",
+   "capitol": 1
+  },
+  {
+   "inici": 536.705,
+   "fi": 548.023,
+   "he": "מוֹעֲדוֹן",
+   "ca": "club, sala social",
+   "capitol": 1
+  },
+  {
+   "inici": 548.023,
+   "fi": 559.46,
+   "he": "מוֹעֲדוֹנִים",
+   "ca": "clubs, sales socials",
+   "capitol": 1
+  },
+  {
+   "inici": 559.46,
+   "fi": 570.778,
+   "he": "מִשְׂרָד",
+   "ca": "oficina, despatx",
+   "capitol": 1
+  },
+  {
+   "inici": 570.778,
+   "fi": 582.463,
+   "he": "מִשְׂרָדִים",
+   "ca": "oficines, despatxos",
+   "capitol": 1
+  },
+  {
+   "inici": 582.463,
+   "fi": 593.012,
+   "he": "פֹּה",
+   "ca": "aquí",
+   "capitol": 1
+  },
+  {
+   "inici": 593.012,
+   "fi": 605.962,
+   "he": "יוֹשֵׁב",
+   "ca": "seure — present, masc. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 605.962,
+   "fi": 617.903,
+   "he": "לָשֶׁבֶת",
+   "ca": "seure — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 617.903,
+   "fi": 630.229,
+   "he": "יָשַׁב",
+   "ca": "seure — passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 630.229,
+   "fi": 643.563,
+   "he": "עוֹמֵד",
+   "ca": "estar dret — present, masc. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 643.563,
+   "fi": 655.84,
+   "he": "לַעֲמוֹד",
+   "ca": "estar dret — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 655.84,
+   "fi": 668.574,
+   "he": "עָמַד",
+   "ca": "estar dret — passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 668.574,
+   "fi": 681.739,
+   "he": "כּוֹתֵב",
+   "ca": "escriure — present, masc. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 681.739,
+   "fi": 693.849,
+   "he": "לִכְתּוֹב",
+   "ca": "escriure — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 693.849,
+   "fi": 706.414,
+   "he": "כָּתַב",
+   "ca": "escriure — passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 706.414,
+   "fi": 718.284,
+   "he": "בְּ־",
+   "ca": "amb (instrument): בְּגִיר, amb guix",
+   "capitol": 1
+  },
+  {
+   "inici": 718.284,
+   "fi": 728.834,
+   "he": "גִּיר",
+   "ca": "guix",
+   "capitol": 1
+  },
+  {
+   "inici": 728.834,
+   "fi": 739.383,
+   "he": "לָבָן",
+   "ca": "blanc",
+   "capitol": 1
+  },
+  {
+   "inici": 739.383,
+   "fi": 749.933,
+   "he": "לְבָנָה",
+   "ca": "blanca",
+   "capitol": 1
+  },
+  {
+   "inici": 749.933,
+   "fi": 760.482,
+   "he": "לְבָנִים",
+   "ca": "blancs",
+   "capitol": 1
+  },
+  {
+   "inici": 760.482,
+   "fi": 771.032,
+   "he": "לְבָנוֹת",
+   "ca": "blanques",
+   "capitol": 1
+  },
+  {
+   "inici": 771.032,
+   "fi": 782.277,
+   "he": "הִנֵּה",
+   "ca": "aquí tens, heus aquí",
+   "capitol": 1
+  },
+  {
+   "inici": 782.277,
+   "fi": 793.42,
+   "he": "אוֹמֵר",
+   "ca": "dir — present, masc. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 793.42,
+   "fi": 804.521,
+   "he": "לוֹמַר",
+   "ca": "dir — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 804.521,
+   "fi": 815.887,
+   "he": "אָמַר",
+   "ca": "dir — passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 815.887,
+   "fi": 826.773,
+   "he": "שֶׁ־",
+   "ca": "que (conjunció)",
+   "capitol": 1
+  },
+  {
+   "inici": 826.773,
+   "fi": 838.424,
+   "he": "אֵיךְ אוֹמְרִים...?",
+   "ca": "com es diu...?",
+   "capitol": 1
+  },
+  {
+   "inici": 838.424,
+   "fi": 851.277,
+   "he": "יוֹשֶׁבֶת",
+   "ca": "seure — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 851.277,
+   "fi": 864.251,
+   "he": "יוֹשְׁבִים",
+   "ca": "seure — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 864.251,
+   "fi": 877.177,
+   "he": "יוֹשְׁבוֹת",
+   "ca": "seure — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 877.177,
+   "fi": 890.414,
+   "he": "עוֹמֶדֶת",
+   "ca": "estar dret — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 890.414,
+   "fi": 903.772,
+   "he": "עוֹמְדִים",
+   "ca": "estar dret — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 903.772,
+   "fi": 917.081,
+   "he": "עוֹמְדוֹת",
+   "ca": "estar dret — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 917.081,
+   "fi": 930.127,
+   "he": "כּוֹתֶבֶת",
+   "ca": "escriure — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 930.127,
+   "fi": 943.317,
+   "he": "כּוֹתְבִים",
+   "ca": "escriure — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 943.317,
+   "fi": 956.434,
+   "he": "כּוֹתְבוֹת",
+   "ca": "escriure — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 956.434,
+   "fi": 968.352,
+   "he": "אוֹמֶרֶת",
+   "ca": "dir — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 968.352,
+   "fi": 980.413,
+   "he": "אוֹמְרִים",
+   "ca": "dir — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 980.413,
+   "fi": 992.427,
+   "he": "אוֹמְרוֹת",
+   "ca": "dir — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 992.427,
+   "fi": 1002.427,
+   "he": "",
+   "ca": "Pregunta i resposta",
+   "capitol": 2
+  },
+  {
+   "inici": 1002.427,
+   "fi": 1010.047,
+   "he": "בְּיִשְׂרָאֵל יֵשׁ דֶּמוֹקְרַטְיָה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1010.047,
+   "fi": 1014.631,
+   "he": "כֵּן, בְּיִשְׂרָאֵל יֵשׁ דֶּמוֹקְרַטְיָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1014.631,
+   "fi": 1024.747,
+   "he": "יֵשׁ מֵאָה וְעֶשְׂרִים (120) חֲבֵרִים בַּכְּנֶסֶת?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1024.747,
+   "fi": 1029.859,
+   "he": "כֵּן, יֵשׁ מֵאָה וְעֶשְׂרִים חֲבֵרִים בַּכְּנֶסֶת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1029.859,
+   "fi": 1037.287,
+   "he": "יֵשׁ בַּכְּנֶסֶת נָשִׁים?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1037.287,
+   "fi": 1041.535,
+   "he": "כֵּן, יֵשׁ בַּכְּנֶסֶת נָשִׁים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1041.535,
+   "fi": 1048.987,
+   "he": "בַּכְּנֶסֶת יֵשׁ עֲרָבִים?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1048.987,
+   "fi": 1053.331,
+   "he": "כֵּן, בַּכְּנֶסֶת יֵשׁ עֲרָבִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1053.331,
+   "fi": 1060.759,
+   "he": "יֵשׁ נֵפְט בְּמֶקְסִיקוֹ?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1060.759,
+   "fi": 1065.055,
+   "he": "כֵּן, יֵשׁ נֵפְט בְּמֶקְסִיקוֹ.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1065.055,
+   "fi": 1072.459,
+   "he": "בְּיִשְׂרָאֵל יֵשׁ נֵפְט?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1072.459,
+   "fi": 1076.683,
+   "he": "לֹא, בְּיִשְׂרָאֵל אֵין נֵפְט.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1076.683,
+   "fi": 1084.159,
+   "he": "בַּכִּיתָּה יֵשׁ טֶלֶווִיזְיָה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1084.159,
+   "fi": 1093.775,
+   "he": "בַּכִּיתָּה יֵשׁ טֶלֶווִיזְיָה? – לֹא, בַּכִּיתָּה אֵין טֶלֶווִיזְיָה.",
+   "ca": "A la classe hi ha televisor?",
+   "capitol": 2
+  },
+  {
+   "inici": 1093.775,
+   "fi": 1101.155,
+   "he": "יֵשׁ טֶלֶפוֹן בַּכִּיתָּה?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1101.155,
+   "fi": 1105.235,
+   "he": "לֹא, אֵין טֶלֶפוֹן בַּכִּיתָּה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1105.235,
+   "fi": 1112.591,
+   "he": "יֵשׁ בַּכִּיתָּה טְרַקְטוֹר?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1112.591,
+   "fi": 1122.039,
+   "he": "יֵשׁ בַּכִּיתָּה טְרַקְטוֹר? – לֹא, אֵין בַּכִּיתָּה טְרַקְטוֹר.",
+   "ca": "Hi ha cap tractor a la classe?",
+   "capitol": 2
+  },
+  {
+   "inici": 1122.039,
+   "fi": 1129.635,
+   "he": "יֵשׁ אוּלְפָּנִים בַּקִּיבּוּצִים?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 1129.635,
+   "fi": 1134.075,
+   "he": "כֵּן, יֵשׁ אוּלְפָּנִים בַּקִּיבּוּצִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1134.075,
+   "fi": 1149.271,
+   "he": "הַמּוֹרָה עוֹמֶדֶת עַל-יַד הַלּוּחַ וְכוֹתֶבֶת בְּגִיר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1149.271,
+   "fi": 1153.927,
+   "he": "הַמּוֹרֶה עוֹמֵד עַל-יַד הַלּוּחַ וְכוֹתֵב בְּגִיר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1153.927,
+   "fi": 1168.283,
+   "he": "הַמּוֹרָה עוֹמֶדֶת עַל-יַד הַלּוּחַ וְכוֹתֶבֶת בְּגִיר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1168.283,
+   "fi": 1172.747,
+   "he": "הֵם עוֹמְדִים עַל-יַד הַלּוּחַ וְכוֹתְבִים בְּגִיר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1172.747,
+   "fi": 1187.151,
+   "he": "הַמּוֹרָה עוֹמֶדֶת עַל-יַד הַלּוּחַ וְכוֹתֶבֶת בְּגִיר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1187.151,
+   "fi": 1192.167,
+   "he": "הַתַּלְמִידוֹת עוֹמְדוֹת עַל-יַד הַלּוּחַ וְכוֹתְבוֹת בְּגִיר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1192.167,
+   "fi": 1205.395,
+   "he": "הוּא אוֹמֵר \"שָׁלוֹם\" וְיוֹשֵׁב.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1205.395,
+   "fi": 1209.691,
+   "he": "דָּנִי וַאֲנִי אוֹמְרִים \"שָׁלוֹם\" וְיוֹשְׁבִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1209.691,
+   "fi": 1223.255,
+   "he": "הוּא אוֹמֵר \"שָׁלוֹם\" וְיוֹשֵׁב.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1223.255,
+   "fi": 1227.743,
+   "he": "שָׂרָה וְדוֹרִיס אוֹמְרוֹת \"שָׁלוֹם\" וְיוֹשְׁבוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1227.743,
+   "fi": 1241.883,
+   "he": "הוּא אוֹמֵר \"שָׁלוֹם\" וְיוֹשֵׁב.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1241.883,
+   "fi": 1246.059,
+   "he": "הַמּוֹרָה אוֹמֶרֶת \"שָׁלוֹם\" וְיוֹשֶׁבֶת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1246.059,
+   "fi": 1258.639,
+   "he": "מָה אַתָּה אוֹמֵר?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1258.639,
+   "fi": 1261.735,
+   "he": "מָה אַתְּ אוֹמֶרֶת?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1261.735,
+   "fi": 1274.315,
+   "he": "מָה אַתָּה אוֹמֵר?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1274.315,
+   "fi": 1277.459,
+   "he": "מָה אַתֶּם אוֹמְרִים?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1277.459,
+   "fi": 1290.063,
+   "he": "מָה אַתָּה אוֹמֵר?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 1290.063,
+   "fi": 1293.471,
+   "he": "מָה הַיְּלָדוֹת אוֹמְרוֹת?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 1293.471,
+   "fi": 1310.351,
+   "he": "וְטֶלֶפוֹן יֵשׁ בַּכִּיתָּה? — לֹא. גַּם טֶלֶפוֹן אֵין בַּכִּיתָּה. טֶלֶפוֹן יֵשׁ בַּמִּשְׂרָד.",
+   "ca": "On és el telèfon?",
+   "capitol": 2
+  },
+  {
+   "inici": 1310.351,
+   "fi": 1313.423,
+   "he": "",
+   "ca": "On és el telèfon? A l'oficina.",
+   "capitol": 2
+  },
+  {
+   "inici": 1313.423,
+   "fi": 1330.015,
+   "he": "גַּם הַתַּלְמִידִים כּוֹתְבִים עַל הַלּוּחַ בְּגִיר? — לֹא, הֵם כּוֹתְבִים בַּמַּחְבָּרוֹת בְּעִיפָּרוֹן, אוֹ בְּעֵט.",
+   "ca": "Amb què escriuen els alumnes?",
+   "capitol": 2
+  },
+  {
+   "inici": 1330.015,
+   "fi": 1333.759,
+   "he": "",
+   "ca": "Amb què escriuen els alumnes? Amb llapis o amb ploma.",
+   "capitol": 2
+  },
+  {
+   "inici": 1333.759,
+   "fi": 1358.679,
+   "he": "מִי עוֹמֵד עַל-יַד הַדֶּלֶת? — יִצְחָק עוֹמֵד עַל-יַד הַדֶּלֶת. הַמּוֹרָה אוֹמֶרֶת: \"בּוֹקֶר טוֹב יִצְחָק! הִנֵּה כִּיסֵּא. בְּבַקָּשָׁה לָשֶׁבֶת!\" \"בּוֹקֶר טוֹב\" אוֹמֵר יִצְחָק וְיוֹשֵׁב.",
+   "ca": "Què fa l'Itshak després de dir bon dia?",
+   "capitol": 2
+  },
+  {
+   "inici": 1358.679,
+   "fi": 1361.751,
+   "he": "",
+   "ca": "Què fa l'Itshak després de dir bon dia? S'asseu.",
+   "capitol": 2
+  },
+  {
+   "inici": 1361.751,
+   "fi": 1369.467,
+   "he": "",
+   "ca": "sota la taula",
+   "capitol": 2
+  },
+  {
+   "inici": 1369.467,
+   "fi": 1372.755,
+   "he": "תַּחַת הַשּׁוּלְחָן",
+   "ca": "sota la taula",
+   "capitol": 2
+  },
+  {
+   "inici": 1372.755,
+   "fi": 1381.047,
+   "he": "",
+   "ca": "entre la taula i l'armari",
+   "capitol": 2
+  },
+  {
+   "inici": 1381.047,
+   "fi": 1384.695,
+   "he": "בֵּין הַשּׁוּלְחָן וְהָאָרוֹן",
+   "ca": "entre la taula i l'armari",
+   "capitol": 2
+  },
+  {
+   "inici": 1384.695,
+   "fi": 1394.911,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 3
+  },
+  {
+   "inici": 1394.911,
+   "fi": 1401.175,
+   "he": "",
+   "ca": "Kenésset, el parlament d'Israel",
+   "capitol": 3
+  },
+  {
+   "inici": 1401.175,
+   "fi": 1404.247,
+   "he": "כְּנֶסֶת",
+   "ca": "Kenésset, el parlament d'Israel",
+   "capitol": 3
+  },
+  {
+   "inici": 1404.247,
+   "fi": 1409.119,
+   "he": "",
+   "ca": "petroli",
+   "capitol": 3
+  },
+  {
+   "inici": 1409.119,
+   "fi": 1412.191,
+   "he": "נֵפְט",
+   "ca": "petroli",
+   "capitol": 3
+  },
+  {
+   "inici": 1412.191,
+   "fi": 1417.063,
+   "he": "",
+   "ca": "cadira",
+   "capitol": 3
+  },
+  {
+   "inici": 1417.063,
+   "fi": 1420.135,
+   "he": "כִּיסֵּא",
+   "ca": "cadira",
+   "capitol": 3
+  },
+  {
+   "inici": 1420.135,
+   "fi": 1425.007,
+   "he": "",
+   "ca": "finestres",
+   "capitol": 3
+  },
+  {
+   "inici": 1425.007,
+   "fi": 1428.079,
+   "he": "חַלּוֹנוֹת",
+   "ca": "finestres",
+   "capitol": 3
+  },
+  {
+   "inici": 1428.079,
+   "fi": 1433.839,
+   "he": "",
+   "ca": "ploma, bolígraf",
+   "capitol": 3
+  },
+  {
+   "inici": 1433.839,
+   "fi": 1436.911,
+   "he": "עֵט",
+   "ca": "ploma, bolígraf",
+   "capitol": 3
+  },
+  {
+   "inici": 1436.911,
+   "fi": 1442.383,
+   "he": "",
+   "ca": "sobre, damunt de",
+   "capitol": 3
+  },
+  {
+   "inici": 1442.383,
+   "fi": 1445.455,
+   "he": "עַל",
+   "ca": "sobre, damunt de",
+   "capitol": 3
+  },
+  {
+   "inici": 1445.455,
+   "fi": 1450.327,
+   "he": "",
+   "ca": "catifes",
+   "capitol": 3
+  },
+  {
+   "inici": 1450.327,
+   "fi": 1453.399,
+   "he": "שְׁטִיחִים",
+   "ca": "catifes",
+   "capitol": 3
+  },
+  {
+   "inici": 1453.399,
+   "fi": 1458.895,
+   "he": "",
+   "ca": "negres (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1458.895,
+   "fi": 1461.991,
+   "he": "שְׁחוֹרִים",
+   "ca": "negres (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1461.991,
+   "fi": 1467.751,
+   "he": "",
+   "ca": "clubs, sales socials",
+   "capitol": 3
+  },
+  {
+   "inici": 1467.751,
+   "fi": 1470.823,
+   "he": "מוֹעֲדוֹנִים",
+   "ca": "clubs, sales socials",
+   "capitol": 3
+  },
+  {
+   "inici": 1470.823,
+   "fi": 1477.087,
+   "he": "",
+   "ca": "seure — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1477.087,
+   "fi": 1480.159,
+   "he": "לָשֶׁבֶת",
+   "ca": "seure — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1480.159,
+   "fi": 1487.647,
+   "he": "",
+   "ca": "escriure — present, masc. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1487.647,
+   "fi": 1490.719,
+   "he": "כּוֹתֵב",
+   "ca": "escriure — present, masc. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1490.719,
+   "fi": 1495.591,
+   "he": "",
+   "ca": "blanca",
+   "capitol": 3
+  },
+  {
+   "inici": 1495.591,
+   "fi": 1498.663,
+   "he": "לְבָנָה",
+   "ca": "blanca",
+   "capitol": 3
+  },
+  {
+   "inici": 1498.663,
+   "fi": 1504.087,
+   "he": "",
+   "ca": "dir — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1504.087,
+   "fi": 1507.159,
+   "he": "לוֹמַר",
+   "ca": "dir — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1507.159,
+   "fi": 1514.407,
+   "he": "",
+   "ca": "seure — present, fem. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1514.407,
+   "fi": 1517.479,
+   "he": "יוֹשְׁבוֹת",
+   "ca": "seure — present, fem. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1517.479,
+   "fi": 1524.991,
+   "he": "",
+   "ca": "escriure — present, masc. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1524.991,
+   "fi": 1528.063,
+   "he": "כּוֹתְבִים",
+   "ca": "escriure — present, masc. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1528.063,
+   "fi": 1539.027,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 3
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 1007.047,
+   "fi": 1010.047
+  },
+  {
+   "inici": 1021.747,
+   "fi": 1024.747
+  },
+  {
+   "inici": 1034.287,
+   "fi": 1037.287
+  },
+  {
+   "inici": 1045.987,
+   "fi": 1048.987
+  },
+  {
+   "inici": 1057.759,
+   "fi": 1060.759
+  },
+  {
+   "inici": 1069.459,
+   "fi": 1072.459
+  },
+  {
+   "inici": 1081.159,
+   "fi": 1084.159
+  },
+  {
+   "inici": 1098.155,
+   "fi": 1101.155
+  },
+  {
+   "inici": 1109.591,
+   "fi": 1112.591
+  },
+  {
+   "inici": 1126.635,
+   "fi": 1129.635
+  },
+  {
+   "inici": 1146.271,
+   "fi": 1149.271
+  },
+  {
+   "inici": 1165.283,
+   "fi": 1168.283
+  },
+  {
+   "inici": 1184.151,
+   "fi": 1187.151
+  },
+  {
+   "inici": 1202.395,
+   "fi": 1205.395
+  },
+  {
+   "inici": 1220.255,
+   "fi": 1223.255
+  },
+  {
+   "inici": 1238.883,
+   "fi": 1241.883
+  },
+  {
+   "inici": 1255.639,
+   "fi": 1258.639
+  },
+  {
+   "inici": 1271.315,
+   "fi": 1274.315
+  },
+  {
+   "inici": 1287.063,
+   "fi": 1290.063
+  },
+  {
+   "inici": 1307.351,
+   "fi": 1310.351
+  },
+  {
+   "inici": 1327.015,
+   "fi": 1330.015
+  },
+  {
+   "inici": 1355.679,
+   "fi": 1358.679
+  },
+  {
+   "inici": 1366.467,
+   "fi": 1369.467
+  },
+  {
+   "inici": 1378.047,
+   "fi": 1381.047
+  },
+  {
+   "inici": 1398.175,
+   "fi": 1401.175
+  },
+  {
+   "inici": 1406.119,
+   "fi": 1409.119
+  },
+  {
+   "inici": 1414.063,
+   "fi": 1417.063
+  },
+  {
+   "inici": 1422.007,
+   "fi": 1425.007
+  },
+  {
+   "inici": 1430.839,
+   "fi": 1433.839
+  },
+  {
+   "inici": 1439.383,
+   "fi": 1442.383
+  },
+  {
+   "inici": 1447.327,
+   "fi": 1450.327
+  },
+  {
+   "inici": 1455.895,
+   "fi": 1458.895
+  },
+  {
+   "inici": 1464.751,
+   "fi": 1467.751
+  },
+  {
+   "inici": 1474.087,
+   "fi": 1477.087
+  },
+  {
+   "inici": 1484.647,
+   "fi": 1487.647
+  },
+  {
+   "inici": 1492.591,
+   "fi": 1495.591
+  },
+  {
+   "inici": 1501.087,
+   "fi": 1504.087
+  },
+  {
+   "inici": 1511.407,
+   "fi": 1514.407
+  },
+  {
+   "inici": 1521.991,
+   "fi": 1524.991
+  }
+ ]
+}

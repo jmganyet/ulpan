@@ -1,0 +1,517 @@
+{
+ "id": "u07",
+ "num": 7,
+ "titol": "Saps hebreu?",
+ "fitxer": "u07.m4a",
+ "durada": 514.035,
+ "capitols": [
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 0
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 358.215
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 9.708,
+   "he": "",
+   "ca": "Bereixit · Unitat 7 · Saps hebreu?",
+   "capitol": 0
+  },
+  {
+   "inici": 9.708,
+   "fi": 19.3,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 0
+  },
+  {
+   "inici": 19.3,
+   "fi": 34.784,
+   "he": "תֹּאַר / תְּאָרִים",
+   "ca": "adjectiu, adjectius (terme gramatical)",
+   "capitol": 0
+  },
+  {
+   "inici": 34.784,
+   "fi": 50.357,
+   "he": "דֻּגְמָה / דֻּגְמָאוֹת",
+   "ca": "exemple, model; també el plural דֻּגְמוֹת",
+   "capitol": 0
+  },
+  {
+   "inici": 50.357,
+   "fi": 61.638,
+   "he": "לְפִי הַדֻּגְמָה",
+   "ca": "segons el model",
+   "capitol": 0
+  },
+  {
+   "inici": 61.638,
+   "fi": 74.564,
+   "he": "יוֹדֵעַ - לָדַעַת",
+   "ca": "saber",
+   "capitol": 0
+  },
+  {
+   "inici": 74.564,
+   "fi": 85.114,
+   "he": "עוֹד לֹא",
+   "ca": "encara no",
+   "capitol": 0
+  },
+  {
+   "inici": 85.114,
+   "fi": 98.356,
+   "he": "מְדַבֵּר - לְדַבֵּר",
+   "ca": "parlar",
+   "capitol": 0
+  },
+  {
+   "inici": 98.356,
+   "fi": 110.648,
+   "he": "קוֹרֵא - לִקְרוֹא",
+   "ca": "llegir",
+   "capitol": 0
+  },
+  {
+   "inici": 110.648,
+   "fi": 123.653,
+   "he": "מֵבִין - לְהָבִין",
+   "ca": "entendre",
+   "capitol": 0
+  },
+  {
+   "inici": 123.653,
+   "fi": 134.202,
+   "he": "אֵיזֶה",
+   "ca": "quin?",
+   "capitol": 0
+  },
+  {
+   "inici": 134.202,
+   "fi": 144.752,
+   "he": "אֵיזוֹ",
+   "ca": "quina?",
+   "capitol": 0
+  },
+  {
+   "inici": 144.752,
+   "fi": 159.622,
+   "he": "שָׂפָה / שָׂפוֹת",
+   "ca": "llengua, idioma; llengües",
+   "capitol": 0
+  },
+  {
+   "inici": 159.622,
+   "fi": 171.33,
+   "he": "אֵיזוֹ שְׁאֵלָה!",
+   "ca": "quina pregunta!, és clar!",
+   "capitol": 0
+  },
+  {
+   "inici": 171.33,
+   "fi": 181.88,
+   "he": "אִידִישׁ",
+   "ca": "ídix",
+   "capitol": 0
+  },
+  {
+   "inici": 181.88,
+   "fi": 192.667,
+   "he": "פּוֹרְטוּגֶזִית",
+   "ca": "portuguès",
+   "capitol": 0
+  },
+  {
+   "inici": 192.667,
+   "fi": 203.217,
+   "he": "רוּסִית",
+   "ca": "rus",
+   "capitol": 0
+  },
+  {
+   "inici": 203.217,
+   "fi": 213.766,
+   "he": "אַנְגְּלִית",
+   "ca": "anglès",
+   "capitol": 0
+  },
+  {
+   "inici": 213.766,
+   "fi": 224.553,
+   "he": "גֶּרְמָנִית",
+   "ca": "alemany",
+   "capitol": 0
+  },
+  {
+   "inici": 224.553,
+   "fi": 235.103,
+   "he": "צָרְפָתִית",
+   "ca": "francès",
+   "capitol": 0
+  },
+  {
+   "inici": 235.103,
+   "fi": 248.108,
+   "he": "רוֹצֶה - לִרְצוֹת",
+   "ca": "voler",
+   "capitol": 0
+  },
+  {
+   "inici": 248.108,
+   "fi": 260.558,
+   "he": "קָשֶׁה / קָשָׁה",
+   "ca": "difícil",
+   "capitol": 0
+  },
+  {
+   "inici": 260.558,
+   "fi": 274.893,
+   "he": "פִּתְגָּם / פִּתְגָּמִים",
+   "ca": "proverbi, dita",
+   "capitol": 0
+  },
+  {
+   "inici": 274.893,
+   "fi": 286.234,
+   "he": "כָּל הַ...",
+   "ca": "tots els, totes les",
+   "capitol": 0
+  },
+  {
+   "inici": 286.234,
+   "fi": 299.501,
+   "he": "הַתְחָלָה / הַתְחָלוֹת",
+   "ca": "començament",
+   "capitol": 0
+  },
+  {
+   "inici": 299.501,
+   "fi": 313.209,
+   "he": "כָּל הַהַתְחָלוֹת קָשׁוֹת",
+   "ca": "tots els començaments són difícils",
+   "capitol": 0
+  },
+  {
+   "inici": 313.209,
+   "fi": 326.326,
+   "he": "אֶת",
+   "ca": "marca del complement directe definit, no es tradueix",
+   "capitol": 0
+  },
+  {
+   "inici": 326.326,
+   "fi": 337.572,
+   "he": "עֲרָבִית",
+   "ca": "àrab, la llengua",
+   "capitol": 0
+  },
+  {
+   "inici": 337.572,
+   "fi": 348.121,
+   "he": "הַבְחָנָה",
+   "ca": "distinció",
+   "capitol": 0
+  },
+  {
+   "inici": 348.121,
+   "fi": 358.215,
+   "he": "קָפֶה",
+   "ca": "cafè",
+   "capitol": 0
+  },
+  {
+   "inici": 358.215,
+   "fi": 368.431,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 1
+  },
+  {
+   "inici": 368.431,
+   "fi": 375.703,
+   "he": "",
+   "ca": "adjectiu, adjectius (terme gramatical)",
+   "capitol": 1
+  },
+  {
+   "inici": 375.703,
+   "fi": 379.543,
+   "he": "תֹּאַר / תְּאָרִים",
+   "ca": "adjectiu, adjectius (terme gramatical)",
+   "capitol": 1
+  },
+  {
+   "inici": 379.543,
+   "fi": 386.191,
+   "he": "",
+   "ca": "exemple, model; també el plural דֻּגְמוֹת",
+   "capitol": 1
+  },
+  {
+   "inici": 386.191,
+   "fi": 390.247,
+   "he": "דֻּגְמָה / דֻּגְמָאוֹת",
+   "ca": "exemple, model; també el plural דֻּגְמוֹת",
+   "capitol": 1
+  },
+  {
+   "inici": 390.247,
+   "fi": 395.119,
+   "he": "",
+   "ca": "saber",
+   "capitol": 1
+  },
+  {
+   "inici": 395.119,
+   "fi": 398.911,
+   "he": "יוֹדֵעַ - לָדַעַת",
+   "ca": "saber",
+   "capitol": 1
+  },
+  {
+   "inici": 398.911,
+   "fi": 403.783,
+   "he": "",
+   "ca": "parlar",
+   "capitol": 1
+  },
+  {
+   "inici": 403.783,
+   "fi": 407.671,
+   "he": "מְדַבֵּר - לְדַבֵּר",
+   "ca": "parlar",
+   "capitol": 1
+  },
+  {
+   "inici": 407.671,
+   "fi": 412.543,
+   "he": "",
+   "ca": "entendre",
+   "capitol": 1
+  },
+  {
+   "inici": 412.543,
+   "fi": 416.359,
+   "he": "מֵבִין - לְהָבִין",
+   "ca": "entendre",
+   "capitol": 1
+  },
+  {
+   "inici": 416.359,
+   "fi": 421.231,
+   "he": "",
+   "ca": "quina?",
+   "capitol": 1
+  },
+  {
+   "inici": 421.231,
+   "fi": 424.303,
+   "he": "אֵיזוֹ",
+   "ca": "quina?",
+   "capitol": 1
+  },
+  {
+   "inici": 424.303,
+   "fi": 430.255,
+   "he": "",
+   "ca": "quina pregunta!, és clar!",
+   "capitol": 1
+  },
+  {
+   "inici": 430.255,
+   "fi": 433.351,
+   "he": "אֵיזוֹ שְׁאֵלָה!",
+   "ca": "quina pregunta!, és clar!",
+   "capitol": 1
+  },
+  {
+   "inici": 433.351,
+   "fi": 438.223,
+   "he": "",
+   "ca": "portuguès",
+   "capitol": 1
+  },
+  {
+   "inici": 438.223,
+   "fi": 441.367,
+   "he": "פּוֹרְטוּגֶזִית",
+   "ca": "portuguès",
+   "capitol": 1
+  },
+  {
+   "inici": 441.367,
+   "fi": 446.239,
+   "he": "",
+   "ca": "rus",
+   "capitol": 1
+  },
+  {
+   "inici": 446.239,
+   "fi": 449.311,
+   "he": "רוּסִית",
+   "ca": "rus",
+   "capitol": 1
+  },
+  {
+   "inici": 449.311,
+   "fi": 454.183,
+   "he": "",
+   "ca": "alemany",
+   "capitol": 1
+  },
+  {
+   "inici": 454.183,
+   "fi": 457.327,
+   "he": "גֶּרְמָנִית",
+   "ca": "alemany",
+   "capitol": 1
+  },
+  {
+   "inici": 457.327,
+   "fi": 462.199,
+   "he": "",
+   "ca": "voler",
+   "capitol": 1
+  },
+  {
+   "inici": 462.199,
+   "fi": 466.015,
+   "he": "רוֹצֶה - לִרְצוֹת",
+   "ca": "voler",
+   "capitol": 1
+  },
+  {
+   "inici": 466.015,
+   "fi": 471.583,
+   "he": "",
+   "ca": "proverbi, dita",
+   "capitol": 1
+  },
+  {
+   "inici": 471.583,
+   "fi": 475.591,
+   "he": "פִּתְגָּם / פִּתְגָּמִים",
+   "ca": "proverbi, dita",
+   "capitol": 1
+  },
+  {
+   "inici": 475.591,
+   "fi": 480.487,
+   "he": "",
+   "ca": "començament",
+   "capitol": 1
+  },
+  {
+   "inici": 480.487,
+   "fi": 484.375,
+   "he": "הַתְחָלָה / הַתְחָלוֹת",
+   "ca": "començament",
+   "capitol": 1
+  },
+  {
+   "inici": 484.375,
+   "fi": 491.815,
+   "he": "",
+   "ca": "marca del complement directe definit, no es tradueix",
+   "capitol": 1
+  },
+  {
+   "inici": 491.815,
+   "fi": 494.887,
+   "he": "אֶת",
+   "ca": "marca del complement directe definit, no es tradueix",
+   "capitol": 1
+  },
+  {
+   "inici": 494.887,
+   "fi": 499.759,
+   "he": "",
+   "ca": "distinció",
+   "capitol": 1
+  },
+  {
+   "inici": 499.759,
+   "fi": 502.831,
+   "he": "הַבְחָנָה",
+   "ca": "distinció",
+   "capitol": 1
+  },
+  {
+   "inici": 502.831,
+   "fi": 514.035,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 1
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 372.703,
+   "fi": 375.703
+  },
+  {
+   "inici": 383.191,
+   "fi": 386.191
+  },
+  {
+   "inici": 392.119,
+   "fi": 395.119
+  },
+  {
+   "inici": 400.783,
+   "fi": 403.783
+  },
+  {
+   "inici": 409.543,
+   "fi": 412.543
+  },
+  {
+   "inici": 418.231,
+   "fi": 421.231
+  },
+  {
+   "inici": 427.255,
+   "fi": 430.255
+  },
+  {
+   "inici": 435.223,
+   "fi": 438.223
+  },
+  {
+   "inici": 443.239,
+   "fi": 446.239
+  },
+  {
+   "inici": 451.183,
+   "fi": 454.183
+  },
+  {
+   "inici": 459.199,
+   "fi": 462.199
+  },
+  {
+   "inici": 468.583,
+   "fi": 471.583
+  },
+  {
+   "inici": 477.487,
+   "fi": 480.487
+  },
+  {
+   "inici": 488.815,
+   "fi": 491.815
+  },
+  {
+   "inici": 496.759,
+   "fi": 499.759
+  }
+ ]
+}

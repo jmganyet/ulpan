@@ -1,0 +1,560 @@
+{
+ "id": "u10",
+ "num": 10,
+ "titol": "El passat de לִהְיוֹת",
+ "fitxer": "u10.m4a",
+ "durada": 417.242,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 94.092
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 277.094
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 8.46,
+   "he": "",
+   "ca": "Bereixit · Unitat 10 · El passat de לִהְיוֹת",
+   "capitol": 0
+  },
+  {
+   "inici": 8.46,
+   "fi": 15.436,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 15.436,
+   "fi": 21.276,
+   "he": "להיות ב... / להיות אצל...",
+   "ca": "Diàleg: Ser a... / estar a casa de...",
+   "capitol": 0
+  },
+  {
+   "inici": 21.276,
+   "fi": 24.248,
+   "he": "יצחק איפה הָיִיתָ אתמול?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 24.248,
+   "fi": 27.172,
+   "he": "הָיִיתִי בקופת-חולים.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 27.172,
+   "fi": 29.808,
+   "he": "ואיפה הָיְתָה שׂרה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 29.808,
+   "fi": 32.66,
+   "he": "היא הָיְתָה בתל-אביב.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 32.66,
+   "fi": 35.248,
+   "he": "ואיפה היא היום?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 35.248,
+   "fi": 38.772,
+   "he": "היום היא צריכה לִהיות בחיפה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 38.772,
+   "fi": 43.952,
+   "he": "יום לומדים ויומיים לא. כך זה לא יכול לִהיות!",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 43.952,
+   "fi": 48.604,
+   "he": "כן כבר המלט אמר: \"להיות או לא להיות",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 48.604,
+   "fi": 51.144,
+   "he": "זאת השאלה!\"",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 51.144,
+   "fi": 57.024,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 57.024,
+   "fi": 60.796,
+   "he": "יצחק איפה הָיִיתָ אתמול?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 60.796,
+   "fi": 64.52,
+   "he": "הָיִיתִי בקופת-חולים.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 64.52,
+   "fi": 67.956,
+   "he": "ואיפה הָיְתָה שׂרה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 67.956,
+   "fi": 71.608,
+   "he": "היא הָיְתָה בתל-אביב.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 71.608,
+   "fi": 74.996,
+   "he": "ואיפה היא היום?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 74.996,
+   "fi": 79.32,
+   "he": "היום היא צריכה לִהיות בחיפה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 79.32,
+   "fi": 85.3,
+   "he": "יום לומדים ויומיים לא. כך זה לא יכול לִהיות!",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 85.3,
+   "fi": 90.752,
+   "he": "כן כבר המלט אמר: \"להיות או לא להיות",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 90.752,
+   "fi": 94.092,
+   "he": "זאת השאלה!\"",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 94.092,
+   "fi": 103.684,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 103.684,
+   "fi": 116.211,
+   "he": "הָיָה – לִהְיוֹת",
+   "ca": "ser, estar; va ser – ser",
+   "capitol": 1
+  },
+  {
+   "inici": 116.211,
+   "fi": 126.761,
+   "he": "אֶתְמוֹל",
+   "ca": "ahir",
+   "capitol": 1
+  },
+  {
+   "inici": 126.761,
+   "fi": 137.886,
+   "he": "הוֹוֶה",
+   "ca": "present (temps verbal)",
+   "capitol": 1
+  },
+  {
+   "inici": 137.886,
+   "fi": 148.436,
+   "he": "עָבָר",
+   "ca": "passat",
+   "capitol": 1
+  },
+  {
+   "inici": 148.436,
+   "fi": 158.986,
+   "he": "עָתִיד",
+   "ca": "futur",
+   "capitol": 1
+  },
+  {
+   "inici": 158.986,
+   "fi": 172.701,
+   "he": "זְמַן / זְמַנִּים",
+   "ca": "temps, temps verbal",
+   "capitol": 1
+  },
+  {
+   "inici": 172.701,
+   "fi": 184.916,
+   "he": "שִׂיחָה – שִׂיחוֹת",
+   "ca": "conversa, diàleg",
+   "capitol": 1
+  },
+  {
+   "inici": 184.916,
+   "fi": 197.177,
+   "he": "קֻפַּת־חוֹלִים",
+   "ca": "mútua de salut, ambulatori",
+   "capitol": 1
+  },
+  {
+   "inici": 197.177,
+   "fi": 210.383,
+   "he": "יוֹם / יָמִים",
+   "ca": "dia, dies",
+   "capitol": 1
+  },
+  {
+   "inici": 210.383,
+   "fi": 220.957,
+   "he": "יוֹמַיִם",
+   "ca": "dos dies",
+   "capitol": 1
+  },
+  {
+   "inici": 220.957,
+   "fi": 231.61,
+   "he": "שְׁנֵי יָמִים",
+   "ca": "dos dies",
+   "capitol": 1
+  },
+  {
+   "inici": 231.61,
+   "fi": 242.159,
+   "he": "כָּךְ",
+   "ca": "així",
+   "capitol": 1
+  },
+  {
+   "inici": 242.159,
+   "fi": 253.666,
+   "he": "יָכוֹל לִהְיוֹת",
+   "ca": "pot ser, és possible",
+   "capitol": 1
+  },
+  {
+   "inici": 253.666,
+   "fi": 265.824,
+   "he": "אֵצֶל",
+   "ca": "a casa de, amb, al costat de",
+   "capitol": 1
+  },
+  {
+   "inici": 265.824,
+   "fi": 277.094,
+   "he": "שַׁבָּת",
+   "ca": "dissabte, sàbat",
+   "capitol": 1
+  },
+  {
+   "inici": 277.094,
+   "fi": 287.31,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 2
+  },
+  {
+   "inici": 287.31,
+   "fi": 293.526,
+   "he": "",
+   "ca": "ser, estar; va ser – ser",
+   "capitol": 2
+  },
+  {
+   "inici": 293.526,
+   "fi": 296.79,
+   "he": "הָיָה – לִהְיוֹת",
+   "ca": "ser, estar; va ser – ser",
+   "capitol": 2
+  },
+  {
+   "inici": 296.79,
+   "fi": 301.662,
+   "he": "",
+   "ca": "ahir",
+   "capitol": 2
+  },
+  {
+   "inici": 301.662,
+   "fi": 304.734,
+   "he": "אֶתְמוֹל",
+   "ca": "ahir",
+   "capitol": 2
+  },
+  {
+   "inici": 304.734,
+   "fi": 310.182,
+   "he": "",
+   "ca": "present (temps verbal)",
+   "capitol": 2
+  },
+  {
+   "inici": 310.182,
+   "fi": 313.254,
+   "he": "הוֹוֶה",
+   "ca": "present (temps verbal)",
+   "capitol": 2
+  },
+  {
+   "inici": 313.254,
+   "fi": 318.126,
+   "he": "",
+   "ca": "passat",
+   "capitol": 2
+  },
+  {
+   "inici": 318.126,
+   "fi": 321.198,
+   "he": "עָבָר",
+   "ca": "passat",
+   "capitol": 2
+  },
+  {
+   "inici": 321.198,
+   "fi": 326.07,
+   "he": "",
+   "ca": "futur",
+   "capitol": 2
+  },
+  {
+   "inici": 326.07,
+   "fi": 329.142,
+   "he": "עָתִיד",
+   "ca": "futur",
+   "capitol": 2
+  },
+  {
+   "inici": 329.142,
+   "fi": 334.566,
+   "he": "",
+   "ca": "temps, temps verbal",
+   "capitol": 2
+  },
+  {
+   "inici": 334.566,
+   "fi": 338.43,
+   "he": "זְמַן / זְמַנִּים",
+   "ca": "temps, temps verbal",
+   "capitol": 2
+  },
+  {
+   "inici": 338.43,
+   "fi": 344.334,
+   "he": "",
+   "ca": "conversa, diàleg",
+   "capitol": 2
+  },
+  {
+   "inici": 344.334,
+   "fi": 347.598,
+   "he": "שִׂיחָה – שִׂיחוֹת",
+   "ca": "conversa, diàleg",
+   "capitol": 2
+  },
+  {
+   "inici": 347.598,
+   "fi": 352.83,
+   "he": "",
+   "ca": "dia, dies",
+   "capitol": 2
+  },
+  {
+   "inici": 352.83,
+   "fi": 356.598,
+   "he": "יוֹם / יָמִים",
+   "ca": "dia, dies",
+   "capitol": 2
+  },
+  {
+   "inici": 356.598,
+   "fi": 361.494,
+   "he": "",
+   "ca": "dos dies",
+   "capitol": 2
+  },
+  {
+   "inici": 361.494,
+   "fi": 364.566,
+   "he": "יוֹמַיִם",
+   "ca": "dos dies",
+   "capitol": 2
+  },
+  {
+   "inici": 364.566,
+   "fi": 369.462,
+   "he": "",
+   "ca": "dos dies",
+   "capitol": 2
+  },
+  {
+   "inici": 369.462,
+   "fi": 372.558,
+   "he": "שְׁנֵי יָמִים",
+   "ca": "dos dies",
+   "capitol": 2
+  },
+  {
+   "inici": 372.558,
+   "fi": 377.43,
+   "he": "",
+   "ca": "així",
+   "capitol": 2
+  },
+  {
+   "inici": 377.43,
+   "fi": 380.502,
+   "he": "כָּךְ",
+   "ca": "així",
+   "capitol": 2
+  },
+  {
+   "inici": 380.502,
+   "fi": 386.094,
+   "he": "",
+   "ca": "pot ser, és possible",
+   "capitol": 2
+  },
+  {
+   "inici": 386.094,
+   "fi": 389.238,
+   "he": "יָכוֹל לִהְיוֹת",
+   "ca": "pot ser, és possible",
+   "capitol": 2
+  },
+  {
+   "inici": 389.238,
+   "fi": 395.718,
+   "he": "",
+   "ca": "a casa de, amb, al costat de",
+   "capitol": 2
+  },
+  {
+   "inici": 395.718,
+   "fi": 398.79,
+   "he": "אֵצֶל",
+   "ca": "a casa de, amb, al costat de",
+   "capitol": 2
+  },
+  {
+   "inici": 398.79,
+   "fi": 404.382,
+   "he": "",
+   "ca": "dissabte, sàbat",
+   "capitol": 2
+  },
+  {
+   "inici": 404.382,
+   "fi": 407.454,
+   "he": "שַׁבָּת",
+   "ca": "dissabte, sàbat",
+   "capitol": 2
+  },
+  {
+   "inici": 407.454,
+   "fi": 417.242,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 2
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 290.526,
+   "fi": 293.526
+  },
+  {
+   "inici": 298.662,
+   "fi": 301.662
+  },
+  {
+   "inici": 307.182,
+   "fi": 310.182
+  },
+  {
+   "inici": 315.126,
+   "fi": 318.126
+  },
+  {
+   "inici": 323.07,
+   "fi": 326.07
+  },
+  {
+   "inici": 331.566,
+   "fi": 334.566
+  },
+  {
+   "inici": 341.334,
+   "fi": 344.334
+  },
+  {
+   "inici": 349.83,
+   "fi": 352.83
+  },
+  {
+   "inici": 358.494,
+   "fi": 361.494
+  },
+  {
+   "inici": 366.462,
+   "fi": 369.462
+  },
+  {
+   "inici": 374.43,
+   "fi": 377.43
+  },
+  {
+   "inici": 383.094,
+   "fi": 386.094
+  },
+  {
+   "inici": 392.718,
+   "fi": 395.718
+  },
+  {
+   "inici": 401.382,
+   "fi": 404.382
+  }
+ ]
+}

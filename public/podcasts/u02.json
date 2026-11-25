@@ -1,0 +1,1317 @@
+{
+ "id": "u02",
+ "num": 2,
+ "titol": "Demostratius i família",
+ "fitxer": "u02.m4a",
+ "durada": 1230.532,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 151.34
+  },
+  {
+   "titol": "Pregunta i resposta",
+   "desc": "Respon en veu alta abans de la solució",
+   "inici": 619.384
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 1084.12
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 10.404,
+   "he": "",
+   "ca": "Bereixit · Unitat 2 · Demostratius i família",
+   "capitol": 0
+  },
+  {
+   "inici": 10.404,
+   "fi": 17.38,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 17.38,
+   "fi": 21.06,
+   "he": "מה זה?",
+   "ca": "Diàleg: Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 21.06,
+   "fi": 23.432,
+   "he": "מַה זֶּה?",
+   "ca": "Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 23.432,
+   "fi": 25.852,
+   "he": "— זֶה סֵפֶר.",
+   "ca": "— És un llibre.",
+   "capitol": 0
+  },
+  {
+   "inici": 25.852,
+   "fi": 28.44,
+   "he": "— זֶה סֵפֶר קָטָן?",
+   "ca": "— És un llibre petit?",
+   "capitol": 0
+  },
+  {
+   "inici": 28.44,
+   "fi": 31.82,
+   "he": "— לֹא, זֶה סֵפֶר גָּדוֹל.",
+   "ca": "— No, és un llibre gran.",
+   "capitol": 0
+  },
+  {
+   "inici": 31.82,
+   "fi": 34.456,
+   "he": "— הַסֵּפֶר מְעַנְייֵן?",
+   "ca": "— El llibre és interessant?",
+   "capitol": 0
+  },
+  {
+   "inici": 34.456,
+   "fi": 38.196,
+   "he": "— כֵּן, הַסֵּפֶר מְעַנְייֵן מְאוֹד.",
+   "ca": "— Sí, el llibre és molt interessant.",
+   "capitol": 0
+  },
+  {
+   "inici": 38.196,
+   "fi": 44.076,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 44.076,
+   "fi": 49.12,
+   "he": "מַה זֶּה?",
+   "ca": "Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 49.12,
+   "fi": 54.236,
+   "he": "— זֶה סֵפֶר.",
+   "ca": "— És un llibre.",
+   "capitol": 0
+  },
+  {
+   "inici": 54.236,
+   "fi": 59.952,
+   "he": "— זֶה סֵפֶר קָטָן?",
+   "ca": "— És un llibre petit?",
+   "capitol": 0
+  },
+  {
+   "inici": 59.952,
+   "fi": 66.7,
+   "he": "— לֹא, זֶה סֵפֶר גָּדוֹל.",
+   "ca": "— No, és un llibre gran.",
+   "capitol": 0
+  },
+  {
+   "inici": 66.7,
+   "fi": 72.848,
+   "he": "— הַסֵּפֶר מְעַנְייֵן?",
+   "ca": "— El llibre és interessant?",
+   "capitol": 0
+  },
+  {
+   "inici": 72.848,
+   "fi": 80.652,
+   "he": "— כֵּן, הַסֵּפֶר מְעַנְייֵן מְאוֹד.",
+   "ca": "— Sí, el llibre és molt interessant.",
+   "capitol": 0
+  },
+  {
+   "inici": 80.652,
+   "fi": 84.332,
+   "he": "מה זה?",
+   "ca": "Diàleg: Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 84.332,
+   "fi": 86.704,
+   "he": "מַה זֶּה?",
+   "ca": "Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 86.704,
+   "fi": 89.268,
+   "he": "— זֹאת תְּמוּנָה.",
+   "ca": "— És una imatge.",
+   "capitol": 0
+  },
+  {
+   "inici": 89.268,
+   "fi": 91.928,
+   "he": "— זֹאת תְּמוּנָה קְטַנָּה?",
+   "ca": "— És una imatge petita?",
+   "capitol": 0
+  },
+  {
+   "inici": 91.928,
+   "fi": 95.548,
+   "he": "— לֹא, זֹאת לֹא תְּמוּנָה קְטַנָּה.",
+   "ca": "— No, no és una imatge petita.",
+   "capitol": 0
+  },
+  {
+   "inici": 95.548,
+   "fi": 98.448,
+   "he": "זֹאת תְּמוּנָה גְּדוֹלָה.",
+   "ca": "És una imatge gran.",
+   "capitol": 0
+  },
+  {
+   "inici": 98.448,
+   "fi": 100.916,
+   "he": "— הַתְּמוּנָה יָפָה?",
+   "ca": "— La imatge és bonica?",
+   "capitol": 0
+  },
+  {
+   "inici": 100.916,
+   "fi": 103.84,
+   "he": "— כָּכָה - כָּכָה.",
+   "ca": "— Així així.",
+   "capitol": 0
+  },
+  {
+   "inici": 103.84,
+   "fi": 109.72,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 109.72,
+   "fi": 114.764,
+   "he": "מַה זֶּה?",
+   "ca": "Què és això?",
+   "capitol": 0
+  },
+  {
+   "inici": 114.764,
+   "fi": 120.264,
+   "he": "— זֹאת תְּמוּנָה.",
+   "ca": "— És una imatge.",
+   "capitol": 0
+  },
+  {
+   "inici": 120.264,
+   "fi": 126.364,
+   "he": "— זֹאת תְּמוּנָה קְטַנָּה?",
+   "ca": "— És una imatge petita?",
+   "capitol": 0
+  },
+  {
+   "inici": 126.364,
+   "fi": 133.76,
+   "he": "— לֹא, זֹאת לֹא תְּמוּנָה קְטַנָּה.",
+   "ca": "— No, no és una imatge petita.",
+   "capitol": 0
+  },
+  {
+   "inici": 133.76,
+   "fi": 139.86,
+   "he": "זֹאת תְּמוּנָה גְּדוֹלָה.",
+   "ca": "És una imatge gran.",
+   "capitol": 0
+  },
+  {
+   "inici": 139.86,
+   "fi": 145.744,
+   "he": "— הַתְּמוּנָה יָפָה?",
+   "ca": "— La imatge és bonica?",
+   "capitol": 0
+  },
+  {
+   "inici": 145.744,
+   "fi": 151.34,
+   "he": "— כָּכָה - כָּכָה.",
+   "ca": "— Així així.",
+   "capitol": 0
+  },
+  {
+   "inici": 151.34,
+   "fi": 160.932,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 160.932,
+   "fi": 172.01,
+   "he": "זֶה",
+   "ca": "aquest; això",
+   "capitol": 1
+  },
+  {
+   "inici": 172.01,
+   "fi": 182.559,
+   "he": "זֹאת",
+   "ca": "aquesta",
+   "capitol": 1
+  },
+  {
+   "inici": 182.559,
+   "fi": 193.973,
+   "he": "אֵלֶּה",
+   "ca": "aquests, aquestes",
+   "capitol": 1
+  },
+  {
+   "inici": 193.973,
+   "fi": 204.522,
+   "he": "יֶלֶד",
+   "ca": "nen",
+   "capitol": 1
+  },
+  {
+   "inici": 204.522,
+   "fi": 215.072,
+   "he": "יְלָדִים",
+   "ca": "nens",
+   "capitol": 1
+  },
+  {
+   "inici": 215.072,
+   "fi": 225.622,
+   "he": "יַלְדָּה",
+   "ca": "nena",
+   "capitol": 1
+  },
+  {
+   "inici": 225.622,
+   "fi": 236.171,
+   "he": "יְלָדוֹת",
+   "ca": "nenes",
+   "capitol": 1
+  },
+  {
+   "inici": 236.171,
+   "fi": 247.249,
+   "he": "אִישׁ",
+   "ca": "home; persona",
+   "capitol": 1
+  },
+  {
+   "inici": 247.249,
+   "fi": 258.038,
+   "he": "אֲנָשִׁים",
+   "ca": "homes; gent",
+   "capitol": 1
+  },
+  {
+   "inici": 258.038,
+   "fi": 269.38,
+   "he": "אִשָּׁה",
+   "ca": "dona; esposa",
+   "capitol": 1
+  },
+  {
+   "inici": 269.38,
+   "fi": 279.929,
+   "he": "נָשִׁים",
+   "ca": "dones",
+   "capitol": 1
+  },
+  {
+   "inici": 279.929,
+   "fi": 290.863,
+   "he": "גָּדוֹל",
+   "ca": "gran (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 290.863,
+   "fi": 301.701,
+   "he": "גְּדוֹלָה",
+   "ca": "gran (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 301.701,
+   "fi": 312.25,
+   "he": "קָטָן",
+   "ca": "petit",
+   "capitol": 1
+  },
+  {
+   "inici": 312.25,
+   "fi": 322.8,
+   "he": "קְטַנָּה",
+   "ca": "petita",
+   "capitol": 1
+  },
+  {
+   "inici": 322.8,
+   "fi": 333.349,
+   "he": "מַה?",
+   "ca": "què?",
+   "capitol": 1
+  },
+  {
+   "inici": 333.349,
+   "fi": 343.899,
+   "he": "סֵפֶר",
+   "ca": "llibre",
+   "capitol": 1
+  },
+  {
+   "inici": 343.899,
+   "fi": 354.449,
+   "he": "סְפָרִים",
+   "ca": "llibres",
+   "capitol": 1
+  },
+  {
+   "inici": 354.449,
+   "fi": 365.862,
+   "he": "מְעַנְיֵן",
+   "ca": "interessant (masc.)",
+   "capitol": 1
+  },
+  {
+   "inici": 365.862,
+   "fi": 377.187,
+   "he": "מְעַנְיֶנֶת",
+   "ca": "interessant (fem.)",
+   "capitol": 1
+  },
+  {
+   "inici": 377.187,
+   "fi": 389.176,
+   "he": "תְּמוּנָה",
+   "ca": "imatge, foto; quadre",
+   "capitol": 1
+  },
+  {
+   "inici": 389.176,
+   "fi": 401.19,
+   "he": "תְּמוּנוֹת",
+   "ca": "imatges, fotos; quadres",
+   "capitol": 1
+  },
+  {
+   "inici": 401.19,
+   "fi": 412.316,
+   "he": "יָפֶה",
+   "ca": "bonic; maco",
+   "capitol": 1
+  },
+  {
+   "inici": 412.316,
+   "fi": 423.537,
+   "he": "יָפָה",
+   "ca": "bonica; maca",
+   "capitol": 1
+  },
+  {
+   "inici": 423.537,
+   "fi": 434.879,
+   "he": "כָּכָה-כָּכָה",
+   "ca": "així així, regular",
+   "capitol": 1
+  },
+  {
+   "inici": 434.879,
+   "fi": 445.428,
+   "he": "בַּעַל",
+   "ca": "marit",
+   "capitol": 1
+  },
+  {
+   "inici": 445.428,
+   "fi": 456.386,
+   "he": "אַבָּא",
+   "ca": "pare, papa",
+   "capitol": 1
+  },
+  {
+   "inici": 456.386,
+   "fi": 467.44,
+   "he": "אִמָּא",
+   "ca": "mare, mama",
+   "capitol": 1
+  },
+  {
+   "inici": 467.44,
+   "fi": 478.997,
+   "he": "הוֹרִים",
+   "ca": "pares (el pare i la mare)",
+   "capitol": 1
+  },
+  {
+   "inici": 478.997,
+   "fi": 489.547,
+   "he": "בַּת",
+   "ca": "filla",
+   "capitol": 1
+  },
+  {
+   "inici": 489.547,
+   "fi": 500.096,
+   "he": "בָּנוֹת",
+   "ca": "filles",
+   "capitol": 1
+  },
+  {
+   "inici": 500.096,
+   "fi": 510.646,
+   "he": "בֵּן",
+   "ca": "fill",
+   "capitol": 1
+  },
+  {
+   "inici": 510.646,
+   "fi": 521.195,
+   "he": "בָּנִים",
+   "ca": "fills",
+   "capitol": 1
+  },
+  {
+   "inici": 521.195,
+   "fi": 531.745,
+   "he": "אָחוֹת",
+   "ca": "germana",
+   "capitol": 1
+  },
+  {
+   "inici": 531.745,
+   "fi": 542.295,
+   "he": "אֲחָיוֹת",
+   "ca": "germanes",
+   "capitol": 1
+  },
+  {
+   "inici": 542.295,
+   "fi": 552.844,
+   "he": "אָח",
+   "ca": "germà",
+   "capitol": 1
+  },
+  {
+   "inici": 552.844,
+   "fi": 563.394,
+   "he": "אַחִים",
+   "ca": "germans",
+   "capitol": 1
+  },
+  {
+   "inici": 563.394,
+   "fi": 573.943,
+   "he": "מִשְׁפָּחָה",
+   "ca": "família",
+   "capitol": 1
+  },
+  {
+   "inici": 573.943,
+   "fi": 584.493,
+   "he": "מִשְׁפָּחוֹת",
+   "ca": "famílies",
+   "capitol": 1
+  },
+  {
+   "inici": 584.493,
+   "fi": 595.811,
+   "he": "מִשְׁפַּחַת ...",
+   "ca": "la família (de)…",
+   "capitol": 1
+  },
+  {
+   "inici": 595.811,
+   "fi": 607.495,
+   "he": "בְּבַקָּשָׁה",
+   "ca": "si us plau; té, aquí té",
+   "capitol": 1
+  },
+  {
+   "inici": 607.495,
+   "fi": 619.384,
+   "he": "בְּבַקָּשָׁה לְהַכִּיר",
+   "ca": "us presento…",
+   "capitol": 1
+  },
+  {
+   "inici": 619.384,
+   "fi": 629.384,
+   "he": "",
+   "ca": "Pregunta i resposta",
+   "capitol": 2
+  },
+  {
+   "inici": 629.384,
+   "fi": 638.132,
+   "he": "יִצְחָק.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 638.132,
+   "fi": 646.188,
+   "he": "מִי זֶה? — יִצְחָק.",
+   "ca": "És? — L'Itshak.",
+   "capitol": 2
+  },
+  {
+   "inici": 646.188,
+   "fi": 654.936,
+   "he": "תַּלְמִיד.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 654.936,
+   "fi": 662.608,
+   "he": "מַה הוּא? — תַּלְמִיד.",
+   "ca": "És? — Alumne.",
+   "capitol": 2
+  },
+  {
+   "inici": 662.608,
+   "fi": 671.356,
+   "he": "שָׂרָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 671.356,
+   "fi": 679.1,
+   "he": "מִי הִיא? — שָׂרָה.",
+   "ca": "És? — La Sara.",
+   "capitol": 2
+  },
+  {
+   "inici": 679.1,
+   "fi": 687.944,
+   "he": "זֹאת תְּמוּנָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 687.944,
+   "fi": 696.84,
+   "he": "מַה זֶה? — זֹאת תְּמוּנָה.",
+   "ca": "És això? — És una imatge.",
+   "capitol": 2
+  },
+  {
+   "inici": 696.84,
+   "fi": 705.588,
+   "he": "רוֹבֶּרְטוֹ.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 705.588,
+   "fi": 714.316,
+   "he": "מִי תַּלְמִיד? — רוֹבֶּרְטוֹ.",
+   "ca": "És alumne? — En Roberto.",
+   "capitol": 2
+  },
+  {
+   "inici": 714.316,
+   "fi": 723.064,
+   "he": "יוֹסֵף.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 723.064,
+   "fi": 731.6,
+   "he": "מִי מוֹרֶה? — יוֹסֵף.",
+   "ca": "És mestre? — El Iossef.",
+   "capitol": 2
+  },
+  {
+   "inici": 731.6,
+   "fi": 740.828,
+   "he": "הַסֵּפֶר שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 740.828,
+   "fi": 750.3,
+   "he": "מַה זֶה? — הַסֵּפֶר שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "És això? — El llibre d'en Roberto.",
+   "capitol": 2
+  },
+  {
+   "inici": 750.3,
+   "fi": 759.312,
+   "he": "אַבָּא שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 759.312,
+   "fi": 768.184,
+   "he": "מִי זֶה? — אַבָּא שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "És? — El pare d'en Roberto.",
+   "capitol": 2
+  },
+  {
+   "inici": 768.184,
+   "fi": 777.292,
+   "he": "הָאָחוֹת שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 777.292,
+   "fi": 786.644,
+   "he": "מִי זֹאת? — הָאָחוֹת שֶׁל רוֹבֶּרְטוֹ.",
+   "ca": "És? — La germana d'en Roberto.",
+   "capitol": 2
+  },
+  {
+   "inici": 786.644,
+   "fi": 794.864,
+   "he": "",
+   "ca": "És un llibre interessant.",
+   "capitol": 2
+  },
+  {
+   "inici": 794.864,
+   "fi": 798.32,
+   "he": "זֶה סֵפֶר מְעַנְייֵן",
+   "ca": "És un llibre interessant.",
+   "capitol": 2
+  },
+  {
+   "inici": 798.32,
+   "fi": 810.924,
+   "he": "הוּא יֶלֶד יָפֶה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 810.924,
+   "fi": 814.164,
+   "he": "הִיא יַלְדָּה יָפָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 814.164,
+   "fi": 826.768,
+   "he": "הוּא יֶלֶד יָפֶה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 826.768,
+   "fi": 830.128,
+   "he": "הֵם יְלָדִים יָפִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 830.128,
+   "fi": 842.732,
+   "he": "הוּא יֶלֶד יָפֶה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 842.732,
+   "fi": 846.14,
+   "he": "הֵן יְלָדוֹת יָפוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 846.14,
+   "fi": 860.064,
+   "he": "הִיא לֹא יָפָה, אֲבָל הִיא מְעַנְייֶנֶת.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 860.064,
+   "fi": 864.648,
+   "he": "הֵן לֹא יָפוֹת, אֲבָל הֵן מְעַנְייְנוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 864.648,
+   "fi": 878.572,
+   "he": "הִיא לֹא יָפָה, אֲבָל הִיא מְעַנְייֶנֶת.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 878.572,
+   "fi": 882.772,
+   "he": "הוּא לֹא יָפֶה, אֲבָל הוּא מְעַנְייֵן.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 882.772,
+   "fi": 895.976,
+   "he": "הִיא אִישָּׁה מְעַנְייֶנֶת.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 895.976,
+   "fi": 900.2,
+   "he": "צִפּוֹרָה וְשָׂרָה נָשִׁים מְעַנְייְנוֹת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 900.2,
+   "fi": 913.188,
+   "he": "הִיא אִישָּׁה מְעַנְייֶנֶת.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 913.188,
+   "fi": 916.812,
+   "he": "הֵם אֲנָשִׁים מְעַנְייְנִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 916.812,
+   "fi": 929.8,
+   "he": "הִיא אִישָּׁה מְעַנְייֶנֶת.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 929.8,
+   "fi": 933.04,
+   "he": "הוּא אִישׁ מְעַנְייֵן.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 933.04,
+   "fi": 941.236,
+   "he": "",
+   "ca": "És el germà de la Sara.",
+   "capitol": 2
+  },
+  {
+   "inici": 941.236,
+   "fi": 944.5,
+   "he": "הוּא הָאָח שֶׁל שָׂרָה",
+   "ca": "És el germà de la Sara.",
+   "capitol": 2
+  },
+  {
+   "inici": 944.5,
+   "fi": 953.152,
+   "he": "",
+   "ca": "La filla de l'Itshak és bonica.",
+   "capitol": 2
+  },
+  {
+   "inici": 953.152,
+   "fi": 956.632,
+   "he": "הַבַּת שֶׁל יִצְחָק יָפָה",
+   "ca": "La filla de l'Itshak és bonica.",
+   "capitol": 2
+  },
+  {
+   "inici": 956.632,
+   "fi": 969.74,
+   "he": "הַבַּעַל שֶׁל שָׂרָה יָפֶה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 969.74,
+   "fi": 973.58,
+   "he": "הַיְּלָדִים שֶׁל שָׂרָה יָפִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 973.58,
+   "fi": 994.948,
+   "he": "מַה זֶּה? — זֶה סֵפֶר. — זֶה סֵפֶר קָטָן? — לֹא, זֶה סֵפֶר גָּדוֹל. — הַסֵּפֶר מְעַנְייֵן? — כֵּן, הַסֵּפֶר מְעַנְייֵן מְאוֹד.",
+   "ca": "Com és el llibre?",
+   "capitol": 2
+  },
+  {
+   "inici": 994.948,
+   "fi": 998.764,
+   "he": "",
+   "ca": "Com és el llibre? Gran i molt interessant.",
+   "capitol": 2
+  },
+  {
+   "inici": 998.764,
+   "fi": 1016.892,
+   "he": "לֹא, זֹאת לֹא תְּמוּנָה קְטַנָּה. זֹאת תְּמוּנָה גְּדוֹלָה. — הַתְּמוּנָה יָפָה? — כָּכָה - כָּכָה.",
+   "ca": "La imatge és bonica?",
+   "capitol": 2
+  },
+  {
+   "inici": 1016.892,
+   "fi": 1019.964,
+   "he": "",
+   "ca": "La imatge és bonica? Així així.",
+   "capitol": 2
+  },
+  {
+   "inici": 1019.964,
+   "fi": 1043.54,
+   "he": "הֵם רוֹבֶּרְטוֹ וְאֶסְתֵּר. אֵלֶּה הַיְּלָדִים שֶׁל שָׂרָה וְיִצְחָק. אֶסְתֵּר - בַּת. הִיא הַבַּת שֶׁל שָׂרָה וְיִצְחָק. רוֹבֶּרְטוֹ - בֵּן. הוּא הַבֵּן שֶׁל שָׂרָה וְיִצְחָק.",
+   "ca": "Qui és l'Ester?",
+   "capitol": 2
+  },
+  {
+   "inici": 1043.54,
+   "fi": 1047.764,
+   "he": "",
+   "ca": "Qui és l'Ester? La filla de la Sara i l'Itshak.",
+   "capitol": 2
+  },
+  {
+   "inici": 1047.764,
+   "fi": 1068.988,
+   "he": "שָׂרָה, יִצְחָק, אֶסְתֵּר וְרוֹבֶּרְטוֹ - מִשְׁפָּחָה. זֹאת מִשְׁפַּחַת לֵוִי. זֹאת מִשְׁפָּחָה שֶׁל עוֹלִים. זֹאת מִשְׁפָּחָה שֶׁל עוֹלִים חֲדָשִׁים מִבְּרָזִיל.",
+   "ca": "D'on és la família Leví?",
+   "capitol": 2
+  },
+  {
+   "inici": 1068.988,
+   "fi": 1072.084,
+   "he": "",
+   "ca": "D'on és la família Leví? Del Brasil.",
+   "capitol": 2
+  },
+  {
+   "inici": 1072.084,
+   "fi": 1080.592,
+   "he": "",
+   "ca": "Aquestes són nenes petites.",
+   "capitol": 2
+  },
+  {
+   "inici": 1080.592,
+   "fi": 1084.12,
+   "he": "אֵלֶּה יְלָדוֹת קְטַנּוֹת",
+   "ca": "Aquestes són nenes petites.",
+   "capitol": 2
+  },
+  {
+   "inici": 1084.12,
+   "fi": 1094.336,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 3
+  },
+  {
+   "inici": 1094.336,
+   "fi": 1099.736,
+   "he": "",
+   "ca": "aquest; això",
+   "capitol": 3
+  },
+  {
+   "inici": 1099.736,
+   "fi": 1102.808,
+   "he": "זֶה",
+   "ca": "aquest; això",
+   "capitol": 3
+  },
+  {
+   "inici": 1102.808,
+   "fi": 1108.544,
+   "he": "",
+   "ca": "aquests, aquestes",
+   "capitol": 3
+  },
+  {
+   "inici": 1108.544,
+   "fi": 1111.616,
+   "he": "אֵלֶּה",
+   "ca": "aquests, aquestes",
+   "capitol": 3
+  },
+  {
+   "inici": 1111.616,
+   "fi": 1116.488,
+   "he": "",
+   "ca": "nena",
+   "capitol": 3
+  },
+  {
+   "inici": 1116.488,
+   "fi": 1119.56,
+   "he": "יַלְדָּה",
+   "ca": "nena",
+   "capitol": 3
+  },
+  {
+   "inici": 1119.56,
+   "fi": 1124.672,
+   "he": "",
+   "ca": "homes; gent",
+   "capitol": 3
+  },
+  {
+   "inici": 1124.672,
+   "fi": 1127.744,
+   "he": "אֲנָשִׁים",
+   "ca": "homes; gent",
+   "capitol": 3
+  },
+  {
+   "inici": 1127.744,
+   "fi": 1133,
+   "he": "",
+   "ca": "gran (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1133,
+   "fi": 1136.072,
+   "he": "גָּדוֹל",
+   "ca": "gran (masc.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1136.072,
+   "fi": 1140.944,
+   "he": "",
+   "ca": "petita",
+   "capitol": 3
+  },
+  {
+   "inici": 1140.944,
+   "fi": 1144.016,
+   "he": "קְטַנָּה",
+   "ca": "petita",
+   "capitol": 3
+  },
+  {
+   "inici": 1144.016,
+   "fi": 1148.888,
+   "he": "",
+   "ca": "llibre",
+   "capitol": 3
+  },
+  {
+   "inici": 1148.888,
+   "fi": 1151.96,
+   "he": "סֵפֶר",
+   "ca": "llibre",
+   "capitol": 3
+  },
+  {
+   "inici": 1151.96,
+   "fi": 1157.528,
+   "he": "",
+   "ca": "interessant (fem.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1157.528,
+   "fi": 1160.624,
+   "he": "מְעַנְיֶנֶת",
+   "ca": "interessant (fem.)",
+   "capitol": 3
+  },
+  {
+   "inici": 1160.624,
+   "fi": 1166.072,
+   "he": "",
+   "ca": "bonic; maco",
+   "capitol": 3
+  },
+  {
+   "inici": 1166.072,
+   "fi": 1169.144,
+   "he": "יָפֶה",
+   "ca": "bonic; maco",
+   "capitol": 3
+  },
+  {
+   "inici": 1169.144,
+   "fi": 1174.016,
+   "he": "",
+   "ca": "marit",
+   "capitol": 3
+  },
+  {
+   "inici": 1174.016,
+   "fi": 1177.088,
+   "he": "בַּעַל",
+   "ca": "marit",
+   "capitol": 3
+  },
+  {
+   "inici": 1177.088,
+   "fi": 1182.968,
+   "he": "",
+   "ca": "pares (el pare i la mare)",
+   "capitol": 3
+  },
+  {
+   "inici": 1182.968,
+   "fi": 1186.04,
+   "he": "הוֹרִים",
+   "ca": "pares (el pare i la mare)",
+   "capitol": 3
+  },
+  {
+   "inici": 1186.04,
+   "fi": 1190.912,
+   "he": "",
+   "ca": "filles",
+   "capitol": 3
+  },
+  {
+   "inici": 1190.912,
+   "fi": 1193.984,
+   "he": "בָּנוֹת",
+   "ca": "filles",
+   "capitol": 3
+  },
+  {
+   "inici": 1193.984,
+   "fi": 1198.856,
+   "he": "",
+   "ca": "germana",
+   "capitol": 3
+  },
+  {
+   "inici": 1198.856,
+   "fi": 1201.928,
+   "he": "אָחוֹת",
+   "ca": "germana",
+   "capitol": 3
+  },
+  {
+   "inici": 1201.928,
+   "fi": 1206.8,
+   "he": "",
+   "ca": "germans",
+   "capitol": 3
+  },
+  {
+   "inici": 1206.8,
+   "fi": 1209.872,
+   "he": "אַחִים",
+   "ca": "germans",
+   "capitol": 3
+  },
+  {
+   "inici": 1209.872,
+   "fi": 1215.512,
+   "he": "",
+   "ca": "la família (de)…",
+   "capitol": 3
+  },
+  {
+   "inici": 1215.512,
+   "fi": 1218.584,
+   "he": "מִשְׁפַּחַת ...",
+   "ca": "la família (de)…",
+   "capitol": 3
+  },
+  {
+   "inici": 1218.584,
+   "fi": 1230.532,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 3
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 635.132,
+   "fi": 638.132
+  },
+  {
+   "inici": 651.936,
+   "fi": 654.936
+  },
+  {
+   "inici": 668.356,
+   "fi": 671.356
+  },
+  {
+   "inici": 684.944,
+   "fi": 687.944
+  },
+  {
+   "inici": 702.588,
+   "fi": 705.588
+  },
+  {
+   "inici": 720.064,
+   "fi": 723.064
+  },
+  {
+   "inici": 737.828,
+   "fi": 740.828
+  },
+  {
+   "inici": 756.312,
+   "fi": 759.312
+  },
+  {
+   "inici": 774.292,
+   "fi": 777.292
+  },
+  {
+   "inici": 791.864,
+   "fi": 794.864
+  },
+  {
+   "inici": 807.924,
+   "fi": 810.924
+  },
+  {
+   "inici": 823.768,
+   "fi": 826.768
+  },
+  {
+   "inici": 839.732,
+   "fi": 842.732
+  },
+  {
+   "inici": 857.064,
+   "fi": 860.064
+  },
+  {
+   "inici": 875.572,
+   "fi": 878.572
+  },
+  {
+   "inici": 892.976,
+   "fi": 895.976
+  },
+  {
+   "inici": 910.188,
+   "fi": 913.188
+  },
+  {
+   "inici": 926.8,
+   "fi": 929.8
+  },
+  {
+   "inici": 938.236,
+   "fi": 941.236
+  },
+  {
+   "inici": 950.152,
+   "fi": 953.152
+  },
+  {
+   "inici": 966.74,
+   "fi": 969.74
+  },
+  {
+   "inici": 991.948,
+   "fi": 994.948
+  },
+  {
+   "inici": 1013.892,
+   "fi": 1016.892
+  },
+  {
+   "inici": 1040.54,
+   "fi": 1043.54
+  },
+  {
+   "inici": 1065.988,
+   "fi": 1068.988
+  },
+  {
+   "inici": 1077.592,
+   "fi": 1080.592
+  },
+  {
+   "inici": 1096.736,
+   "fi": 1099.736
+  },
+  {
+   "inici": 1105.544,
+   "fi": 1108.544
+  },
+  {
+   "inici": 1113.488,
+   "fi": 1116.488
+  },
+  {
+   "inici": 1121.672,
+   "fi": 1124.672
+  },
+  {
+   "inici": 1130,
+   "fi": 1133
+  },
+  {
+   "inici": 1137.944,
+   "fi": 1140.944
+  },
+  {
+   "inici": 1145.888,
+   "fi": 1148.888
+  },
+  {
+   "inici": 1154.528,
+   "fi": 1157.528
+  },
+  {
+   "inici": 1163.072,
+   "fi": 1166.072
+  },
+  {
+   "inici": 1171.016,
+   "fi": 1174.016
+  },
+  {
+   "inici": 1179.968,
+   "fi": 1182.968
+  },
+  {
+   "inici": 1187.912,
+   "fi": 1190.912
+  },
+  {
+   "inici": 1195.856,
+   "fi": 1198.856
+  },
+  {
+   "inici": 1203.8,
+   "fi": 1206.8
+  },
+  {
+   "inici": 1212.512,
+   "fi": 1215.512
+  }
+ ]
+}

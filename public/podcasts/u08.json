@@ -1,0 +1,795 @@
+{
+ "id": "u08",
+ "num": 8,
+ "titol": "L'infinitiu i els verbs modals",
+ "fitxer": "u08.m4a",
+ "durada": 811.355,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 105.9
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 660.503
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 10.836,
+   "he": "",
+   "ca": "Bereixit · Unitat 8 · L'infinitiu i els verbs modals",
+   "capitol": 0
+  },
+  {
+   "inici": 10.836,
+   "fi": 17.812,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 17.812,
+   "fi": 21.444,
+   "he": "הִיא לא יְכוֹלָה לַעֲבוֹד.",
+   "ca": "Diàleg: No pot treballar",
+   "capitol": 0
+  },
+  {
+   "inici": 21.444,
+   "fi": 25.112,
+   "he": "רחל, את הולכת לעבודה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 25.112,
+   "fi": 34.348,
+   "he": "עכשיו אני לא יכולה ללכת לעבודה. אני חולה. היום אני לא עובדת. ואתה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 34.348,
+   "fi": 37.056,
+   "he": "אני הולך לעבודה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 37.056,
+   "fi": 39.62,
+   "he": "אתה אוהב לעבוד?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 39.62,
+   "fi": 45.928,
+   "he": "אני לא אוהב לעבוד, אבל אין ברירה. אני צריך לעבוד.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 45.928,
+   "fi": 48.876,
+   "he": "גם אני צריכה לעבוד.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 48.876,
+   "fi": 51.656,
+   "he": "ואת רוצה לעבוד?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 51.656,
+   "fi": 57.532,
+   "he": "אני רוצה לעבוד, אני אוהבת לעבוד, אבל אני לא יכולה....",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 57.532,
+   "fi": 63.412,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 63.412,
+   "fi": 67.88,
+   "he": "רחל, את הולכת לעבודה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 67.88,
+   "fi": 77.916,
+   "he": "עכשיו אני לא יכולה ללכת לעבודה. אני חולה. היום אני לא עובדת. ואתה?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 77.916,
+   "fi": 81.424,
+   "he": "אני הולך לעבודה.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 81.424,
+   "fi": 84.788,
+   "he": "אתה אוהב לעבוד?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 84.788,
+   "fi": 91.896,
+   "he": "אני לא אוהב לעבוד, אבל אין ברירה. אני צריך לעבוד.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 91.896,
+   "fi": 95.644,
+   "he": "גם אני צריכה לעבוד.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 95.644,
+   "fi": 99.224,
+   "he": "ואת רוצה לעבוד?",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 99.224,
+   "fi": 105.9,
+   "he": "אני רוצה לעבוד, אני אוהבת לעבוד, אבל אני לא יכולה....",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 105.9,
+   "fi": 115.492,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 115.492,
+   "fi": 128.97,
+   "he": "שֵׁם הַפּוֹעַל",
+   "ca": "infinitiu; lit. «el nom del verb»",
+   "capitol": 1
+  },
+  {
+   "inici": 128.97,
+   "fi": 140.719,
+   "he": "בָּא – לָבוֹא",
+   "ca": "venir: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 140.719,
+   "fi": 154.35,
+   "he": "כּוֹתֵב – לִכְתּוֹב",
+   "ca": "escriure: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 154.35,
+   "fi": 167.703,
+   "he": "עוֹמֵד – לַעֲמוֹד",
+   "ca": "estar dret: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 167.703,
+   "fi": 180.655,
+   "he": "הוֹלֵךְ – לָלֶכֶת",
+   "ca": "anar: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 180.655,
+   "fi": 194.968,
+   "he": "יוֹשֵׁב – לָשֶׁבֶת",
+   "ca": "seure, estar assegut: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 194.968,
+   "fi": 209.9,
+   "he": "אוֹמֵר – לוֹמַר / לֶאֱמוֹר",
+   "ca": "dir: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 209.9,
+   "fi": 221.362,
+   "he": "לְמַד!",
+   "ca": "aprèn!, estudia!",
+   "capitol": 1
+  },
+  {
+   "inici": 221.362,
+   "fi": 234.366,
+   "he": "וְכוּ׳ (וְכוּלֵי)",
+   "ca": "etcètera",
+   "capitol": 1
+  },
+  {
+   "inici": 234.366,
+   "fi": 245.18,
+   "he": "אֵילוּ",
+   "ca": "quins, quines",
+   "capitol": 1
+  },
+  {
+   "inici": 245.18,
+   "fi": 255.73,
+   "he": "צָרְפַת",
+   "ca": "França",
+   "capitol": 1
+  },
+  {
+   "inici": 255.73,
+   "fi": 266.279,
+   "he": "מִצְרַיִם",
+   "ca": "Egipte",
+   "capitol": 1
+  },
+  {
+   "inici": 266.279,
+   "fi": 276.829,
+   "he": "אוֹסְטְרַלְיָה",
+   "ca": "Austràlia",
+   "capitol": 1
+  },
+  {
+   "inici": 276.829,
+   "fi": 287.378,
+   "he": "יָוָן",
+   "ca": "Grècia",
+   "capitol": 1
+  },
+  {
+   "inici": 287.378,
+   "fi": 297.928,
+   "he": "יְוָנִית",
+   "ca": "grec",
+   "capitol": 1
+  },
+  {
+   "inici": 297.928,
+   "fi": 308.477,
+   "he": "אִיטַלְיָה",
+   "ca": "Itàlia",
+   "capitol": 1
+  },
+  {
+   "inici": 308.477,
+   "fi": 319.027,
+   "he": "אִיטַלְקִית",
+   "ca": "italià",
+   "capitol": 1
+  },
+  {
+   "inici": 319.027,
+   "fi": 329.577,
+   "he": "יַפָּן",
+   "ca": "Japó",
+   "capitol": 1
+  },
+  {
+   "inici": 329.577,
+   "fi": 340.126,
+   "he": "יַפָּנִית",
+   "ca": "japonès",
+   "capitol": 1
+  },
+  {
+   "inici": 340.126,
+   "fi": 350.676,
+   "he": "גֶּרְמַנְיָה",
+   "ca": "Alemanya",
+   "capitol": 1
+  },
+  {
+   "inici": 350.676,
+   "fi": 361.225,
+   "he": "סְפָרַד",
+   "ca": "Espanya",
+   "capitol": 1
+  },
+  {
+   "inici": 361.225,
+   "fi": 372.013,
+   "he": "סְפָרַדִּית",
+   "ca": "castellà",
+   "capitol": 1
+  },
+  {
+   "inici": 372.013,
+   "fi": 382.562,
+   "he": "הוֹלַנְד",
+   "ca": "Holanda",
+   "capitol": 1
+  },
+  {
+   "inici": 382.562,
+   "fi": 393.256,
+   "he": "הוֹלַנְדִּית",
+   "ca": "neerlandès",
+   "capitol": 1
+  },
+  {
+   "inici": 393.256,
+   "fi": 403.805,
+   "he": "סִין",
+   "ca": "Xina",
+   "capitol": 1
+  },
+  {
+   "inici": 403.805,
+   "fi": 414.355,
+   "he": "סִינִית",
+   "ca": "xinès",
+   "capitol": 1
+  },
+  {
+   "inici": 414.355,
+   "fi": 424.904,
+   "he": "הוּנְגַרְיָה",
+   "ca": "Hongria",
+   "capitol": 1
+  },
+  {
+   "inici": 424.904,
+   "fi": 435.454,
+   "he": "הוּנְגָרִית",
+   "ca": "hongarès",
+   "capitol": 1
+  },
+  {
+   "inici": 435.454,
+   "fi": 446.004,
+   "he": "פּוֹלִין",
+   "ca": "Polònia",
+   "capitol": 1
+  },
+  {
+   "inici": 446.004,
+   "fi": 456.553,
+   "he": "פּוֹלָנִית",
+   "ca": "polonès",
+   "capitol": 1
+  },
+  {
+   "inici": 456.553,
+   "fi": 467.103,
+   "he": "רוֹמַנְיָה",
+   "ca": "Romania",
+   "capitol": 1
+  },
+  {
+   "inici": 467.103,
+   "fi": 477.652,
+   "he": "רוֹמָנִית",
+   "ca": "romanès",
+   "capitol": 1
+  },
+  {
+   "inici": 477.652,
+   "fi": 488.202,
+   "he": "שְׁוֶודְיָה",
+   "ca": "Suècia",
+   "capitol": 1
+  },
+  {
+   "inici": 488.202,
+   "fi": 498.752,
+   "he": "שְׁוֶודִית",
+   "ca": "suec",
+   "capitol": 1
+  },
+  {
+   "inici": 498.752,
+   "fi": 509.301,
+   "he": "טוּרְקִיָּה",
+   "ca": "Turquia",
+   "capitol": 1
+  },
+  {
+   "inici": 509.301,
+   "fi": 519.851,
+   "he": "טוּרְקִית",
+   "ca": "turc",
+   "capitol": 1
+  },
+  {
+   "inici": 519.851,
+   "fi": 533.95,
+   "he": "אוֹהֵב – לֶאֱהוֹב",
+   "ca": "agradar, estimar: present – infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 533.95,
+   "fi": 547.173,
+   "he": "צָרִיךְ / צְרִיכָה",
+   "ca": "haver de, caldre",
+   "capitol": 1
+  },
+  {
+   "inici": 547.173,
+   "fi": 561.33,
+   "he": "בְּרֵירָה / בְּרֵירוֹת",
+   "ca": "opció, alternativa",
+   "capitol": 1
+  },
+  {
+   "inici": 561.33,
+   "fi": 572.384,
+   "he": "אֵין בְּרֵירָה",
+   "ca": "no hi ha més remei",
+   "capitol": 1
+  },
+  {
+   "inici": 572.384,
+   "fi": 584.992,
+   "he": "יָכוֹל / יְכוֹלָה",
+   "ca": "poder",
+   "capitol": 1
+  },
+  {
+   "inici": 584.992,
+   "fi": 595.542,
+   "he": "חוֹלֶה",
+   "ca": "malalt",
+   "capitol": 1
+  },
+  {
+   "inici": 595.542,
+   "fi": 606.091,
+   "he": "חוֹלָה",
+   "ca": "malalta",
+   "capitol": 1
+  },
+  {
+   "inici": 606.091,
+   "fi": 616.641,
+   "he": "הַיּוֹם",
+   "ca": "avui",
+   "capitol": 1
+  },
+  {
+   "inici": 616.641,
+   "fi": 627.191,
+   "he": "טוּר",
+   "ca": "columna",
+   "capitol": 1
+  },
+  {
+   "inici": 627.191,
+   "fi": 637.74,
+   "he": "טוּרִים",
+   "ca": "columnes",
+   "capitol": 1
+  },
+  {
+   "inici": 637.74,
+   "fi": 649.449,
+   "he": "הוֹסֵף ל...!",
+   "ca": "afegeix a...!",
+   "capitol": 1
+  },
+  {
+   "inici": 649.449,
+   "fi": 660.503,
+   "he": "כַּמָּה",
+   "ca": "uns quants; quant?",
+   "capitol": 1
+  },
+  {
+   "inici": 660.503,
+   "fi": 670.719,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 2
+  },
+  {
+   "inici": 670.719,
+   "fi": 678.519,
+   "he": "",
+   "ca": "infinitiu; lit. «el nom del verb»",
+   "capitol": 2
+  },
+  {
+   "inici": 678.519,
+   "fi": 681.591,
+   "he": "שֵׁם הַפּוֹעַל",
+   "ca": "infinitiu; lit. «el nom del verb»",
+   "capitol": 2
+  },
+  {
+   "inici": 681.591,
+   "fi": 687.999,
+   "he": "",
+   "ca": "estar dret: present – infinitiu",
+   "capitol": 2
+  },
+  {
+   "inici": 687.999,
+   "fi": 691.455,
+   "he": "עוֹמֵד – לַעֲמוֹד",
+   "ca": "estar dret: present – infinitiu",
+   "capitol": 2
+  },
+  {
+   "inici": 691.455,
+   "fi": 697.383,
+   "he": "",
+   "ca": "dir: present – infinitiu",
+   "capitol": 2
+  },
+  {
+   "inici": 697.383,
+   "fi": 701.463,
+   "he": "אוֹמֵר – לוֹמַר / לֶאֱמוֹר",
+   "ca": "dir: present – infinitiu",
+   "capitol": 2
+  },
+  {
+   "inici": 701.463,
+   "fi": 706.599,
+   "he": "",
+   "ca": "quins, quines",
+   "capitol": 2
+  },
+  {
+   "inici": 706.599,
+   "fi": 709.671,
+   "he": "אֵילוּ",
+   "ca": "quins, quines",
+   "capitol": 2
+  },
+  {
+   "inici": 709.671,
+   "fi": 714.543,
+   "he": "",
+   "ca": "Austràlia",
+   "capitol": 2
+  },
+  {
+   "inici": 714.543,
+   "fi": 717.615,
+   "he": "אוֹסְטְרַלְיָה",
+   "ca": "Austràlia",
+   "capitol": 2
+  },
+  {
+   "inici": 717.615,
+   "fi": 722.487,
+   "he": "",
+   "ca": "italià",
+   "capitol": 2
+  },
+  {
+   "inici": 722.487,
+   "fi": 725.559,
+   "he": "אִיטַלְקִית",
+   "ca": "italià",
+   "capitol": 2
+  },
+  {
+   "inici": 725.559,
+   "fi": 730.431,
+   "he": "",
+   "ca": "Alemanya",
+   "capitol": 2
+  },
+  {
+   "inici": 730.431,
+   "fi": 733.503,
+   "he": "גֶּרְמַנְיָה",
+   "ca": "Alemanya",
+   "capitol": 2
+  },
+  {
+   "inici": 733.503,
+   "fi": 738.375,
+   "he": "",
+   "ca": "Holanda",
+   "capitol": 2
+  },
+  {
+   "inici": 738.375,
+   "fi": 741.447,
+   "he": "הוֹלַנְד",
+   "ca": "Holanda",
+   "capitol": 2
+  },
+  {
+   "inici": 741.447,
+   "fi": 746.319,
+   "he": "",
+   "ca": "xinès",
+   "capitol": 2
+  },
+  {
+   "inici": 746.319,
+   "fi": 749.391,
+   "he": "סִינִית",
+   "ca": "xinès",
+   "capitol": 2
+  },
+  {
+   "inici": 749.391,
+   "fi": 754.263,
+   "he": "",
+   "ca": "Polònia",
+   "capitol": 2
+  },
+  {
+   "inici": 754.263,
+   "fi": 757.335,
+   "he": "פּוֹלִין",
+   "ca": "Polònia",
+   "capitol": 2
+  },
+  {
+   "inici": 757.335,
+   "fi": 762.207,
+   "he": "",
+   "ca": "Suècia",
+   "capitol": 2
+  },
+  {
+   "inici": 762.207,
+   "fi": 765.279,
+   "he": "שְׁוֶודְיָה",
+   "ca": "Suècia",
+   "capitol": 2
+  },
+  {
+   "inici": 765.279,
+   "fi": 770.151,
+   "he": "",
+   "ca": "turc",
+   "capitol": 2
+  },
+  {
+   "inici": 770.151,
+   "fi": 773.223,
+   "he": "טוּרְקִית",
+   "ca": "turc",
+   "capitol": 2
+  },
+  {
+   "inici": 773.223,
+   "fi": 779.247,
+   "he": "",
+   "ca": "opció, alternativa",
+   "capitol": 2
+  },
+  {
+   "inici": 779.247,
+   "fi": 783.063,
+   "he": "בְּרֵירָה / בְּרֵירוֹת",
+   "ca": "opció, alternativa",
+   "capitol": 2
+  },
+  {
+   "inici": 783.063,
+   "fi": 787.935,
+   "he": "",
+   "ca": "malalt",
+   "capitol": 2
+  },
+  {
+   "inici": 787.935,
+   "fi": 791.007,
+   "he": "חוֹלֶה",
+   "ca": "malalt",
+   "capitol": 2
+  },
+  {
+   "inici": 791.007,
+   "fi": 795.879,
+   "he": "",
+   "ca": "columna",
+   "capitol": 2
+  },
+  {
+   "inici": 795.879,
+   "fi": 798.951,
+   "he": "טוּר",
+   "ca": "columna",
+   "capitol": 2
+  },
+  {
+   "inici": 798.951,
+   "fi": 811.355,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 2
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 675.519,
+   "fi": 678.519
+  },
+  {
+   "inici": 684.999,
+   "fi": 687.999
+  },
+  {
+   "inici": 694.383,
+   "fi": 697.383
+  },
+  {
+   "inici": 703.599,
+   "fi": 706.599
+  },
+  {
+   "inici": 711.543,
+   "fi": 714.543
+  },
+  {
+   "inici": 719.487,
+   "fi": 722.487
+  },
+  {
+   "inici": 727.431,
+   "fi": 730.431
+  },
+  {
+   "inici": 735.375,
+   "fi": 738.375
+  },
+  {
+   "inici": 743.319,
+   "fi": 746.319
+  },
+  {
+   "inici": 751.263,
+   "fi": 754.263
+  },
+  {
+   "inici": 759.207,
+   "fi": 762.207
+  },
+  {
+   "inici": 767.151,
+   "fi": 770.151
+  },
+  {
+   "inici": 776.247,
+   "fi": 779.247
+  },
+  {
+   "inici": 784.935,
+   "fi": 787.935
+  },
+  {
+   "inici": 792.879,
+   "fi": 795.879
+  }
+ ]
+}

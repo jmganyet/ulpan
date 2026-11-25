@@ -1,0 +1,1156 @@
+{
+ "id": "u05",
+ "num": 5,
+ "titol": "Anar i venir",
+ "fitxer": "u05.m4a",
+ "durada": 1114.413,
+ "capitols": [
+  {
+   "titol": "Diàlegs seguits",
+   "desc": "Les converses, seguides i frase a frase",
+   "inici": 0
+  },
+  {
+   "titol": "Escolta i repeteix",
+   "desc": "Cada paraula, una pausa i la traducció",
+   "inici": 97.812
+  },
+  {
+   "titol": "Pregunta i resposta",
+   "desc": "Respon en veu alta abans de la solució",
+   "inici": 503.077
+  },
+  {
+   "titol": "Repàs",
+   "desc": "Del català a l’hebreu",
+   "inici": 953.121
+  }
+ ],
+ "segments": [
+  {
+   "inici": 0,
+   "fi": 9.708,
+   "he": "",
+   "ca": "Bereixit · Unitat 5 · Anar i venir",
+   "capitol": 0
+  },
+  {
+   "inici": 9.708,
+   "fi": 16.684,
+   "he": "",
+   "ca": "Diàlegs seguits",
+   "capitol": 0
+  },
+  {
+   "inici": 16.684,
+   "fi": 20.172,
+   "he": "לְאָן?",
+   "ca": "Diàleg: Cap a on?",
+   "capitol": 0
+  },
+  {
+   "inici": 20.172,
+   "fi": 23.576,
+   "he": "יוֹסִי, לְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Iossi, on vas?",
+   "capitol": 0
+  },
+  {
+   "inici": 23.576,
+   "fi": 28.108,
+   "he": "אֲנִי הוֹלֵךְ לַתֵּיאַטְרוֹן, גַּם אַתְּ בָּאָה לַתֵּיאַטְרוֹן?",
+   "ca": "Vaig al teatre. Tu també vens al teatre?",
+   "capitol": 0
+  },
+  {
+   "inici": 28.108,
+   "fi": 31.704,
+   "he": "לֹא, אֲנִי הוֹלֶכֶת לַקּוֹנְצֶרְט.",
+   "ca": "No, vaig al concert.",
+   "capitol": 0
+  },
+  {
+   "inici": 31.704,
+   "fi": 35.108,
+   "he": "גַּם דִּינָה הוֹלֶכֶת לַקּוֹנְצֶרְט?",
+   "ca": "La Dina també va al concert?",
+   "capitol": 0
+  },
+  {
+   "inici": 35.108,
+   "fi": 37.48,
+   "he": "לֹא.",
+   "ca": "No.",
+   "capitol": 0
+  },
+  {
+   "inici": 37.48,
+   "fi": 40.188,
+   "he": "לְאָן הִיא הוֹלֶכֶת?",
+   "ca": "On va?",
+   "capitol": 0
+  },
+  {
+   "inici": 40.188,
+   "fi": 45.056,
+   "he": "היא הולכת לאולפָן. היא לומדת עברית.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 45.056,
+   "fi": 50.936,
+   "he": "",
+   "ca": "Frase a frase",
+   "capitol": 0
+  },
+  {
+   "inici": 50.936,
+   "fi": 57.492,
+   "he": "יוֹסִי, לְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Iossi, on vas?",
+   "capitol": 0
+  },
+  {
+   "inici": 57.492,
+   "fi": 67.528,
+   "he": "אֲנִי הוֹלֵךְ לַתֵּיאַטְרוֹן, גַּם אַתְּ בָּאָה לַתֵּיאַטְרוֹן?",
+   "ca": "Vaig al teatre. Tu també vens al teatre?",
+   "capitol": 0
+  },
+  {
+   "inici": 67.528,
+   "fi": 74.66,
+   "he": "לֹא, אֲנִי הוֹלֶכֶת לַקּוֹנְצֶרְט.",
+   "ca": "No, vaig al concert.",
+   "capitol": 0
+  },
+  {
+   "inici": 74.66,
+   "fi": 81.72,
+   "he": "גַּם דִּינָה הוֹלֶכֶת לַקּוֹנְצֶרְט?",
+   "ca": "La Dina també va al concert?",
+   "capitol": 0
+  },
+  {
+   "inici": 81.72,
+   "fi": 86.764,
+   "he": "לֹא.",
+   "ca": "No.",
+   "capitol": 0
+  },
+  {
+   "inici": 86.764,
+   "fi": 92.144,
+   "he": "לְאָן הִיא הוֹלֶכֶת?",
+   "ca": "On va?",
+   "capitol": 0
+  },
+  {
+   "inici": 92.144,
+   "fi": 97.812,
+   "he": "היא הולכת לאולפָן. היא לומדת עברית.",
+   "ca": "",
+   "capitol": 0
+  },
+  {
+   "inici": 97.812,
+   "fi": 107.404,
+   "he": "",
+   "ca": "Escolta i repeteix",
+   "capitol": 1
+  },
+  {
+   "inici": 107.404,
+   "fi": 117.954,
+   "he": "יֵשׁ",
+   "ca": "hi ha",
+   "capitol": 1
+  },
+  {
+   "inici": 117.954,
+   "fi": 130.159,
+   "he": "הַרְבֵּה",
+   "ca": "molt, molts; invariable",
+   "capitol": 1
+  },
+  {
+   "inici": 130.159,
+   "fi": 140.709,
+   "he": "אֵין",
+   "ca": "no hi ha",
+   "capitol": 1
+  },
+  {
+   "inici": 140.709,
+   "fi": 152.698,
+   "he": "כִּיתָּה",
+   "ca": "classe (grup), aula",
+   "capitol": 1
+  },
+  {
+   "inici": 152.698,
+   "fi": 164.856,
+   "he": "כִּיתּוֹת",
+   "ca": "classes (grups), aules",
+   "capitol": 1
+  },
+  {
+   "inici": 164.856,
+   "fi": 175.406,
+   "he": "רַק",
+   "ca": "només",
+   "capitol": 1
+  },
+  {
+   "inici": 175.406,
+   "fi": 186.735,
+   "he": "אַרְצוֹת־הַבְּרִית",
+   "ca": "els Estats Units",
+   "capitol": 1
+  },
+  {
+   "inici": 186.735,
+   "fi": 197.693,
+   "he": "מְעַט",
+   "ca": "poc, pocs",
+   "capitol": 1
+  },
+  {
+   "inici": 197.693,
+   "fi": 208.242,
+   "he": "אוֹ",
+   "ca": "o",
+   "capitol": 1
+  },
+  {
+   "inici": 208.242,
+   "fi": 219.728,
+   "he": "שִׁיעוּר",
+   "ca": "lliçó, sessió de classe",
+   "capitol": 1
+  },
+  {
+   "inici": 219.728,
+   "fi": 231.477,
+   "he": "שִׁיעוּרִים",
+   "ca": "lliçons, sessions de classe",
+   "capitol": 1
+  },
+  {
+   "inici": 231.477,
+   "fi": 245.219,
+   "he": "הוֹלֵךְ",
+   "ca": "anar, caminar — present, masc. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 245.219,
+   "fi": 257.857,
+   "he": "לָלֶכֶת",
+   "ca": "anar, caminar — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 257.857,
+   "fi": 270.95,
+   "he": "הָלַךְ",
+   "ca": "anar, caminar — passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 270.95,
+   "fi": 282.436,
+   "he": "לְ־",
+   "ca": "a, cap a (direcció)",
+   "capitol": 1
+  },
+  {
+   "inici": 282.436,
+   "fi": 294.689,
+   "he": "לַ־",
+   "ca": "al, a la, cap al (amb l'article)",
+   "capitol": 1
+  },
+  {
+   "inici": 294.689,
+   "fi": 310.543,
+   "he": "בָּא",
+   "ca": "venir, arribar — present, masc. sing.; passat, ell",
+   "capitol": 1
+  },
+  {
+   "inici": 310.543,
+   "fi": 323.541,
+   "he": "לָבוֹא",
+   "ca": "venir, arribar — infinitiu",
+   "capitol": 1
+  },
+  {
+   "inici": 323.541,
+   "fi": 334.09,
+   "he": "לְאָן?",
+   "ca": "cap a on?",
+   "capitol": 1
+  },
+  {
+   "inici": 334.09,
+   "fi": 344.64,
+   "he": "הַבַּיְתָה",
+   "ca": "cap a casa",
+   "capitol": 1
+  },
+  {
+   "inici": 344.64,
+   "fi": 356.538,
+   "he": "הַפְּעָלִים הַחֲדָשִׁים",
+   "ca": "els verbs nous",
+   "capitol": 1
+  },
+  {
+   "inici": 356.538,
+   "fi": 367.088,
+   "he": "פּוֹעַל",
+   "ca": "verb",
+   "capitol": 1
+  },
+  {
+   "inici": 367.088,
+   "fi": 377.637,
+   "he": "פְּעָלִים",
+   "ca": "verbs",
+   "capitol": 1
+  },
+  {
+   "inici": 377.637,
+   "fi": 388.187,
+   "he": "שְׁאֵלָה",
+   "ca": "pregunta",
+   "capitol": 1
+  },
+  {
+   "inici": 388.187,
+   "fi": 398.736,
+   "he": "שְׁאֵלוֹת",
+   "ca": "preguntes",
+   "capitol": 1
+  },
+  {
+   "inici": 398.736,
+   "fi": 409.286,
+   "he": "תְּשׁוּבָה",
+   "ca": "resposta",
+   "capitol": 1
+  },
+  {
+   "inici": 409.286,
+   "fi": 419.956,
+   "he": "תְּשׁוּבוֹת",
+   "ca": "respostes",
+   "capitol": 1
+  },
+  {
+   "inici": 419.956,
+   "fi": 433.577,
+   "he": "הוֹלֶכֶת",
+   "ca": "anar, caminar — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 433.577,
+   "fi": 447.319,
+   "he": "הוֹלְכִים",
+   "ca": "anar, caminar — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 447.319,
+   "fi": 461.012,
+   "he": "הוֹלְכוֹת",
+   "ca": "anar, caminar — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 461.012,
+   "fi": 474.97,
+   "he": "בָּאָה",
+   "ca": "venir, arribar — present, fem. sing.",
+   "capitol": 1
+  },
+  {
+   "inici": 474.97,
+   "fi": 489.048,
+   "he": "בָּאִים",
+   "ca": "venir, arribar — present, masc. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 489.048,
+   "fi": 503.077,
+   "he": "בָּאוֹת",
+   "ca": "venir, arribar — present, fem. pl.",
+   "capitol": 1
+  },
+  {
+   "inici": 503.077,
+   "fi": 513.077,
+   "he": "",
+   "ca": "Pregunta i resposta",
+   "capitol": 2
+  },
+  {
+   "inici": 513.077,
+   "fi": 526.017,
+   "he": "חַנָּה בָּאָה לַשִּׁיעוּר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 526.017,
+   "fi": 529.449,
+   "he": "יִצְחָק בָּא לַשִּׁיעוּר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 529.449,
+   "fi": 542.629,
+   "he": "חַנָּה בָּאָה לַשִּׁיעוּר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 542.629,
+   "fi": 546.781,
+   "he": "שָׂרָה וְשׁוֹשַׁנָּה בָּאוֹת לַשִּׁיעוּר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 546.781,
+   "fi": 559.793,
+   "he": "חַנָּה בָּאָה לַשִּׁיעוּר.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 559.793,
+   "fi": 563.537,
+   "he": "הַתַּלְמִידִים בָּאִים לַשִּׁיעוּר.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 563.537,
+   "fi": 576.741,
+   "he": "סְטִיב הוֹלֵךְ לָעֲבוֹדָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 576.741,
+   "fi": 580.725,
+   "he": "יִצְחָק וַאֲנִי הוֹלְכִים לָעֲבוֹדָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 580.725,
+   "fi": 593.809,
+   "he": "סְטִיב הוֹלֵךְ לָעֲבוֹדָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 593.809,
+   "fi": 597.457,
+   "he": "הַמּוֹרוֹת הוֹלְכוֹת לָעֲבוֹדָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 597.457,
+   "fi": 610.541,
+   "he": "סְטִיב הוֹלֵךְ לָעֲבוֹדָה.",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 610.541,
+   "fi": 614.189,
+   "he": "חַנָּה הוֹלֶכֶת לָעֲבוֹדָה.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 614.189,
+   "fi": 627.753,
+   "he": "מֵאַיִן אַתָּה בָּא וּלְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 627.753,
+   "fi": 631.953,
+   "he": "מֵאַיִן אַתֶּם בָּאִים וּלְאָן אַתֶּם הוֹלְכִים?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 631.953,
+   "fi": 645.517,
+   "he": "מֵאַיִן אַתָּה בָּא וּלְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 645.517,
+   "fi": 649.597,
+   "he": "מֵאַיִן אַתְּ בָּאָה וּלְאָן אַתְּ הוֹלֶכֶת?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 649.597,
+   "fi": 663.161,
+   "he": "מֵאַיִן אַתָּה בָּא וּלְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 663.161,
+   "fi": 667.337,
+   "he": "מֵאַיִן אַתֶּן בָּאוֹת וּלְאָן אַתֶּן הוֹלְכוֹת?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 667.337,
+   "fi": 682.749,
+   "he": "מֵאַיִן אַתָּה בָּא וּלְאָן אַתָּה הוֹלֵךְ?",
+   "ca": "Canvia el subjecte",
+   "capitol": 2
+  },
+  {
+   "inici": 682.749,
+   "fi": 687.117,
+   "he": "מֵאַיִן חַנָּה בָּאָה וּלְאָן הִיא הוֹלֶכֶת?",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 687.117,
+   "fi": 696.177,
+   "he": "– הִיא הוֹלֶכֶת לָאוֹפֵּרָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 696.177,
+   "fi": 703.945,
+   "he": "לְאָן הִיא הוֹלֶכֶת? – הִיא הוֹלֶכֶת לָאוֹפֵּרָה.",
+   "ca": "— Va a l'òpera.",
+   "capitol": 2
+  },
+  {
+   "inici": 703.945,
+   "fi": 713.053,
+   "he": "– הִיא עוֹבֶדֶת בַּבַּנְק.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 713.053,
+   "fi": 721.037,
+   "he": "אֵיפֹה הִיא עוֹבֶדֶת? – הִיא עוֹבֶדֶת בַּבַּנְק.",
+   "ca": "— Treballa al banc.",
+   "capitol": 2
+  },
+  {
+   "inici": 721.037,
+   "fi": 730.097,
+   "he": "– הִיא בָּאָה מֵהַבַּיִת.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 730.097,
+   "fi": 737.505,
+   "he": "מֵאַיִן הִיא בָּאָה? – הִיא בָּאָה מֵהַבַּיִת.",
+   "ca": "— Ve de casa.",
+   "capitol": 2
+  },
+  {
+   "inici": 737.505,
+   "fi": 746.565,
+   "he": "– הִיא הוֹלֶכֶת הַבַּיְתָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 746.565,
+   "fi": 754.333,
+   "he": "לְאָן הִיא הוֹלֶכֶת? – הִיא הוֹלֶכֶת הַבַּיְתָה.",
+   "ca": "— Va cap a casa.",
+   "capitol": 2
+  },
+  {
+   "inici": 754.333,
+   "fi": 763.153,
+   "he": "– זֶה מֵרוּסְיָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 763.153,
+   "fi": 770.705,
+   "he": "מֵאַיִן זֶה? – זֶה מֵרוּסְיָה.",
+   "ca": "— Això és de Rússia.",
+   "capitol": 2
+  },
+  {
+   "inici": 770.705,
+   "fi": 779.501,
+   "he": "– זֶה בַּבַּיִת.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 779.501,
+   "fi": 786.885,
+   "he": "אֵיפֹה זֶה? – זֶה בַּבַּיִת.",
+   "ca": "— Això és a casa.",
+   "capitol": 2
+  },
+  {
+   "inici": 786.885,
+   "fi": 795.825,
+   "he": "– הֵם בָּאִים לַכִּיתָּה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 795.825,
+   "fi": 803.329,
+   "he": "לְאָן הֵם בָּאִים? – הֵם בָּאִים לַכִּיתָּה.",
+   "ca": "— Venen a classe.",
+   "capitol": 2
+  },
+  {
+   "inici": 803.329,
+   "fi": 812.341,
+   "he": "– הֵם בָּאִים מֵהַכִּיתָּה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 812.341,
+   "fi": 820.109,
+   "he": "מֵאַיִן הֵם בָּאִים? – הֵם בָּאִים מֵהַכִּיתָּה.",
+   "ca": "— Venen de classe.",
+   "capitol": 2
+  },
+  {
+   "inici": 820.109,
+   "fi": 829.241,
+   "he": "– הֵן לוֹמְדוֹת בְּחֵיפָה.",
+   "ca": "Quina és la pregunta?",
+   "capitol": 2
+  },
+  {
+   "inici": 829.241,
+   "fi": 837.321,
+   "he": "אֵיפֹה הֵן לוֹמְדוֹת? – הֵן לוֹמְדוֹת בְּחֵיפָה.",
+   "ca": "— Estudien a Haifa.",
+   "capitol": 2
+  },
+  {
+   "inici": 837.321,
+   "fi": 845.397,
+   "he": "גַּם בִּדְרוֹם-אֲמֶרִיקָה יֵשׁ קִיבּוּצִים?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 845.397,
+   "fi": 852.861,
+   "he": "גַּם בִּדְרוֹם-אֲמֶרִיקָה יֵשׁ קִיבּוּצִים? – לֹא, בִּדְרוֹם-אֲמֶרִיקָה אֵין קִיבּוּצִים.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 852.861,
+   "fi": 859.905,
+   "he": "אֵיפֹה רָחֵל?",
+   "ca": "Respon",
+   "capitol": 2
+  },
+  {
+   "inici": 859.905,
+   "fi": 864.849,
+   "he": "אֵיפֹה רָחֵל? – רָחֵל בַּבַּיִת.",
+   "ca": "",
+   "capitol": 2
+  },
+  {
+   "inici": 864.849,
+   "fi": 882.017,
+   "he": "בָּאוּלְפָּן יֵשׁ הַרְבֵּה כִּיתּוֹת? — לֹא, בָּאוּלְפָּן, בְּקִיבּוּץ דָּן יֵשׁ רַק שָׁלוֹשׁ כִּיתּוֹת.",
+   "ca": "Quantes classes té l'ulpan del quibuts Dan?",
+   "capitol": 2
+  },
+  {
+   "inici": 882.017,
+   "fi": 885.161,
+   "he": "",
+   "ca": "Quantes classes té l'ulpan del quibuts Dan? Només tres.",
+   "capitol": 2
+  },
+  {
+   "inici": 885.161,
+   "fi": 901.369,
+   "he": "בָּאוּלְפָּן יֵשׁ מוֹרִים, אוֹ מוֹרוֹת? — בָּאוּלְפָּן בְּקִיבּוּץ דָּן יֵשׁ רַק מוֹרוֹת.",
+   "ca": "Qui fa classe a l'ulpan del quibuts Dan?",
+   "capitol": 2
+  },
+  {
+   "inici": 901.369,
+   "fi": 905.137,
+   "he": "",
+   "ca": "Qui fa classe a l'ulpan del quibuts Dan? Només mestres dones.",
+   "capitol": 2
+  },
+  {
+   "inici": 905.137,
+   "fi": 925.641,
+   "he": "אֶסְתֵּר: יוֹסִי, לְאָן אַתָּה הוֹלֵךְ? — יוֹסִי: אֲנִי הוֹלֵךְ לַתֵּיאַטְרוֹן, גַּם אַתְּ בָּאָה לַתֵּיאַטְרוֹן? — אֶסְתֵּר: לֹא, אֲנִי הוֹלֶכֶת לַקּוֹנְצֶרְט.",
+   "ca": "On va l'Ester?",
+   "capitol": 2
+  },
+  {
+   "inici": 925.641,
+   "fi": 928.785,
+   "he": "",
+   "ca": "On va l'Ester? Al concert.",
+   "capitol": 2
+  },
+  {
+   "inici": 928.785,
+   "fi": 936.789,
+   "he": "",
+   "ca": "només tres classes",
+   "capitol": 2
+  },
+  {
+   "inici": 936.789,
+   "fi": 940.221,
+   "he": "רַק שָׁלוֹשׁ כִּיתּוֹת",
+   "ca": "només tres classes",
+   "capitol": 2
+  },
+  {
+   "inici": 940.221,
+   "fi": 948.969,
+   "he": "",
+   "ca": "molts alumnes dels Estats Units",
+   "capitol": 2
+  },
+  {
+   "inici": 948.969,
+   "fi": 953.121,
+   "he": "הַרְבֵּה תַּלְמִידִים מֵאַרְצוֹת-הַבְּרִית",
+   "ca": "molts alumnes dels Estats Units",
+   "capitol": 2
+  },
+  {
+   "inici": 953.121,
+   "fi": 963.337,
+   "he": "",
+   "ca": "Repàs",
+   "capitol": 3
+  },
+  {
+   "inici": 963.337,
+   "fi": 968.209,
+   "he": "",
+   "ca": "hi ha",
+   "capitol": 3
+  },
+  {
+   "inici": 968.209,
+   "fi": 971.281,
+   "he": "יֵשׁ",
+   "ca": "hi ha",
+   "capitol": 3
+  },
+  {
+   "inici": 971.281,
+   "fi": 976.153,
+   "he": "",
+   "ca": "no hi ha",
+   "capitol": 3
+  },
+  {
+   "inici": 976.153,
+   "fi": 979.225,
+   "he": "אֵין",
+   "ca": "no hi ha",
+   "capitol": 3
+  },
+  {
+   "inici": 979.225,
+   "fi": 985.705,
+   "he": "",
+   "ca": "classes (grups), aules",
+   "capitol": 3
+  },
+  {
+   "inici": 985.705,
+   "fi": 988.777,
+   "he": "כִּיתּוֹת",
+   "ca": "classes (grups), aules",
+   "capitol": 3
+  },
+  {
+   "inici": 988.777,
+   "fi": 994.057,
+   "he": "",
+   "ca": "poc, pocs",
+   "capitol": 3
+  },
+  {
+   "inici": 994.057,
+   "fi": 997.129,
+   "he": "מְעַט",
+   "ca": "poc, pocs",
+   "capitol": 3
+  },
+  {
+   "inici": 997.129,
+   "fi": 1002.937,
+   "he": "",
+   "ca": "lliçó, sessió de classe",
+   "capitol": 3
+  },
+  {
+   "inici": 1002.937,
+   "fi": 1006.009,
+   "he": "שִׁיעוּר",
+   "ca": "lliçó, sessió de classe",
+   "capitol": 3
+  },
+  {
+   "inici": 1006.009,
+   "fi": 1014.073,
+   "he": "",
+   "ca": "anar, caminar — present, masc. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1014.073,
+   "fi": 1017.145,
+   "he": "הוֹלֵךְ",
+   "ca": "anar, caminar — present, masc. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1017.145,
+   "fi": 1024.561,
+   "he": "",
+   "ca": "anar, caminar — passat, ell",
+   "capitol": 3
+  },
+  {
+   "inici": 1024.561,
+   "fi": 1027.633,
+   "he": "הָלַךְ",
+   "ca": "anar, caminar — passat, ell",
+   "capitol": 3
+  },
+  {
+   "inici": 1027.633,
+   "fi": 1034.953,
+   "he": "",
+   "ca": "venir, arribar — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1034.953,
+   "fi": 1038.025,
+   "he": "לָבוֹא",
+   "ca": "venir, arribar — infinitiu",
+   "capitol": 3
+  },
+  {
+   "inici": 1038.025,
+   "fi": 1042.897,
+   "he": "",
+   "ca": "cap a casa",
+   "capitol": 3
+  },
+  {
+   "inici": 1042.897,
+   "fi": 1045.969,
+   "he": "הַבַּיְתָה",
+   "ca": "cap a casa",
+   "capitol": 3
+  },
+  {
+   "inici": 1045.969,
+   "fi": 1050.841,
+   "he": "",
+   "ca": "verb",
+   "capitol": 3
+  },
+  {
+   "inici": 1050.841,
+   "fi": 1053.913,
+   "he": "פּוֹעַל",
+   "ca": "verb",
+   "capitol": 3
+  },
+  {
+   "inici": 1053.913,
+   "fi": 1058.785,
+   "he": "",
+   "ca": "pregunta",
+   "capitol": 3
+  },
+  {
+   "inici": 1058.785,
+   "fi": 1061.857,
+   "he": "שְׁאֵלָה",
+   "ca": "pregunta",
+   "capitol": 3
+  },
+  {
+   "inici": 1061.857,
+   "fi": 1066.729,
+   "he": "",
+   "ca": "resposta",
+   "capitol": 3
+  },
+  {
+   "inici": 1066.729,
+   "fi": 1069.801,
+   "he": "תְּשׁוּבָה",
+   "ca": "resposta",
+   "capitol": 3
+  },
+  {
+   "inici": 1069.801,
+   "fi": 1077.745,
+   "he": "",
+   "ca": "anar, caminar — present, fem. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1077.745,
+   "fi": 1080.817,
+   "he": "הוֹלֶכֶת",
+   "ca": "anar, caminar — present, fem. sing.",
+   "capitol": 3
+  },
+  {
+   "inici": 1080.817,
+   "fi": 1088.833,
+   "he": "",
+   "ca": "anar, caminar — present, fem. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1088.833,
+   "fi": 1091.905,
+   "he": "הוֹלְכוֹת",
+   "ca": "anar, caminar — present, fem. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1091.905,
+   "fi": 1100.305,
+   "he": "",
+   "ca": "venir, arribar — present, masc. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1100.305,
+   "fi": 1103.377,
+   "he": "בָּאִים",
+   "ca": "venir, arribar — present, masc. pl.",
+   "capitol": 3
+  },
+  {
+   "inici": 1103.377,
+   "fi": 1114.413,
+   "he": "",
+   "ca": "Fins a la propera",
+   "capitol": 3
+  }
+ ],
+ "pauses": [
+  {
+   "inici": 523.017,
+   "fi": 526.017
+  },
+  {
+   "inici": 539.629,
+   "fi": 542.629
+  },
+  {
+   "inici": 556.793,
+   "fi": 559.793
+  },
+  {
+   "inici": 573.741,
+   "fi": 576.741
+  },
+  {
+   "inici": 590.809,
+   "fi": 593.809
+  },
+  {
+   "inici": 607.541,
+   "fi": 610.541
+  },
+  {
+   "inici": 624.753,
+   "fi": 627.753
+  },
+  {
+   "inici": 642.517,
+   "fi": 645.517
+  },
+  {
+   "inici": 660.161,
+   "fi": 663.161
+  },
+  {
+   "inici": 679.749,
+   "fi": 682.749
+  },
+  {
+   "inici": 693.177,
+   "fi": 696.177
+  },
+  {
+   "inici": 710.053,
+   "fi": 713.053
+  },
+  {
+   "inici": 727.097,
+   "fi": 730.097
+  },
+  {
+   "inici": 743.565,
+   "fi": 746.565
+  },
+  {
+   "inici": 760.153,
+   "fi": 763.153
+  },
+  {
+   "inici": 776.501,
+   "fi": 779.501
+  },
+  {
+   "inici": 792.825,
+   "fi": 795.825
+  },
+  {
+   "inici": 809.341,
+   "fi": 812.341
+  },
+  {
+   "inici": 826.241,
+   "fi": 829.241
+  },
+  {
+   "inici": 842.397,
+   "fi": 845.397
+  },
+  {
+   "inici": 856.905,
+   "fi": 859.905
+  },
+  {
+   "inici": 879.017,
+   "fi": 882.017
+  },
+  {
+   "inici": 898.369,
+   "fi": 901.369
+  },
+  {
+   "inici": 922.641,
+   "fi": 925.641
+  },
+  {
+   "inici": 933.789,
+   "fi": 936.789
+  },
+  {
+   "inici": 945.969,
+   "fi": 948.969
+  },
+  {
+   "inici": 965.209,
+   "fi": 968.209
+  },
+  {
+   "inici": 973.153,
+   "fi": 976.153
+  },
+  {
+   "inici": 982.705,
+   "fi": 985.705
+  },
+  {
+   "inici": 991.057,
+   "fi": 994.057
+  },
+  {
+   "inici": 999.937,
+   "fi": 1002.937
+  },
+  {
+   "inici": 1011.073,
+   "fi": 1014.073
+  },
+  {
+   "inici": 1021.561,
+   "fi": 1024.561
+  },
+  {
+   "inici": 1031.953,
+   "fi": 1034.953
+  },
+  {
+   "inici": 1039.897,
+   "fi": 1042.897
+  },
+  {
+   "inici": 1047.841,
+   "fi": 1050.841
+  },
+  {
+   "inici": 1055.785,
+   "fi": 1058.785
+  },
+  {
+   "inici": 1063.729,
+   "fi": 1066.729
+  },
+  {
+   "inici": 1074.745,
+   "fi": 1077.745
+  },
+  {
+   "inici": 1085.833,
+   "fi": 1088.833
+  },
+  {
+   "inici": 1097.305,
+   "fi": 1100.305
+  }
+ ]
+}
