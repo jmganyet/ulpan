@@ -38,4 +38,6 @@ await png(svg(512, { arrodonida: true, proporcio: 0.52 }), 'public/icona-512.png
 // La zona segura d'una icona maskable és el cercle del 80 %: la lletra, més petita.
 await png(svg(512, { arrodonida: false, proporcio: 0.42 }), 'public/icona-maskable-512.png')
 await png(svg(180, { arrodonida: false, proporcio: 0.52 }), 'public/apple-touch-icon.png')
+// Caràtula del pòdcast: Apple la vol quadrada, de 1400 a 3000 px i sense cantons arrodonits.
+await png(svg(3000, { arrodonida: false, proporcio: 0.52 }), 'public/caratula-podcast.png')
 console.log('Icones fetes a public/')
