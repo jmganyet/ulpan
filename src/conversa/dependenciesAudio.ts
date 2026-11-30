@@ -18,14 +18,25 @@ export function dependenciesAudio(tempsMaxim = TEMPS_MAXIM_METADADES): Deps {
   const velocitat = () => (preferenciesActuals().dialegLent ? VELOCITAT_LENTA : 1)
   return {
     toca: (l) => new Promise<void>((resolt) => {
-      const fi = () => {
-        for (const e of ['ended', 'pause', 'error']) el.removeEventListener(e, fi)
+      // Quan una línia acaba, l'element dispara «pause» i, just després, «ended». Si aquests senyals de la línia
+      // d'abans arribessin a aquesta, la donarien per acabada sense sonar (i el diàleg se saltaria una línia de cada
+      // dues): només compten un cop aquesta ha començat a sonar.
+      let comencat = false
+      let acabat = false
+      const comenca = () => { comencat = true }
+      const fi = (e?: Event) => {
+        if (acabat || (e && e.type !== 'error' && !comencat)) return
+        acabat = true
+        el.removeEventListener('play', comenca)
+        for (const t of ['ended', 'pause', 'error']) el.removeEventListener(t, fi)
         if (Number.isFinite(el.duration)) durades.set(l.id, el.duration)
         resolt()
       }
-      for (const e of ['ended', 'pause', 'error']) el.addEventListener(e, fi)
+      el.addEventListener('play', comenca)
+      for (const t of ['ended', 'pause', 'error']) el.addEventListener(t, fi)
       try {
-        reprodueix(el, url(l), velocitat()).catch(fi)
+        // Si no arriba a sonar (una altra reproducció li ha pres el torn), s'acaba igualment.
+        reprodueix(el, url(l), velocitat()).then(() => { if (el.paused) fi() }, () => fi())
       } catch { fi() }
     }),
     durada: (l) => {
