@@ -3,6 +3,8 @@
   import { frasesAcceptades, iguals } from '../hebreu'
   import BotoSo from '../peces/BotoSo.svelte'
   import { RETARD_ENCERT } from '../peces/sonsResposta'
+  import { BASE } from '../contingut/index'
+  import { reprodueix } from '../peces/so'
   import Retorn from './Retorn.svelte'
   import TextMixt from './TextMixt.svelte'
 
@@ -13,7 +15,15 @@
   let resultat = $state<boolean | null>(null)
   const frase = (idx: number[]) => idx.map((i) => ex.fitxes[i]).join(' ')
   const bloquejat = $derived(resultat !== null)
-  const posa = (i: number) => { if (!bloquejat) col = [...col, i] }
+  // En posar una fitxa a la frase, la diu (si en té el so).
+  let veu: HTMLAudioElement | undefined
+  const diu = (i: number) => {
+    const a = ex.fitxesAudio?.[i]
+    if (!a || typeof Audio === 'undefined') return
+    veu ??= new Audio()
+    reprodueix(veu, `${BASE}audio/${a.normal}`).catch(() => { /* sense so, no passa res */ })
+  }
+  const posa = (i: number) => { if (!bloquejat) { col = [...col, i]; diu(i) } }
   const treu = (i: number) => { if (!bloquejat) col = col.filter((x) => x !== i) }
   const comprova = () => {
     // Es compara l'ordre dels mots, no la puntuació (el punt va enganxat a una fitxa)

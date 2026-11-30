@@ -33,7 +33,7 @@ type Base = { id: string; origen: string; extra: boolean; linies?: string[]; aud
 
 export type Exercici =
   | (Base & { tipus: 'forat'; frase: Hebreu; opcions: string[]; correcta: number; retro: string })
-  | (Base & { tipus: 'construir'; ca: string; fitxes: string[]; ordre: number[] })
+  | (Base & { tipus: 'construir'; ca: string; fitxes: string[]; ordre: number[]; /** El so de cada fitxa (sona en posar-la). */ fitxesAudio?: (Audio | null)[] })
   | (Base & { tipus: 'conjugar'; base: Hebreu; demana: string; opcions: string[]; correcta: number })
   | (Base & { tipus: 'comprensio'; text: string; pregunta: string; opcions: string[]; correcta: number })
   | (Base & { tipus: 'autocorreccio'; enunciat: Hebreu; model: Hebreu })

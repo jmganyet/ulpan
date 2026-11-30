@@ -55,8 +55,18 @@ export function itemsAudibles(u: Unitat): ItemAudible[] {
     const text = textExercici(ex)
     if (text) out.push({ text: pronunciaFrase(text), veu: VEU_BASE, desti: ex })
   }
+  for (const t of textosFitxes(u)) out.push({ text: t, veu: VEU_BASE, desti: {} as Linia })
   return out
 }
+
+/** El text que es diu d'una fitxa de «construir»: sense la puntuació; null si no té hebreu. */
+export const textFitxa = (f: string): string | null => {
+  const t = f.replace(/[.,?!;:]/g, '').trim()
+  return /[א-ת]/.test(t) ? pronunciaFrase(t) : null
+}
+
+const textosFitxes = (u: Unitat): string[] =>
+  u.exercicis.flatMap((ex) => (ex.tipus === 'construir' ? ex.fitxes.map(textFitxa).filter((t): t is string => !!t) : []))
 
 /** Runner real: `say -f` (text via fitxer, sense shell) a .aiff temporal i `afconvert` a AAC. */
 export const runnerMac: Runner = async (text, velocitat, desti, veu = CARMIT) => {
@@ -135,6 +145,14 @@ export function afegeixAudio(u: Unitat, existeix: (fitxer: string) => boolean): 
   for (const { text, veu, desti } of itemsAudibles(c)) {
     const normal = clauAudio(text, 'normal', veu)
     if (existeix(normal)) desti.audio = { normal, lent: normal }
+  }
+  for (const ex of c.exercicis) {
+    if (ex.tipus !== 'construir') continue
+    ex.fitxesAudio = ex.fitxes.map((f) => {
+      const t = textFitxa(f)
+      const normal = t ? clauAudio(t, 'normal', VEU_BASE) : ''
+      return t && existeix(normal) ? { normal, lent: normal } : null
+    })
   }
   return c
 }

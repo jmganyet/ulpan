@@ -6,6 +6,7 @@ import Autocorreccio from './Autocorreccio.svelte'
 import Comprensio from './Comprensio.svelte'
 import Conjugar from './Conjugar.svelte'
 import type { Exercici } from '../contingut/tipus'
+import * as so from '../peces/so'
 
 afterEach(cleanup)
 type De<T extends Exercici['tipus']> = Extract<Exercici, { tipus: T }>
@@ -48,6 +49,18 @@ describe('Construir', () => {
     await toca('חברה'); await toca('מאוד.'); await toca('טובה')
     await fireEvent.click(screen.getByText('Comprova'))
     expect(f).toHaveBeenCalledWith(true)
+  })
+  it('posar una fitxa a la frase la diu; treure-la o una sense so, no', async () => {
+    const r = vi.spyOn(so, 'reprodueix').mockResolvedValue()
+    const ex3: De<'construir'> = { ...ex, fitxesAudio: [null, { normal: 'gar.m4a', lent: 'gar.m4a' }, { normal: 'ani.m4a', lent: 'ani.m4a' }, null] }
+    render(Construir, { ex: ex3, onRespon: vi.fn() })
+    await toca('אני')
+    expect(r).toHaveBeenCalledTimes(1)
+    expect(r.mock.calls[0][1]).toMatch(/audio\/ani\.m4a$/)
+    await toca('אני')
+    await toca('בברצלונה')
+    expect(r).toHaveBeenCalledTimes(1)
+    r.mockRestore()
   })
   it('la fitxa que sobra a la línia → false', async () => {
     const f = vi.fn()

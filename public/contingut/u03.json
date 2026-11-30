@@ -3278,7 +3278,29 @@
       "audio": {
         "normal": "5d7b9f685698.m4a",
         "lent": "5d7b9f685698.m4a"
-      }
+      },
+      "fitxesAudio": [
+        {
+          "normal": "aecd919f3f3d.m4a",
+          "lent": "aecd919f3f3d.m4a"
+        },
+        {
+          "normal": "8924e99db42d.m4a",
+          "lent": "8924e99db42d.m4a"
+        },
+        {
+          "normal": "f1dbdb363b08.m4a",
+          "lent": "f1dbdb363b08.m4a"
+        },
+        {
+          "normal": "88140fe9e7b0.m4a",
+          "lent": "88140fe9e7b0.m4a"
+        },
+        {
+          "normal": "733c720eac60.m4a",
+          "lent": "733c720eac60.m4a"
+        }
+      ]
     },
     {
       "tipus": "conjugar",
@@ -3518,7 +3540,29 @@
       "audio": {
         "normal": "9541c5ee561a.m4a",
         "lent": "9541c5ee561a.m4a"
-      }
+      },
+      "fitxesAudio": [
+        {
+          "normal": "88140fe9e7b0.m4a",
+          "lent": "88140fe9e7b0.m4a"
+        },
+        {
+          "normal": "c8225a1a00e5.m4a",
+          "lent": "c8225a1a00e5.m4a"
+        },
+        {
+          "normal": "bb4528109f73.m4a",
+          "lent": "bb4528109f73.m4a"
+        },
+        {
+          "normal": "aecd919f3f3d.m4a",
+          "lent": "aecd919f3f3d.m4a"
+        },
+        {
+          "normal": "753f451ea0c2.m4a",
+          "lent": "753f451ea0c2.m4a"
+        }
+      ]
     },
     {
       "tipus": "forat",
@@ -3587,7 +3631,21 @@
       "audio": {
         "normal": "b716fbb68ec9.m4a",
         "lent": "b716fbb68ec9.m4a"
-      }
+      },
+      "fitxesAudio": [
+        {
+          "normal": "4a8fd0c94f55.m4a",
+          "lent": "4a8fd0c94f55.m4a"
+        },
+        {
+          "normal": "1a18d9eb8e56.m4a",
+          "lent": "1a18d9eb8e56.m4a"
+        },
+        {
+          "normal": "7771356e80d1.m4a",
+          "lent": "7771356e80d1.m4a"
+        }
+      ]
     }
   ]
 }
