@@ -214,26 +214,26 @@ textos:
       4: "5. És l'autobús número 9."
 
 icones:
-  u03-1: "fluent:alarm-clock"                                # עַכְשָׁיו
+  u03-1: "fluent:watch"                                # עַכְשָׁיו
   u03-3: "fluent:hotel"                                      # מֶרְכַּז-קְלִיטָה
   u03-4: "fluent:school"                                     # אוּלְפָּן
   u03-4-2: "fluent:school*2"                                   # אוּלְפָּנִים
-  u03-5: "fluent:sheaf-of-rice"                              # קִיבּוּץ
-  u03-5-2: "fluent:sheaf-of-rice*2"                            # קִיבּוּצִים
+  u03-5: "fluent:farmer"                              # קִיבּוּץ
+  u03-5-2: "fluent:farmer*2"                            # קִיבּוּצִים
   u03-6: "fluent:world-map"                                  # אֶרֶץ
   u03-6-2: "fluent:world-map*2"                                # אֲרָצוֹת
-  u03-8: "fluent:house"                                      # גָּר
-  u03-8-2: "fluent:house"                                    # לָגוּר
+  u03-8: "fluent:house-with-garden"                                      # גָּר
+  u03-8-2: "fluent:house-with-garden"                                    # לָגוּר
   u03-9: "fluent:motorway"                                   # רְחוֹב
   u03-9-2: "fluent:motorway*2"                                 # רְחוֹבוֹת
-  u03-10: "fluent:notebook"                                  # לוֹמֵד
-  u03-10-2: "fluent:notebook"                                # לִלְמוֹד
+  u03-10: "fluent:books"                                  # לוֹמֵד
+  u03-10-2: "fluent:books"                                # לִלְמוֹד
   u03-11: "fluent:backhand-index-pointing-right"             # שָׁם
   u03-13: "fluent:briefcase"                                 # עֲבוֹדָה
   u03-13-2: "fluent:briefcase*2"                               # עֲבוֹדוֹת
   u03-14: "fluent:tractor"                                   # אוּלְפַּן-עֲבוֹדָה
-  u03-15: "fluent:hammer-and-wrench"                         # עוֹבֵד
-  u03-15-2: "fluent:hammer-and-wrench"                       # לַעֲבוֹד
+  u03-15: "fluent:man-construction-worker"                         # עוֹבֵד
+  u03-15-2: "fluent:man-construction-worker"                       # לַעֲבוֹד
   u03-17: "fluent:graduation-cap"                            # סְטוּדֶנְטִית
   u03-17-2: "fluent:graduation-cap*2"                          # סְטוּדֶנְטִיּוֹת
   u03-18: "fluent:input-numbers"                             # מִסְפָּר
@@ -482,17 +482,17 @@ formes:
 
 extres:
   vocabulari:
-    - { hebreu: "גָּרָה", translit: "gara", ca: "viure — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:house" }
-    - { hebreu: "גָּרִים", translit: "garim", ca: "viure — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:house*2" }
-    - { hebreu: "גָּרוֹת", translit: "garot", ca: "viure — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:house*2" }
-    - { hebreu: "לוֹמֶדֶת", translit: "lomedet", ca: "estudiar, aprendre — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:notebook" }
-    - { hebreu: "לוֹמְדִים", translit: "lomdim", ca: "estudiar, aprendre — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:notebook*2" }
-    - { hebreu: "לוֹמְדוֹת", translit: "lomdot", ca: "estudiar, aprendre — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:notebook*2" }
-    - { hebreu: "לָמַד", translit: "lamad", ca: "estudiar, aprendre — passat, ell", pagina: pag-17, extra: false, icona: "fluent:notebook" }
-    - { hebreu: "עוֹבֶדֶת", translit: "ovedet", ca: "treballar — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench" }
-    - { hebreu: "עוֹבְדִים", translit: "ovdim", ca: "treballar — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench*2" }
-    - { hebreu: "עוֹבְדוֹת", translit: "ovdot", ca: "treballar — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:hammer-and-wrench*2" }
-    - { hebreu: "עָבַד", translit: "avad", ca: "treballar — passat, ell", pagina: pag-17, extra: false, icona: "fluent:hammer-and-wrench" }
+    - { hebreu: "גָּרָה", translit: "gara", ca: "viure — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:house-with-garden" }
+    - { hebreu: "גָּרִים", translit: "garim", ca: "viure — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:house-with-garden*2" }
+    - { hebreu: "גָּרוֹת", translit: "garot", ca: "viure — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:house-with-garden*2" }
+    - { hebreu: "לוֹמֶדֶת", translit: "lomedet", ca: "estudiar, aprendre — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:books" }
+    - { hebreu: "לוֹמְדִים", translit: "lomdim", ca: "estudiar, aprendre — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:books*2" }
+    - { hebreu: "לוֹמְדוֹת", translit: "lomdot", ca: "estudiar, aprendre — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:books*2" }
+    - { hebreu: "לָמַד", translit: "lamad", ca: "estudiar, aprendre — passat, ell", pagina: pag-17, extra: false, icona: "fluent:books" }
+    - { hebreu: "עוֹבֶדֶת", translit: "ovedet", ca: "treballar — present, fem. sing.", pagina: pag-18, extra: false, icona: "fluent:man-construction-worker" }
+    - { hebreu: "עוֹבְדִים", translit: "ovdim", ca: "treballar — present, masc. pl.", pagina: pag-18, extra: false, icona: "fluent:man-construction-worker*2" }
+    - { hebreu: "עוֹבְדוֹת", translit: "ovdot", ca: "treballar — present, fem. pl.", pagina: pag-18, extra: false, icona: "fluent:man-construction-worker*2" }
+    - { hebreu: "עָבַד", translit: "avad", ca: "treballar — passat, ell", pagina: pag-17, extra: false, icona: "fluent:man-construction-worker" }
     - { hebreu: "עוֹשָׂה", translit: "osa", ca: "fer — present, fem. sing.", pagina: pag-18, extra: false }
     - { hebreu: "עוֹשִׂים", translit: "osim", ca: "fer — present, masc. pl.", pagina: pag-18, extra: false }
     - { hebreu: "עוֹשׂוֹת", translit: "osot", ca: "fer — present, fem. pl.", pagina: pag-18, extra: false }

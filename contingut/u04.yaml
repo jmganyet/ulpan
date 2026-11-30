@@ -343,8 +343,8 @@ icones:
   u04-6: "fluent:cigarette"                                  # סִיגַרְיָה
   u04-6-2: "fluent:cigarette*2"                                # סִיגַרְיּוֹת
   u04-7: "fluent:sunrise"                                    # בּוֹקֶר
-  u04-8: "fluent:hot-beverage"                               # בּוֹקֶר טוֹב
-  u04-9: "fluent:person-bowing"                              # סְלִיחָה
+  u04-8: "fluent:sun-with-face"                               # בּוֹקֶר טוֹב
+  u04-9: "fluent:pleading-face"                              # סְלִיחָה
   u04-10: "fluent:person-raising-hand"                       # שְׁמִי
   u04-11: "fluent:index-pointing-at-the-viewer+woman"        # מַה שְּׁמֵךְ?
   u04-12: "fluent:index-pointing-at-the-viewer+man"          # מַה שִּׁמְךָ?
@@ -377,7 +377,7 @@ icones:
   u04-30-2: "fluent:thumbs-down"                             # רָעָה
   u04-31: "fluent:thumbs-down*2"                               # רָעִים
   u04-31-2: "fluent:thumbs-down*2"                             # רָעוֹת
-  u04-32: "fluent:repeat-button"                             # חֲזָרָה
+  u04-32: "fluent:counterclockwise-arrows-button"                             # חֲזָרָה
   u04-33: "fluent:puzzle-piece"                              # הַשְׁלֵם!
   u04-38: "fluent:person-lifting-weights"                    # תִּרְגּוּל
   u04-39: "fluent:busts-in-silhouette"                       # קְבוּצָה

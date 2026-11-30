@@ -143,7 +143,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:airplane-arrival",
+      "icona": "fluent:passport-control",
       "audio": {
         "normal": "73a33aa18f54.m4a",
         "lent": "73a33aa18f54.m4a"
@@ -158,7 +158,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:airplane-arrival",
+      "icona": "fluent:passport-control",
       "audio": {
         "normal": "d31279b9c2c3.m4a",
         "lent": "d31279b9c2c3.m4a"
@@ -173,7 +173,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:sparkles",
+      "icona": "fluent:hatching-chick",
       "audio": {
         "normal": "1f370e9fff76.m4a",
         "lent": "1f370e9fff76.m4a"
@@ -188,7 +188,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:sparkles",
+      "icona": "fluent:hatching-chick",
       "audio": {
         "normal": "1fa50eef2f12.m4a",
         "lent": "1fa50eef2f12.m4a"
@@ -363,7 +363,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:woman",
+      "icona": "fluent:woman-office-worker",
       "audio": {
         "normal": "2e21e1669825.m4a",
         "lent": "2e21e1669825.m4a"

@@ -282,7 +282,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:light-bulb",
+      "icona": "fluent:magnifying-glass-tilted-left",
       "audio": {
         "normal": "979ff54a6963.m4a",
         "lent": "979ff54a6963.m4a"
@@ -297,7 +297,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:light-bulb",
+      "icona": "fluent:magnifying-glass-tilted-left",
       "audio": {
         "normal": "51e796764467.m4a",
         "lent": "51e796764467.m4a"
@@ -342,7 +342,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:smiling-face-with-heart-eyes",
+      "icona": "fluent:sparkling-heart",
       "audio": {
         "normal": "44b76b371cb8.m4a",
         "lent": "44b76b371cb8.m4a"
@@ -357,7 +357,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:smiling-face-with-heart-eyes",
+      "icona": "fluent:sparkling-heart",
       "audio": {
         "normal": "eb7e2d86465f.m4a",
         "lent": "eb7e2d86465f.m4a"

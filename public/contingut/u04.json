@@ -217,7 +217,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:hot-beverage",
+      "icona": "fluent:sun-with-face",
       "audio": {
         "normal": "83f10fe6f9b2.m4a",
         "lent": "83f10fe6f9b2.m4a"
@@ -232,7 +232,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:person-bowing",
+      "icona": "fluent:pleading-face",
       "audio": {
         "normal": "30d1a2788f6d.m4a",
         "lent": "30d1a2788f6d.m4a"
@@ -769,7 +769,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:repeat-button",
+      "icona": "fluent:counterclockwise-arrows-button",
       "audio": {
         "normal": "a16cc6febaf2.m4a",
         "lent": "a16cc6febaf2.m4a"

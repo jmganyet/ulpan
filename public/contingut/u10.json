@@ -108,7 +108,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:speech-balloon",
+      "icona": "fluent:speaking-head",
       "audio": {
         "normal": "3ac057465e57.m4a",
         "lent": "3ac057465e57.m4a"
@@ -141,7 +141,7 @@
       "formes": [
         "יָמִים"
       ],
-      "icona": "fluent:sun",
+      "icona": "fluent:spiral-calendar",
       "audio": {
         "normal": "5b095c7d9a64.m4a",
         "lent": "5b095c7d9a64.m4a"

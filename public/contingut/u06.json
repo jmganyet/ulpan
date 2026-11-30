@@ -37,7 +37,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:office-worker",
+      "icona": "fluent:ballot-box-with-ballot",
       "audio": {
         "normal": "f89125a6e6e9.m4a",
         "lent": "f89125a6e6e9.m4a"
@@ -52,7 +52,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:office-worker*2",
+      "icona": "fluent:ballot-box-with-ballot*2",
       "audio": {
         "normal": "438200e4847f.m4a",
         "lent": "438200e4847f.m4a"

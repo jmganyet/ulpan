@@ -357,8 +357,8 @@ textos:
 
 icones:
   u06-0: "fluent:classical-building"                         # כְּנֶסֶת
-  u06-1: "fluent:office-worker"                              # חֲבֵר כְּנֶסֶת
-  u06-1-2: "fluent:office-worker*2"                            # חַבְרֵי כְּנֶסֶת
+  u06-1: "fluent:ballot-box-with-ballot"                              # חֲבֵר כְּנֶסֶת
+  u06-1-2: "fluent:ballot-box-with-ballot*2"                            # חַבְרֵי כְּנֶסֶת
   u06-3: "fluent:oil-drum"                                   # נֵפְט
   u06-6: "fluent:chair"                                      # כִּיסֵּא
   u06-6-2: "fluent:chair*2"                                    # כִּיסְאוֹת

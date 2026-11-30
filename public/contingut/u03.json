@@ -34,7 +34,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:alarm-clock",
+      "icona": "fluent:watch",
       "audio": {
         "normal": "d7f8cb852089.m4a",
         "lent": "d7f8cb852089.m4a"
@@ -122,7 +122,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:sheaf-of-rice",
+      "icona": "fluent:farmer",
       "audio": {
         "normal": "198db7113f72.m4a",
         "lent": "198db7113f72.m4a"
@@ -137,7 +137,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:sheaf-of-rice*2",
+      "icona": "fluent:farmer*2",
       "audio": {
         "normal": "ed870b5f5beb.m4a",
         "lent": "ed870b5f5beb.m4a"
@@ -196,7 +196,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:house",
+      "icona": "fluent:house-with-garden",
       "audio": {
         "normal": "0b43d6479bde.m4a",
         "lent": "0b43d6479bde.m4a"
@@ -211,7 +211,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:house",
+      "icona": "fluent:house-with-garden",
       "audio": {
         "normal": "3662b4d20887.m4a",
         "lent": "3662b4d20887.m4a"
@@ -256,7 +256,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:notebook",
+      "icona": "fluent:books",
       "audio": {
         "normal": "e3d975857b33.m4a",
         "lent": "e3d975857b33.m4a"
@@ -271,7 +271,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:notebook",
+      "icona": "fluent:books",
       "audio": {
         "normal": "277997440a19.m4a",
         "lent": "277997440a19.m4a"
@@ -360,7 +360,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:hammer-and-wrench",
+      "icona": "fluent:man-construction-worker",
       "audio": {
         "normal": "e551644174af.m4a",
         "lent": "e551644174af.m4a"
@@ -375,7 +375,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:hammer-and-wrench",
+      "icona": "fluent:man-construction-worker",
       "audio": {
         "normal": "6a1662707f37.m4a",
         "lent": "6a1662707f37.m4a"
@@ -731,7 +731,7 @@
       "perComprovar": false,
       "hebreu": "גָּרָה",
       "extra": false,
-      "icona": "fluent:house",
+      "icona": "fluent:house-with-garden",
       "audio": {
         "normal": "d50bae3a883c.m4a",
         "lent": "d50bae3a883c.m4a"
@@ -746,7 +746,7 @@
       "perComprovar": false,
       "hebreu": "גָּרִים",
       "extra": false,
-      "icona": "fluent:house*2",
+      "icona": "fluent:house-with-garden*2",
       "audio": {
         "normal": "161a6fcb10cc.m4a",
         "lent": "161a6fcb10cc.m4a"
@@ -761,7 +761,7 @@
       "perComprovar": false,
       "hebreu": "גָּרוֹת",
       "extra": false,
-      "icona": "fluent:house*2",
+      "icona": "fluent:house-with-garden*2",
       "audio": {
         "normal": "3bcfd2f4e25e.m4a",
         "lent": "3bcfd2f4e25e.m4a"
@@ -776,7 +776,7 @@
       "perComprovar": false,
       "hebreu": "לוֹמֶדֶת",
       "extra": false,
-      "icona": "fluent:notebook",
+      "icona": "fluent:books",
       "audio": {
         "normal": "5a2556cdb76e.m4a",
         "lent": "5a2556cdb76e.m4a"
@@ -791,7 +791,7 @@
       "perComprovar": false,
       "hebreu": "לוֹמְדִים",
       "extra": false,
-      "icona": "fluent:notebook*2",
+      "icona": "fluent:books*2",
       "audio": {
         "normal": "51172d5712da.m4a",
         "lent": "51172d5712da.m4a"
@@ -806,7 +806,7 @@
       "perComprovar": false,
       "hebreu": "לוֹמְדוֹת",
       "extra": false,
-      "icona": "fluent:notebook*2",
+      "icona": "fluent:books*2",
       "audio": {
         "normal": "a573f341a909.m4a",
         "lent": "a573f341a909.m4a"
@@ -821,7 +821,7 @@
       "perComprovar": false,
       "hebreu": "לָמַד",
       "extra": false,
-      "icona": "fluent:notebook",
+      "icona": "fluent:books",
       "audio": {
         "normal": "90028ffee8d5.m4a",
         "lent": "90028ffee8d5.m4a"
@@ -836,7 +836,7 @@
       "perComprovar": false,
       "hebreu": "עוֹבֶדֶת",
       "extra": false,
-      "icona": "fluent:hammer-and-wrench",
+      "icona": "fluent:man-construction-worker",
       "audio": {
         "normal": "b2c96258d1e3.m4a",
         "lent": "b2c96258d1e3.m4a"
@@ -851,7 +851,7 @@
       "perComprovar": false,
       "hebreu": "עוֹבְדִים",
       "extra": false,
-      "icona": "fluent:hammer-and-wrench*2",
+      "icona": "fluent:man-construction-worker*2",
       "audio": {
         "normal": "fc32117bd960.m4a",
         "lent": "fc32117bd960.m4a"
@@ -866,7 +866,7 @@
       "perComprovar": false,
       "hebreu": "עוֹבְדוֹת",
       "extra": false,
-      "icona": "fluent:hammer-and-wrench*2",
+      "icona": "fluent:man-construction-worker*2",
       "audio": {
         "normal": "36798954a226.m4a",
         "lent": "36798954a226.m4a"
@@ -881,7 +881,7 @@
       "perComprovar": false,
       "hebreu": "עָבַד",
       "extra": false,
-      "icona": "fluent:hammer-and-wrench",
+      "icona": "fluent:man-construction-worker",
       "audio": {
         "normal": "eebecc75b3ce.m4a",
         "lent": "eebecc75b3ce.m4a"

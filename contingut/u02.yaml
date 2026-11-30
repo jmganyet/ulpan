@@ -238,12 +238,12 @@ icones:
   u02-5-2: "fluent:woman*2"                                    # נָשִׁים
   u02-9: "fluent:closed-book"                                # סֵפֶר
   u02-9-2: "fluent:closed-book*2"                              # סְפָרִים
-  u02-10: "fluent:light-bulb"                                # מְעַנְיֵן
-  u02-10-2: "fluent:light-bulb"                              # מְעַנְיֶנֶת
+  u02-10: "fluent:magnifying-glass-tilted-left"                                # מְעַנְיֵן
+  u02-10-2: "fluent:magnifying-glass-tilted-left"                              # מְעַנְיֶנֶת
   u02-11: "fluent:framed-picture"                            # תְּמוּנָה
   u02-11-2: "fluent:framed-picture*2"                          # תְּמוּנוֹת
-  u02-12: "fluent:smiling-face-with-heart-eyes"              # יָפֶה
-  u02-12-2: "fluent:smiling-face-with-heart-eyes"            # יָפָה
+  u02-12: "fluent:sparkling-heart"              # יָפֶה
+  u02-12-2: "fluent:sparkling-heart"            # יָפָה
   u02-13: "fluent:neutral-face"                              # כָּכָה-כָּכָה
   u02-14: "fluent:man-in-tuxedo"                             # בַּעַל
   u02-15: "fluent:man-feeding-baby"                          # אַבָּא

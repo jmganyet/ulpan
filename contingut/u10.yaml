@@ -4,7 +4,7 @@
 icones:
   u10-1: "fluent:tear-off-calendar"                          # אֶתְמוֹל
   u10-5: "fluent:hourglass-done"                             # זְמַן
-  u10-6: "fluent:speech-balloon"                             # שִׂיחָה – שִׂיחוֹת
+  u10-6: "fluent:speaking-head"                             # שִׂיחָה – שִׂיחוֹת
   u10-7: "fluent:hospital"                                   # קֻפַּת־חוֹלִים
-  u10-8: "fluent:sun"                                        # יוֹם
+  u10-8: "fluent:spiral-calendar"                                        # יוֹם
   u10-14: "fluent:candle"                                    # שַׁבָּת

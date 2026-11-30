@@ -217,13 +217,13 @@ icones:
   u05-3: "fluent:school"                                     # כִּיתָּה
   u05-3-2: "fluent:school*2"                                   # כִּיתּוֹת
   u05-5: "fluent:statue-of-liberty"                          # אַרְצוֹת־הַבְּרִית
-  u05-8: "fluent:teacher"                                    # שִׁיעוּר
-  u05-8-2: "fluent:teacher*2"                                  # שִׁיעוּרִים
+  u05-8: "fluent:bell"                                    # שִׁיעוּר
+  u05-8-2: "fluent:bell*2"                                  # שִׁיעוּרִים
   u05-9: "fluent:person-walking"                             # הוֹלֵךְ
   u05-9-2: "fluent:person-walking"                           # לָלֶכֶת
   u05-9-3: "fluent:person-walking"                           # הָלַךְ
-  u05-11: "fluent:door"                                      # בָּא
-  u05-11-2: "fluent:door"                                    # לָבוֹא
+  u05-11: "fluent:inbox-tray"                                      # בָּא
+  u05-11-2: "fluent:inbox-tray"                                    # לָבוֹא
   u05-13: "fluent:house"                                     # הַבַּיְתָה
   u05-16: "fluent:red-question-mark"                         # שְׁאֵלָה
   u05-16-2: "fluent:red-question-mark*2"                       # שְׁאֵלוֹת
@@ -469,6 +469,6 @@ extres:
     - { hebreu: "הוֹלֶכֶת", translit: "holékhet", ca: "anar, caminar — present, fem. sing.", pagina: pag-29, extra: false, icona: "fluent:person-walking" }
     - { hebreu: "הוֹלְכִים", translit: "holkhim", ca: "anar, caminar — present, masc. pl.", pagina: pag-29, extra: false, icona: "fluent:person-walking*2" }
     - { hebreu: "הוֹלְכוֹת", translit: "holkhot", ca: "anar, caminar — present, fem. pl.", pagina: pag-29, extra: false, icona: "fluent:person-walking*2" }
-    - { hebreu: "בָּאָה", translit: "baá", ca: "venir, arribar — present, fem. sing.", pagina: pag-29, extra: false, icona: "fluent:door" }
-    - { hebreu: "בָּאִים", translit: "baím", ca: "venir, arribar — present, masc. pl.", pagina: pag-29, extra: false, icona: "fluent:door*2" }
-    - { hebreu: "בָּאוֹת", translit: "baót", ca: "venir, arribar — present, fem. pl.", pagina: pag-29, extra: false, icona: "fluent:door*2" }
+    - { hebreu: "בָּאָה", translit: "baá", ca: "venir, arribar — present, fem. sing.", pagina: pag-29, extra: false, icona: "fluent:inbox-tray" }
+    - { hebreu: "בָּאִים", translit: "baím", ca: "venir, arribar — present, masc. pl.", pagina: pag-29, extra: false, icona: "fluent:inbox-tray*2" }
+    - { hebreu: "בָּאוֹת", translit: "baót", ca: "venir, arribar — present, fem. pl.", pagina: pag-29, extra: false, icona: "fluent:inbox-tray*2" }

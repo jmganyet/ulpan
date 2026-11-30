@@ -123,7 +123,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:repeat-button",
+      "icona": "fluent:repeat-single-button",
       "audio": {
         "normal": "2bbfc4a4f513.m4a",
         "lent": "2bbfc4a4f513.m4a"
@@ -374,7 +374,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:puzzle-piece",
+      "icona": "fluent:link",
       "audio": {
         "normal": "3534e7557d72.m4a",
         "lent": "3534e7557d72.m4a"

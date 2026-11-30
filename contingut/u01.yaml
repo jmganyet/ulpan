@@ -283,17 +283,17 @@ icones:
   u01-5: "fluent:man-student"                                # תַּלְמִיד
   u01-5-2: "fluent:woman-student"                            # תַּלְמִידָה
   u01-6: "fluent:check-mark-button"                          # כֵּן
-  u01-7: "fluent:airplane-arrival"                           # עוֹלֶה
-  u01-7-2: "fluent:airplane-arrival"                         # עוֹלָה
-  u01-8: "fluent:sparkles"                                   # חָדָשׁ
-  u01-8-2: "fluent:sparkles"                                 # חֲדָשָׁה
+  u01-7: "fluent:passport-control"                           # עוֹלֶה
+  u01-7-2: "fluent:passport-control"                         # עוֹלָה
+  u01-8: "fluent:hatching-chick"                                   # חָדָשׁ
+  u01-8-2: "fluent:hatching-chick"                                 # חֲדָשָׁה
   u01-9: "fluent:cross-mark"                                 # לֹא
   u01-10: "fluent:luggage"                                   # תַּיָּר
   u01-10-2: "fluent:luggage"                                 # תַּיֶּרֶת
   u01-11: "fluent:backhand-index-pointing-right+man"         # הוּא
   u01-11-2: "fluent:backhand-index-pointing-right+woman"     # הִיא
   u01-15: "fluent:man-in-tuxedo"                             # אָדוֹן
-  u01-16: "fluent:woman"                                     # גְּבֶרֶת
+  u01-16: "fluent:woman-office-worker"                                     # גְּבֶרֶת
   u01-17: "fluent:man-teacher"                               # מוֹרֶה
   u01-17-2: "fluent:woman-teacher"                           # מוֹרָה
   u01-18: "fluent:thumbs-up"                                 # טוֹב
