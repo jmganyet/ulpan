@@ -309,7 +309,7 @@ icones:
   u01-28: "fluent:female-sign"                               # נְקֵבָה
   u01-32: "fluent:compass"                                   # דָּרוֹם
   u01-34: "fluent:memo"                                      # תַּרְגִּיל
-  u01-34-2: "fluent:memo"                                    # תַּרְגִּילִים
+  u01-34-2: "fluent:memo*2"                                    # תַּרְגִּילִים
   u01-35: "fluent:writing-hand"                              # כְּתֹב!
 
 gramatica:

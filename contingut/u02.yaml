@@ -229,19 +229,19 @@ textos:
 
 icones:
   u02-2: "fluent:boy"                                        # יֶלֶד
-  u02-2-2: "fluent:boy"                                      # יְלָדִים
+  u02-2-2: "fluent:boy*2"                                      # יְלָדִים
   u02-3: "fluent:girl"                                       # יַלְדָּה
-  u02-3-2: "fluent:girl"                                     # יְלָדוֹת
+  u02-3-2: "fluent:girl*2"                                     # יְלָדוֹת
   u02-4: "fluent:man"                                        # אִישׁ
-  u02-4-2: "fluent:man"                                      # אֲנָשִׁים
+  u02-4-2: "fluent:man*2"                                      # אֲנָשִׁים
   u02-5: "fluent:woman"                                      # אִשָּׁה
-  u02-5-2: "fluent:woman"                                    # נָשִׁים
+  u02-5-2: "fluent:woman*2"                                    # נָשִׁים
   u02-9: "fluent:closed-book"                                # סֵפֶר
-  u02-9-2: "fluent:closed-book"                              # סְפָרִים
+  u02-9-2: "fluent:closed-book*2"                              # סְפָרִים
   u02-10: "fluent:light-bulb"                                # מְעַנְיֵן
   u02-10-2: "fluent:light-bulb"                              # מְעַנְיֶנֶת
   u02-11: "fluent:framed-picture"                            # תְּמוּנָה
-  u02-11-2: "fluent:framed-picture"                          # תְּמוּנוֹת
+  u02-11-2: "fluent:framed-picture*2"                          # תְּמוּנוֹת
   u02-12: "fluent:smiling-face-with-heart-eyes"              # יָפֶה
   u02-12-2: "fluent:smiling-face-with-heart-eyes"            # יָפָה
   u02-13: "fluent:neutral-face"                              # כָּכָה-כָּכָה
@@ -249,7 +249,7 @@ icones:
   u02-15: "fluent:man-feeding-baby"                          # אַבָּא
   u02-16: "fluent:woman-feeding-baby"                        # אִמָּא
   u02-22: "fluent:busts-in-silhouette"                       # מִשְׁפָּחָה
-  u02-22-2: "fluent:busts-in-silhouette"                     # מִשְׁפָּחוֹת
+  u02-22-2: "fluent:busts-in-silhouette*2"                     # מִשְׁפָּחוֹת
   u02-24: "fluent:folded-hands"                              # בְּבַקָּשָׁה
 
 gramatica:

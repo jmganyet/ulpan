@@ -77,7 +77,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:boy",
+      "icona": "fluent:boy*2",
       "audio": {
         "normal": "d4bd6c71d67b.m4a",
         "lent": "d4bd6c71d67b.m4a"
@@ -107,7 +107,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:girl",
+      "icona": "fluent:girl*2",
       "audio": {
         "normal": "c6a24927712c.m4a",
         "lent": "c6a24927712c.m4a"
@@ -137,7 +137,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:man",
+      "icona": "fluent:man*2",
       "audio": {
         "normal": "0a311adcf4e5.m4a",
         "lent": "0a311adcf4e5.m4a"
@@ -167,7 +167,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:woman",
+      "icona": "fluent:woman*2",
       "audio": {
         "normal": "ea40980d52a0.m4a",
         "lent": "ea40980d52a0.m4a"
@@ -267,7 +267,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:closed-book",
+      "icona": "fluent:closed-book*2",
       "audio": {
         "normal": "9646bb3fe5a9.m4a",
         "lent": "9646bb3fe5a9.m4a"
@@ -327,7 +327,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:framed-picture",
+      "icona": "fluent:framed-picture*2",
       "audio": {
         "normal": "6f86ed359e6a.m4a",
         "lent": "6f86ed359e6a.m4a"
@@ -573,7 +573,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:busts-in-silhouette",
+      "icona": "fluent:busts-in-silhouette*2",
       "audio": {
         "normal": "ae867d12daa0.m4a",
         "lent": "ae867d12daa0.m4a"

@@ -52,7 +52,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:office-worker",
+      "icona": "fluent:office-worker*2",
       "audio": {
         "normal": "438200e4847f.m4a",
         "lent": "438200e4847f.m4a"
@@ -181,7 +181,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:chair",
+      "icona": "fluent:chair*2",
       "audio": {
         "normal": "05d0dd52ab75.m4a",
         "lent": "05d0dd52ab75.m4a"
@@ -239,7 +239,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:window",
+      "icona": "fluent:window*2",
       "audio": {
         "normal": "dd96285eb11a.m4a",
         "lent": "dd96285eb11a.m4a"
@@ -297,7 +297,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:notebook",
+      "icona": "fluent:notebook*2",
       "audio": {
         "normal": "7c3d3296ede5.m4a",
         "lent": "7c3d3296ede5.m4a"
@@ -327,7 +327,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:pen",
+      "icona": "fluent:pen*2",
       "audio": {
         "normal": "299eca4f0686.m4a",
         "lent": "299eca4f0686.m4a"
@@ -357,7 +357,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:pencil",
+      "icona": "fluent:pencil*2",
       "audio": {
         "normal": "5e8d678fbd37.m4a",
         "lent": "5e8d678fbd37.m4a"
@@ -486,7 +486,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:bed",
+      "icona": "fluent:bed*2",
       "audio": {
         "normal": "cd6b089df39e.m4a",
         "lent": "cd6b089df39e.m4a"
@@ -576,7 +576,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:door",
+      "icona": "fluent:door*2",
       "audio": {
         "normal": "8073f1372d54.m4a",
         "lent": "8073f1372d54.m4a"
@@ -606,7 +606,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:couch-and-lamp",
+      "icona": "fluent:couch-and-lamp*2",
       "audio": {
         "normal": "9c6e11790e6d.m4a",
         "lent": "9c6e11790e6d.m4a"
@@ -636,7 +636,7 @@
       "funcio": false,
       "extra": false,
       "perComprovar": false,
-      "icona": "fluent:office-building",
+      "icona": "fluent:office-building*2",
       "audio": {
         "normal": "75191c14e497.m4a",
         "lent": "75191c14e497.m4a"
@@ -1030,7 +1030,7 @@
       "perComprovar": false,
       "hebreu": "עוֹמְדִים",
       "extra": false,
-      "icona": "fluent:person-standing",
+      "icona": "fluent:person-standing*2",
       "audio": {
         "normal": "82eadfa7003c.m4a",
         "lent": "82eadfa7003c.m4a"
@@ -1045,7 +1045,7 @@
       "perComprovar": false,
       "hebreu": "עוֹמְדוֹת",
       "extra": false,
-      "icona": "fluent:person-standing",
+      "icona": "fluent:person-standing*2",
       "audio": {
         "normal": "9ebcba59d6d4.m4a",
         "lent": "9ebcba59d6d4.m4a"
@@ -1075,7 +1075,7 @@
       "perComprovar": false,
       "hebreu": "כּוֹתְבִים",
       "extra": false,
-      "icona": "fluent:writing-hand",
+      "icona": "fluent:writing-hand*2",
       "audio": {
         "normal": "8646e4c71b1e.m4a",
         "lent": "8646e4c71b1e.m4a"
@@ -1090,7 +1090,7 @@
       "perComprovar": false,
       "hebreu": "כּוֹתְבוֹת",
       "extra": false,
-      "icona": "fluent:writing-hand",
+      "icona": "fluent:writing-hand*2",
       "audio": {
         "normal": "d36d70fc673b.m4a",
         "lent": "d36d70fc673b.m4a"
@@ -1120,7 +1120,7 @@
       "perComprovar": false,
       "hebreu": "אוֹמְרִים",
       "extra": false,
-      "icona": "fluent:speaking-head",
+      "icona": "fluent:speaking-head*2",
       "audio": {
         "normal": "c378abd3c93e.m4a",
         "lent": "c378abd3c93e.m4a"
@@ -1135,7 +1135,7 @@
       "perComprovar": false,
       "hebreu": "אוֹמְרוֹת",
       "extra": false,
-      "icona": "fluent:speaking-head",
+      "icona": "fluent:speaking-head*2",
       "audio": {
         "normal": "20d592a395c9.m4a",
         "lent": "20d592a395c9.m4a"

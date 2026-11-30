@@ -15,7 +15,13 @@
   const svg = $derived(im?.tipus === 'phosphor' || im === null ? (fitxers[`../icones/${nom}.svg`] ?? '') : '')
 </script>
 
-{#if im?.tipus === 'fluent'}
+{#if im?.tipus === 'fluent' && im.dues}
+  <!-- Plural: dues vegades la mateixa il·lustració, una darrere l'altra. -->
+  <span class="parella" style:width={mida} style:height={mida} aria-hidden="true">
+    <img class="darrere" src={fluent(im.slug)} alt="" width="32" height="32" />
+    <img src={fluent(im.slug)} alt="" width="32" height="32" />
+  </span>
+{:else if im?.tipus === 'fluent'}
   <img src={fluent(im.slug)} alt="" width="32" height="32" style:width={mida} style:height={mida} />
 {:else if im?.tipus === 'composta'}
   <!-- La persona (o dues) gran; la mà, petita al racó de baix a l'esquerra. -->
@@ -37,7 +43,9 @@
   .icona :global(svg) { width: 100%; height: 100%; }
   img { display: block; flex: none; }
 
-  .composta { position: relative; display: block; flex: none; }
+  .composta, .parella { position: relative; display: block; flex: none; }
+  .parella img { position: absolute; width: 70%; height: 70%; right: 0; bottom: 0; }
+  .parella img.darrere { left: 0; top: 0; right: auto; bottom: auto; }
   .composta img { position: absolute; }
   .persona { width: 80%; height: 80%; top: 0; right: 0; }
   .dues .persona { width: 66%; height: 66%; top: 6%; right: 0; }

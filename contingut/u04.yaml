@@ -332,16 +332,16 @@ textos:
 
 icones:
   u04-0: "fluent:bed"                                        # חֶדֶר
-  u04-0-2: "fluent:bed"                                      # חֲדָרִים
+  u04-0-2: "fluent:bed*2"                                      # חֲדָרִים
   u04-2: "fluent:money-bag"                                  # כֶּסֶף
   u04-3: "fluent:house"                                      # בַּיִת
-  u04-3-2: "fluent:house"                                    # בָּתִּים
+  u04-3-2: "fluent:house*2"                                    # בָּתִּים
   u04-4: "fluent:automobile"                                 # מְכוֹנִית
-  u04-4-2: "fluent:automobile"                               # מְכוֹנִיּוֹת
+  u04-4-2: "fluent:automobile*2"                               # מְכוֹנִיּוֹת
   u04-5: "fluent:dog"                                        # כֶּלֶב
-  u04-5-2: "fluent:dog"                                      # כְּלָבִים
+  u04-5-2: "fluent:dog*2"                                      # כְּלָבִים
   u04-6: "fluent:cigarette"                                  # סִיגַרְיָה
-  u04-6-2: "fluent:cigarette"                                # סִיגַרְיּוֹת
+  u04-6-2: "fluent:cigarette*2"                                # סִיגַרְיּוֹת
   u04-7: "fluent:sunrise"                                    # בּוֹקֶר
   u04-8: "fluent:hot-beverage"                               # בּוֹקֶר טוֹב
   u04-9: "fluent:person-bowing"                              # סְלִיחָה
@@ -351,11 +351,11 @@ icones:
   u04-13: "fluent:backhand-index-pointing-right+man"         # שְׁמוֹ
   u04-13-2: "fluent:backhand-index-pointing-right+woman"     # שְׁמָהּ
   u04-15: "fluent:name-badge"                                # שֵׁם
-  u04-15-2: "fluent:name-badge"                              # שֵׁמוֹת
+  u04-15-2: "fluent:name-badge*2"                              # שֵׁמוֹת
   u04-16: "fluent:star-of-david"                             # עִבְרִי
   u04-16-2: "fluent:star-of-david"                           # עִבְרִית
-  u04-17: "fluent:star-of-david"                             # עִבְרִיִּים
-  u04-17-2: "fluent:star-of-david"                           # עִבְרִיּוֹת
+  u04-17: "fluent:star-of-david*2"                             # עִבְרִיִּים
+  u04-17-2: "fluent:star-of-david*2"                           # עִבְרִיּוֹת
   u04-18: "fluent:scroll"                                    # תַּנַ"ךְ
   u04-19: "fluent:speech-balloon"                            # אוֹמְרִים
   u04-21: "fluent:index-pointing-at-the-viewer+woman"        # מַה שְּׁלוֹמֵךְ?
@@ -371,17 +371,17 @@ icones:
   u04-26: "fluent:red-heart"                                 # תּוֹדָה
   u04-28: "fluent:1st-place-medal"                           # מְצוּיָן
   u04-28-2: "fluent:1st-place-medal"                         # מְצוּיֶנֶת
-  u04-29: "fluent:1st-place-medal"                           # מְצוּיָנִים
-  u04-29-2: "fluent:1st-place-medal"                         # מְצוּיָנוֹת
+  u04-29: "fluent:1st-place-medal*2"                           # מְצוּיָנִים
+  u04-29-2: "fluent:1st-place-medal*2"                         # מְצוּיָנוֹת
   u04-30: "fluent:thumbs-down"                               # רַע
   u04-30-2: "fluent:thumbs-down"                             # רָעָה
-  u04-31: "fluent:thumbs-down"                               # רָעִים
-  u04-31-2: "fluent:thumbs-down"                             # רָעוֹת
+  u04-31: "fluent:thumbs-down*2"                               # רָעִים
+  u04-31-2: "fluent:thumbs-down*2"                             # רָעוֹת
   u04-32: "fluent:repeat-button"                             # חֲזָרָה
   u04-33: "fluent:puzzle-piece"                              # הַשְׁלֵם!
   u04-38: "fluent:person-lifting-weights"                    # תִּרְגּוּל
   u04-39: "fluent:busts-in-silhouette"                       # קְבוּצָה
-  u04-39-2: "fluent:busts-in-silhouette"                     # קְבוּצוֹת
+  u04-39-2: "fluent:busts-in-silhouette*2"                     # קְבוּצוֹת
 
 gramatica:
   - id: shel-mi

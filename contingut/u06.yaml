@@ -358,31 +358,31 @@ textos:
 icones:
   u06-0: "fluent:classical-building"                         # כְּנֶסֶת
   u06-1: "fluent:office-worker"                              # חֲבֵר כְּנֶסֶת
-  u06-1-2: "fluent:office-worker"                            # חַבְרֵי כְּנֶסֶת
+  u06-1-2: "fluent:office-worker*2"                            # חַבְרֵי כְּנֶסֶת
   u06-3: "fluent:oil-drum"                                   # נֵפְט
   u06-6: "fluent:chair"                                      # כִּיסֵּא
-  u06-6-2: "fluent:chair"                                    # כִּיסְאוֹת
+  u06-6-2: "fluent:chair*2"                                    # כִּיסְאוֹת
   u06-8: "fluent:window"                                     # חַלּוֹן
-  u06-8-2: "fluent:window"                                   # חַלּוֹנוֹת
+  u06-8-2: "fluent:window*2"                                   # חַלּוֹנוֹת
   u06-10: "fluent:notebook"                                  # מַחְבֶּרֶת
-  u06-10-2: "fluent:notebook"                                # מַחְבָּרוֹת
+  u06-10-2: "fluent:notebook*2"                                # מַחְבָּרוֹת
   u06-11: "fluent:pen"                                       # עֵט
-  u06-11-2: "fluent:pen"                                     # עֵטִים
+  u06-11-2: "fluent:pen*2"                                     # עֵטִים
   u06-12: "fluent:pencil"                                    # עִיפָּרוֹן
-  u06-12-2: "fluent:pencil"                                  # עֶפְרוֹנוֹת
+  u06-12-2: "fluent:pencil*2"                                  # עֶפְרוֹנוֹת
   u06-13: "fluent:cat"                                       # חָתוּל
   u06-19: "fluent:bed"                                       # מִיטָּה
-  u06-19-2: "fluent:bed"                                     # מִיטּוֹת
+  u06-19-2: "fluent:bed*2"                                     # מִיטּוֹת
   u06-20: "color:#000000"                                    # שָׁחוֹר
   u06-20-2: "color:#000000"                                  # שְׁחוֹרָה
   u06-20-3: "color:#000000"                                  # שְׁחוֹרִים
   u06-20-4: "color:#000000"                                  # שְׁחוֹרוֹת
   u06-21: "fluent:door"                                      # דֶּלֶת
-  u06-21-2: "fluent:door"                                    # דְּלָתוֹת
+  u06-21-2: "fluent:door*2"                                    # דְּלָתוֹת
   u06-22: "fluent:couch-and-lamp"                            # מוֹעֲדוֹן
-  u06-22-2: "fluent:couch-and-lamp"                          # מוֹעֲדוֹנִים
+  u06-22-2: "fluent:couch-and-lamp*2"                          # מוֹעֲדוֹנִים
   u06-23: "fluent:office-building"                           # מִשְׂרָד
-  u06-23-2: "fluent:office-building"                         # מִשְׂרָדִים
+  u06-23-2: "fluent:office-building*2"                         # מִשְׂרָדִים
   u06-26: "fluent:person-standing"                           # עוֹמֵד
   u06-26-2: "fluent:person-standing"                         # לַעֲמוֹד
   u06-26-3: "fluent:person-standing"                         # עָמַד
@@ -692,11 +692,11 @@ extres:
     - { hebreu: "יוֹשְׁבִים", translit: "yoshvim", ca: "seure — present, masc. pl.", pagina: pag-37, extra: false }
     - { hebreu: "יוֹשְׁבוֹת", translit: "yoshvot", ca: "seure — present, fem. pl.", pagina: pag-37, extra: false }
     - { hebreu: "עוֹמֶדֶת", translit: "o-ME-det", ca: "estar dret — present, fem. sing.", pagina: pag-37, extra: false, icona: "fluent:person-standing" }
-    - { hebreu: "עוֹמְדִים", translit: "omdim", ca: "estar dret — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:person-standing" }
-    - { hebreu: "עוֹמְדוֹת", translit: "omdot", ca: "estar dret — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:person-standing" }
+    - { hebreu: "עוֹמְדִים", translit: "omdim", ca: "estar dret — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:person-standing*2" }
+    - { hebreu: "עוֹמְדוֹת", translit: "omdot", ca: "estar dret — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:person-standing*2" }
     - { hebreu: "כּוֹתֶבֶת", translit: "ko-TE-vet", ca: "escriure — present, fem. sing.", pagina: pag-37, extra: false, icona: "fluent:writing-hand" }
-    - { hebreu: "כּוֹתְבִים", translit: "kotvim", ca: "escriure — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:writing-hand" }
-    - { hebreu: "כּוֹתְבוֹת", translit: "kotvot", ca: "escriure — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:writing-hand" }
+    - { hebreu: "כּוֹתְבִים", translit: "kotvim", ca: "escriure — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:writing-hand*2" }
+    - { hebreu: "כּוֹתְבוֹת", translit: "kotvot", ca: "escriure — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:writing-hand*2" }
     - { hebreu: "אוֹמֶרֶת", translit: "o-ME-ret", ca: "dir — present, fem. sing.", pagina: pag-37, extra: false, icona: "fluent:speaking-head" }
-    - { hebreu: "אוֹמְרִים", translit: "omrim", ca: "dir — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:speaking-head" }
-    - { hebreu: "אוֹמְרוֹת", translit: "omrot", ca: "dir — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:speaking-head" }
+    - { hebreu: "אוֹמְרִים", translit: "omrim", ca: "dir — present, masc. pl.", pagina: pag-37, extra: false, icona: "fluent:speaking-head*2" }
+    - { hebreu: "אוֹמְרוֹת", translit: "omrot", ca: "dir — present, fem. pl.", pagina: pag-37, extra: false, icona: "fluent:speaking-head*2" }
