@@ -8,12 +8,13 @@
   import OpcionsLectura from '../peces/OpcionsLectura.svelte'
   import { pref } from '../preferencies.svelte'
   import { noms, quiDe, Reproductor, type Deps, type Mode } from './reproductor'
+  import { transcriu } from '../transcripcio'
 
   // Triat a referencia/dialeg.html el 2026-11-04: `play=barra; info=qui; velocitat=so; controls=full; nom=niqqud;
   // traduccio=global; revela=so; estil=xat; colors=cadascun; midaHeb=28; fas=tots`, amb els noms de tots els
   // personatges a la vista en una sola línia (sense desplegable).
 
-  let { text, deps }: { text: Text; deps: Deps } = $props()
+  let { text, deps, diccionari }: { text: Text; deps: Deps; /** Transcripcions del vocabulari (mot amb vocals → llatí). */ diccionari?: Map<string, string> } = $props()
 
   const esHebreu = (s: string) => /[֐-׿]/.test(s)
   /** Colors dels personatges (fons de la bombolla i tinta del nom), en ordre d'aparició. */
@@ -100,6 +101,7 @@
               <Hebreu valor={l.text} subratllat={l.subratllat} />
             </button>
             <Marques extra={l.extra} perComprovar={l.perComprovar} />
+            {#if pref.translit && transcriu(l.text.n, diccionari)}<span class="translit-linia" lang="he-Latn">{transcriu(l.text.n, diccionari)}</span>{/if}
             {#if l.ca && pref.traduccio}<span class="ca-linia">{l.ca}</span>{/if}
           {/if}
         </div>
@@ -120,13 +122,14 @@
     </span>
     <button type="button" class="velocitat" aria-pressed={pref.dialegLent} aria-label="A poc a poc"
       onclick={() => pref.setDialegLent(!pref.dialegLent)}>0,7×</button>
-    <OpcionsLectura ambTraduccio={teCa}>
+    <OpcionsLectura ambTraduccio={teCa} ambTranslit>
       {#if jo < 0}<Interruptor actiu={pref.repetir} alCanviar={pref.setRepetir} nom="Pausa per repetir" explicacio="Després de cada línia, temps per dir-la tu" />{/if}
     </OpcionsLectura>
   </div>
 </section>
 
 <style>
+  .translit-linia { display: block; font-style: italic; font-size: var(--t-s); line-height: 1.35; color: var(--tinta); opacity: .7; direction: ltr; text-align: left; margin-top: 2px; }
   /* Conversa (triat a referencia/dialeg.html el 2026-11-04) */
   .bloc-conversa { margin: 14px 0 26px; }
   .titol-bloc { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: var(--t-l); margin: 0 0 8px; text-wrap: balance; }
