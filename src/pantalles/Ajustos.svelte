@@ -10,6 +10,7 @@
   import Icona from '../peces/Icona.svelte'
   import Interruptor from '../peces/Interruptor.svelte'
   import Segments from '../peces/Segments.svelte'
+  import QrApp from '../peces/QrApp.svelte'
 
   let { progres, alImportar }: { progres: Progres; alImportar: (p: Progres) => void } = $props()
   let entrada: HTMLInputElement | undefined = $state()
@@ -40,6 +41,7 @@
   }
 
   // Esborrar demana confirmació: el primer toc arma el botó, el segon esborra.
+  let qr = $state(false)
   let armat = $state(false)
   function esborra() {
     if (!armat) { armat = true; missatge = ''; return }
@@ -52,6 +54,13 @@
 {#snippet chev()}<Icona nom="ui/caret-right" mida="18px" />{/snippet}
 
 <Capcalera enrere="#/" enrereText="Avui" titol="Ajustos" />
+<h2 class="seccio">Comparteix</h2>
+<div class="grup">
+  <button type="button" class="f fila" onclick={() => { qr = true }}><span class="f-t">Mostra el QR de l'app</span>{@render chev()}</button>
+</div>
+<p class="peu-seccio">Per projectar-lo a classe: amb la càmera del mòbil, s'obre l'app.</p>
+<QrApp obert={qr} tanca={() => { qr = false }} />
+
 <h2 class="seccio">Lectura</h2>
 <div class="grup">
   <Interruptor actiu={pref.vocals} alCanviar={pref.setVocals} nom="Vocals (nikud)" />
